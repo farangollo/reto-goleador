@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "cristiano-ronaldo",
+  "name": "Cristiano Ronaldo",
+  "goals": 988,
+  "rank": 1,
+  "flag": "🇵🇹"
+ },
+ {
+  "id": "lionel-messi",
+  "name": "Lionel Messi",
+  "goals": 937,
+  "rank": 2,
+  "flag": "🇦🇷"
+ },
+ {
+  "id": "pele",
+  "name": "Pelé",
+  "goals": 770,
+  "rank": 3,
+  "flag": "🇧🇷"
+ },
+ {
+  "id": "romario",
+  "name": "Romário",
+  "goals": 761,
+  "rank": 4,
+  "flag": "🇧🇷"
+ },
+ {
+  "id": "robert-lewandowski",
+  "name": "Robert Lewandowski",
+  "goals": 732,
+  "rank": 5,
+  "flag": "🇵🇱"
+ },
+ {
+  "id": "gerd-muller",
+  "name": "Gerd Müller",
+  "goals": 640,
+  "rank": 6,
+  "flag": "🇩🇪"
+ },
+ {
+  "id": "luis-suarez",
+  "name": "Luis Suárez",
+  "goals": 621,
+  "rank": 7,
+  "flag": "🇺🇾"
+ },
+ {
+  "id": "zlatan-ibrahimovic",
+  "name": "Zlatan Ibrahimović",
+  "goals": 573,
+  "rank": 8,
+  "flag": "🇸🇪"
+ },
+ {
+  "id": "glenn-ferguson",
+  "name": "Glenn Ferguson",
+  "goals": 563,
+  "rank": 9,
+  "flag": null
+ },
+ {
+  "id": "eusebio",
+  "name": "Eusébio",
+  "goals": 555,
+  "rank": 10,
+  "flag": "🇵🇹"
+ },
+ {
+  "id": "harry-kane",
+  "name": "Harry Kane",
+  "goals": 540,
+  "rank": 11,
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+ },
+ {
+  "id": "karim-benzema",
+  "name": "Karim Benzema",
+  "goals": 524,
+  "rank": 12,
+  "flag": "🇫🇷"
+ },
+ {
+  "id": "roberto-dinamite",
+  "name": "Roberto Dinamite",
+  "goals": 514,
+  "rank": 13,
+  "flag": null
+ },
+ {
+  "id": "hugo-sanchez",
+  "name": "Hugo Sánchez",
+  "goals": 514,
+  "rank": 14,
+  "flag": "🇲🇽"
+ },
+ {
+  "id": "zico",
+  "name": "Zico",
+  "goals": 511,
+  "rank": 15,
+  "flag": "🇧🇷"
+ },
+ {
+  "id": "ferenc-bene",
+  "name": "Ferenc Bene",
+  "goals": 506,
+  "rank": 16,
+  "flag": null
+ },
+ {
+  "id": "rashidi-yekini",
+  "name": "Rashidi Yekini",
+  "goals": 505,
+  "rank": 17,
+  "flag": null
+ },
+ {
+  "id": "johan-cruyff",
+  "name": "Johan Cruyff",
+  "goals": 493,
+  "rank": 18,
+  "flag": "🇳🇱"
+ },
+ {
+  "id": "jimmy-greaves",
+  "name": "Jimmy Greaves",
+  "goals": 484,
+  "rank": 19,
+  "flag": null
+ },
+ {
+  "id": "roger-milla",
+  "name": "Roger Milla",
+  "goals": 484,
+  "rank": 20,
+  "flag": null
+ },
+ {
+  "id": "ali-ashfaq",
+  "name": "Ali Ashfaq",
+  "goals": 478,
+  "rank": 21,
+  "flag": null
+ },
+ {
+  "id": "edinson-cavani",
+  "name": "Edinson Cavani",
+  "goals": 465,
+  "rank": 22,
+  "flag": "🇺🇾"
+ },
+ {
+  "id": "edin-dzeko",
+  "name": "Edin Džeko",
+  "goals": 464,
+  "rank": 23,
+  "flag": null
+ },
+ {
+  "id": "hulk",
+  "name": "Hulk",
+  "goals": 462,
+  "rank": 24,
+  "flag": null
+ },
+ {
+  "id": "delio-onnis",
+  "name": "Delio Onnis",
+  "goals": 461,
+  "rank": 25,
+  "flag": null
+ },
+ {
+  "id": "aleksandar-uric",
+  "name": "Aleksandar Đurić",
+  "goals": 461,
+  "rank": 26,
+  "flag": null
+ },
+ {
+  "id": "neymar",
+  "name": "Neymar",
+  "goals": 461,
+  "rank": 27,
+  "flag": "🇧🇷"
+ },
+ {
+  "id": "fernando-morena",
+  "name": "Fernando Morena",
+  "goals": 459,
+  "rank": 28,
+  "flag": null
+ },
+ {
+  "id": "kylian-mbappe",
+  "name": "Kylian Mbappé",
+  "goals": 456,
+  "rank": 29,
+  "flag": "🇫🇷"
+ },
+ {
+  "id": "henrik-larsson",
+  "name": "Henrik Larsson",
+  "goals": 449,
+  "rank": 30,
+  "flag": null
+ },
+ {
+  "id": "rivaldo",
+  "name": "Rivaldo",
+  "goals": 441,
+  "rank": 31,
+  "flag": "🇧🇷"
+ },
+ {
+  "id": "eran-zahavi",
+  "name": "Eran Zahavi",
+  "goals": 438,
+  "rank": 32,
+  "flag": null
+ },
+ {
+  "id": "dada-maravilha",
+  "name": "Dadá Maravilha",
+  "goals": 436,
+  "rank": 33,
+  "flag": null
+ },
+ {
+  "id": "sebastian-abreu",
+  "name": "Sebastián Abreu",
+  "goals": 435,
+  "rank": 34,
+  "flag": null
+ },
+ {
+  "id": "carlos-bianchi",
+  "name": "Carlos Bianchi",
+  "goals": 434,
+  "rank": 35,
+  "flag": null
+ },
+ {
+  "id": "raul-gonzalez",
+  "name": "Raúl González",
+  "goals": 432,
+  "rank": 36,
+  "flag": "🇪🇸"
+ },
+ {
+  "id": "anton-polster",
+  "name": "Anton Polster",
+  "goals": 429,
+  "rank": 37,
+  "flag": null
+ },
+ {
+  "id": "david-villa",
+  "name": "David Villa",
+  "goals": 427,
+  "rank": 38,
+  "flag": "🇪🇸"
+ },
+ {
+  "id": "samuel-eto-o",
+  "name": "Samuel Eto'o",
+  "goals": 427,
+  "rank": 39,
+  "flag": "🇨🇲"
+ },
+ {
+  "id": "sergio-aguero",
+  "name": "Sergio Agüero",
+  "goals": 426,
+  "rank": 40,
+  "flag": null
+ },
+ {
+  "id": "hans-krankl",
+  "name": "Hans Krankl",
+  "goals": 425,
+  "rank": 41,
+  "flag": null
+ },
+ {
+  "id": "oscar-cardozo",
+  "name": "Óscar Cardozo",
+  "goals": 425,
+  "rank": 42,
+  "flag": null
+ },
+ {
+  "id": "fernando-gomes",
+  "name": "Fernando Gomes",
+  "goals": 421,
+  "rank": 43,
+  "flag": null
+ },
+ {
+  "id": "pierre-emerick-aubameyang",
+  "name": "Pierre-Emerick Aubameyang",
+  "goals": 415,
+  "rank": 44,
+  "flag": null
+ },
+ {
+  "id": "mohamed-salah",
+  "name": "Mohamed Salah",
+  "goals": 415,
+  "rank": 45,
+  "flag": "🇪🇬"
+ },
+ {
+  "id": "ronaldo-nazario",
+  "name": "Ronaldo Nazário",
+  "goals": 414,
+  "rank": 46,
+  "flag": "🇧🇷"
+ },
+ {
+  "id": "fred",
+  "name": "Fred",
+  "goals": 413,
+  "rank": 47,
+  "flag": null
+ },
+ {
+  "id": "dejan-damjanovic",
+  "name": "Dejan Damjanović",
+  "goals": 412,
+  "rank": 48,
+  "flag": null
+ },
+ {
+  "id": "ally-mccoist",
+  "name": "Ally McCoist",
+  "goals": 412,
+  "rank": 49,
+  "flag": null
+ },
+ {
+  "id": "juan-carlos-plata",
+  "name": "Juan Carlos Plata",
+  "goals": 411,
+  "rank": 50,
+  "flag": null
+ },
+ {
+  "id": "tulio-maravilha",
+  "name": "Túlio Maravilha",
+  "goals": 411,
+  "rank": 51,
+  "flag": null
+ },
+ {
+  "id": "romelu-lukaku",
+  "name": "Romelu Lukaku",
+  "goals": 411,
+  "rank": 52,
+  "flag": null
+ },
+ {
+  "id": "vagner-love",
+  "name": "Vágner Love",
+  "goals": 411,
+  "rank": 53,
+  "flag": null
+ },
+ {
+  "id": "thierry-henry",
+  "name": "Thierry Henry",
+  "goals": 411,
+  "rank": 54,
+  "flag": "🇫🇷"
+ },
+ {
+  "id": "klaas-jan-huntelaar",
+  "name": "Klaas-Jan Huntelaar",
+  "goals": 409,
+  "rank": 55,
+  "flag": null
+ },
+ {
+  "id": "cabinho",
+  "name": "Cabinho",
+  "goals": 398,
+  "rank": 56,
+  "flag": null
+ },
+ {
+  "id": "carlos-hermosillo",
+  "name": "Carlos Hermosillo",
+  "goals": 396,
+  "rank": 57,
+  "flag": null
+ },
+ {
+  "id": "robbie-keane",
+  "name": "Robbie Keane",
+  "goals": 393,
+  "rank": 58,
+  "flag": null
+ },
+ {
+  "id": "victor-hugo-antelo",
+  "name": "Víctor Hugo Antelo",
+  "goals": 392,
+  "rank": 59,
+  "flag": null
+ },
+ {
+  "id": "dayro-moreno",
+  "name": "Dayro Moreno",
+  "goals": 392,
+  "rank": 60,
+  "flag": null
+ },
+ {
+  "id": "andriy-shevchenko",
+  "name": "Andriy Shevchenko",
+  "goals": 391,
+  "rank": 61,
+  "flag": null
+ },
+ {
+  "id": "alex",
+  "name": "Alex",
+  "goals": 389,
+  "rank": 62,
+  "flag": null
+ },
+ {
+  "id": "magno-alves",
+  "name": "Magno Alves",
+  "goals": 385,
+  "rank": 63,
+  "flag": null
+ },
+ {
+  "id": "erling-haaland",
+  "name": "Erling Haaland",
+  "goals": 384,
+  "rank": 64,
+  "flag": "🇳🇴"
+ },
+ {
+  "id": "ruud-van-nistelrooy",
+  "name": "Ruud van Nistelrooy",
+  "goals": 384,
+  "rank": 65,
+  "flag": null
+ },
+ {
+  "id": "alan-shearer",
+  "name": "Alan Shearer",
+  "goals": 379,
+  "rank": 66,
+  "flag": null
+ },
+ {
+  "id": "didier-drogba",
+  "name": "Didier Drogba",
+  "goals": 376,
+  "rank": 67,
+  "flag": "🇨🇮"
+ },
+ {
+  "id": "andre-pierre-gignac",
+  "name": "André-Pierre Gignac",
+  "goals": 375,
+  "rank": 68,
+  "flag": null
+ },
+ {
+  "id": "bafetimbi-gomis",
+  "name": "Bafétimbi Gomis",
+  "goals": 374,
+  "rank": 69,
+  "flag": null
+ },
+ {
+  "id": "ciro-immobile",
+  "name": "Ciro Immobile",
+  "goals": 372,
+  "rank": 70,
+  "flag": null
+ },
+ {
+  "id": "wayne-rooney",
+  "name": "Wayne Rooney",
+  "goals": 366,
+  "rank": 71,
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+ },
+ {
+  "id": "gonzalo-higuain",
+  "name": "Gonzalo Higuaín",
+  "goals": 366,
+  "rank": 72,
+  "flag": null
+ },
+ {
+  "id": "olivier-giroud",
+  "name": "Olivier Giroud",
+  "goals": 365,
+  "rank": 73,
+  "flag": null
+ },
+ {
+  "id": "esteban-paredes",
+  "name": "Esteban Paredes",
+  "goals": 365,
+  "rank": 74,
+  "flag": null
+ },
+ {
+  "id": "german-cano",
+  "name": "Germán Cano",
+  "goals": 364,
+  "rank": 75,
+  "flag": null
+ },
+ {
+  "id": "ian-rush",
+  "name": "Ian Rush",
+  "goals": 363,
+  "rank": 76,
+  "flag": null
+ },
+ {
+  "id": "radamel-falcao",
+  "name": "Radamel Falcao",
+  "goals": 362,
+  "rank": 77,
+  "flag": "🇨🇴"
+ },
+ {
+  "id": "gabriel-batistuta",
+  "name": "Gabriel Batistuta",
+  "goals": 356,
+  "rank": 78,
+  "flag": "🇦🇷"
+ },
+ {
+  "id": "carlos-bacca",
+  "name": "Carlos Bacca",
+  "goals": 355,
+  "rank": 79,
+  "flag": null
+ },
+ {
+  "id": "antoine-griezmann",
+  "name": "Antoine Griezmann",
+  "goals": 354,
+  "rank": 80,
+  "flag": "🇫🇷"
+ },
+ {
+  "id": "michel-platini",
+  "name": "Michel Platini",
+  "goals": 354,
+  "rank": 81,
+  "flag": "🇫🇷"
+ },
+ {
+  "id": "thomas-muller",
+  "name": "Thomas Müller",
+  "goals": 352,
+  "rank": 82,
+  "flag": null
+ },
+ {
+  "id": "claudio-pizarro",
+  "name": "Claudio Pizarro",
+  "goals": 350,
+  "rank": 83,
+  "flag": null
+ },
+ {
+  "id": "ivan-zamorano",
+  "name": "Iván Zamorano",
+  "goals": 349,
+  "rank": 84,
+  "flag": "🇨🇱"
+ },
+ {
+  "id": "diego-maradona",
+  "name": "Diego Maradona",
+  "goals": 346,
+  "rank": 85,
+  "flag": "🇦🇷"
+ },
+ {
+  "id": "alessandro-del-piero",
+  "name": "Alessandro Del Piero",
+  "goals": 346,
+  "rank": 86,
+  "flag": "🇮🇹"
+ },
+ {
+  "id": "son-heung-min",
+  "name": "Son Heung-min",
+  "goals": 345,
+  "rank": 87,
+  "flag": "🇰🇷"
+ },
+ {
+  "id": "alexandre-lacazette",
+  "name": "Alexandre Lacazette",
+  "goals": 344,
+  "rank": 88,
+  "flag": null
+ },
+ {
+  "id": "robin-van-persie",
+  "name": "Robin van Persie",
+  "goals": 343,
+  "rank": 89,
+  "flag": null
+ },
+ {
+  "id": "bebeto",
+  "name": "Bebeto",
+  "goals": 342,
+  "rank": 90,
+  "flag": null
+ },
+ {
+  "id": "luis-fabiano",
+  "name": "Luis Fabiano",
+  "goals": 341,
+  "rank": 91,
+  "flag": null
+ },
+ {
+  "id": "jared-borgetti",
+  "name": "Jared Borgetti",
+  "goals": 340,
+  "rank": 92,
+  "flag": null
+ },
+ {
+  "id": "jose-saturnino-cardozo",
+  "name": "José Saturnino Cardozo",
+  "goals": 339,
+  "rank": 93,
+  "flag": null
+ },
+ {
+  "id": "miroslav-klose",
+  "name": "Miroslav Klose",
+  "goals": 339,
+  "rank": 94,
+  "flag": "🇩🇪"
+ },
+ {
+  "id": "jamie-vardy",
+  "name": "Jamie Vardy",
+  "goals": 338,
+  "rank": 95,
+  "flag": null
+ },
+ {
+  "id": "hernan-crespo",
+  "name": "Hernán Crespo",
+  "goals": 337,
+  "rank": 96,
+  "flag": "🇦🇷"
+ },
+ {
+  "id": "roque-santa-cruz",
+  "name": "Roque Santa Cruz",
+  "goals": 336,
+  "rank": 97,
+  "flag": null
+ },
+ {
+  "id": "carlos-tevez",
+  "name": "Carlos Tevez",
+  "goals": 335,
+  "rank": 98,
+  "flag": "🇦🇷"
+ },
+ {
+  "id": "kenny-dalglish",
+  "name": "Kenny Dalglish",
+  "goals": 334,
+  "rank": 99,
+  "flag": null
+ },
+ {
+  "id": "wissam-ben-yedder",
+  "name": "Wissam Ben Yedder",
+  "goals": 333,
+  "rank": 100,
+  "flag": null
+ },
+ {
+  "id": "sadio-mane",
+  "name": "Sadio Mané",
+  "goals": 332,
+  "rank": 101,
+  "flag": "🇸🇳"
+ },
+ {
+  "id": "dries-mertens",
+  "name": "Dries Mertens",
+  "goals": 331,
+  "rank": 102,
+  "flag": null
+ },
+ {
+  "id": "gary-lineker",
+  "name": "Gary Lineker",
+  "goals": 330,
+  "rank": 103,
+  "flag": null
+ },
+ {
+  "id": "diego-forlan",
+  "name": "Diego Forlán",
+  "goals": 329,
+  "rank": 104,
+  "flag": "🇺🇾"
+ },
+ {
+  "id": "paolo-guerrero",
+  "name": "Paolo Guerrero",
+  "goals": 328,
+  "rank": 105,
+  "flag": null
+ },
+ {
+  "id": "youssef-el-arabi",
+  "name": "Youssef El-Arabi",
+  "goals": 327,
+  "rank": 106,
+  "flag": null
+ },
+ {
+  "id": "luuk-de-jong",
+  "name": "Luuk de Jong",
+  "goals": 326,
+  "rank": 107,
+  "flag": null
+ },
+ {
+  "id": "mauro-icardi",
+  "name": "Mauro Icardi",
+  "goals": 325,
+  "rank": 108,
+  "flag": null
+ },
+ {
+  "id": "francesco-totti",
+  "name": "Francesco Totti",
+  "goals": 324,
+  "rank": 109,
+  "flag": "🇮🇹"
+ },
+ {
+  "id": "alexis-sanchez",
+  "name": "Alexis Sánchez",
+  "goals": 323,
+  "rank": 110,
+  "flag": "🇨🇱"
+ },
+ {
+  "id": "filippo-inzaghi",
+  "name": "Filippo Inzaghi",
+  "goals": 322,
+  "rank": 111,
+  "flag": null
+ },
+ {
+  "id": "dusan-tadic",
+  "name": "Dušan Tadić",
+  "goals": 321,
+  "rank": 112,
+  "flag": null
+ },
+ {
+  "id": "denis-law",
+  "name": "Denis Law",
+  "goals": 320,
+  "rank": 113,
+  "flag": null
+ },
+ {
+  "id": "bas-dost",
+  "name": "Bas Dost",
+  "goals": 319,
+  "rank": 114,
+  "flag": null
+ },
+ {
+  "id": "salomon-rondon",
+  "name": "Salomón Rondón",
+  "goals": 318,
+  "rank": 115,
+  "flag": null
+ },
+ {
+  "id": "martin-palermo",
+  "name": "Martín Palermo",
+  "goals": 317,
+  "rank": 116,
+  "flag": null
+ },
+ {
+  "id": "abderrazak-hamdallah",
+  "name": "Abderrazak Hamdallah",
+  "goals": 316,
+  "rank": 117,
+  "flag": null
+ },
+ {
+  "id": "omar-al-somah",
+  "name": "Omar Al Somah",
+  "goals": 315,
+  "rank": 118,
+  "flag": null
+ },
+ {
+  "id": "marco-reus",
+  "name": "Marco Reus",
+  "goals": 314,
+  "rank": 119,
+  "flag": null
+ },
+ {
+  "id": "miguel-borja",
+  "name": "Miguel Borja",
+  "goals": 313,
+  "rank": 120,
+  "flag": null
+ },
+ {
+  "id": "ronaldinho",
+  "name": "Ronaldinho",
+  "goals": 313,
+  "rank": 121,
+  "flag": "🇧🇷"
+ },
+ {
+  "id": "iago-aspas",
+  "name": "Iago Aspas",
+  "goals": 312,
+  "rank": 122,
+  "flag": null
+ },
+ {
+  "id": "enner-valencia",
+  "name": "Enner Valencia",
+  "goals": 311,
+  "rank": 123,
+  "flag": null
+ },
+ {
+  "id": "lautaro-martinez",
+  "name": "Lautaro Martínez",
+  "goals": 310,
+  "rank": 124,
+  "flag": "🇦🇷"
+ },
+ {
+  "id": "gabriel-barbosa",
+  "name": "Gabriel Barbosa",
+  "goals": 309,
+  "rank": 125,
+  "flag": null
+ },
+ {
+  "id": "roberto-firmino",
+  "name": "Roberto Firmino",
+  "goals": 308,
+  "rank": 126,
+  "flag": null
+ },
+ {
+  "id": "christian-benteke",
+  "name": "Christian Benteke",
+  "goals": 307,
+  "rank": 127,
+  "flag": null
+ },
+ {
+  "id": "josef-martinez",
+  "name": "Josef Martínez",
+  "goals": 306,
+  "rank": 128,
+  "flag": null
+ },
+ {
+  "id": "marko-arnautovic",
+  "name": "Marko Arnautović",
+  "goals": 305,
+  "rank": 129,
+  "flag": null
+ },
+ {
+  "id": "alvaro-morata",
+  "name": "Álvaro Morata",
+  "goals": 304,
+  "rank": 130,
+  "flag": null
+ },
+ {
+  "id": "marco-van-basten",
+  "name": "Marco van Basten",
+  "goals": 301,
+  "rank": 131,
+  "flag": "🇳🇱"
+ },
+ {
+  "id": "riyad-mahrez",
+  "name": "Riyad Mahrez",
+  "goals": 300,
+  "rank": 132,
+  "flag": "🇩🇿"
+ },
+ {
+  "id": "fernando-torres",
+  "name": "Fernando Torres",
+  "goals": 299,
+  "rank": 133,
+  "flag": "🇪🇸"
+ },
+ {
+  "id": "javier-hernandez",
+  "name": "Javier Hernández",
+  "goals": 298,
+  "rank": 134,
+  "flag": "🇲🇽"
+ },
+ {
+  "id": "andrej-kramaric",
+  "name": "Andrej Kramarić",
+  "goals": 297,
+  "rank": 135,
+  "flag": null
+ },
+ {
+  "id": "aleksandar-mitrovic",
+  "name": "Aleksandar Mitrović",
+  "goals": 296,
+  "rank": 136,
+  "flag": null
+ },
+ {
+  "id": "memphis-depay",
+  "name": "Memphis Depay",
+  "goals": 295,
+  "rank": 137,
+  "flag": null
+ },
+ {
+  "id": "cristhian-stuani",
+  "name": "Cristhian Stuani",
+  "goals": 294,
+  "rank": 138,
+  "flag": null
+ },
+ {
+  "id": "raheem-sterling",
+  "name": "Raheem Sterling",
+  "goals": 293,
+  "rank": 139,
+  "flag": null
+ },
+ {
+  "id": "bruno-fernandes",
+  "name": "Bruno Fernandes",
+  "goals": 292,
+  "rank": 140,
+  "flag": "🇵🇹"
+ },
+ {
+  "id": "angel-di-maria",
+  "name": "Ángel Di María",
+  "goals": 291,
+  "rank": 141,
+  "flag": "🇦🇷"
+ },
+ {
+  "id": "mislav-orsic",
+  "name": "Mislav Oršić",
+  "goals": 290,
+  "rank": 142,
+  "flag": null
+ },
+ {
+  "id": "teemu-pukki",
+  "name": "Teemu Pukki",
+  "goals": 289,
+  "rank": 143,
+  "flag": null
+ },
+ {
+  "id": "kevin-gameiro",
+  "name": "Kevin Gameiro",
+  "goals": 288,
+  "rank": 144,
+  "flag": null
+ },
+ {
+  "id": "cedric-bakambu",
+  "name": "Cédric Bakambu",
+  "goals": 287,
+  "rank": 145,
+  "flag": null
+ },
+ {
+  "id": "anderson-talisca",
+  "name": "Anderson Talisca",
+  "goals": 286,
+  "rank": 146,
+  "flag": null
+ },
+ {
+  "id": "wu-lei",
+  "name": "Wu Lei",
+  "goals": 285,
+  "rank": 147,
+  "flag": null
+ },
+ {
+  "id": "mehdi-taremi",
+  "name": "Mehdi Taremi",
+  "goals": 284,
+  "rank": 148,
+  "flag": null
+ },
+ {
+  "id": "sardar-azmoun",
+  "name": "Sardar Azmoun",
+  "goals": 283,
+  "rank": 149,
+  "flag": null
+ },
+ {
+  "id": "yuya-osako",
+  "name": "Yuya Osako",
+  "goals": 282,
+  "rank": 150,
+  "flag": null
+ },
+ {
+  "id": "roberto-baggio",
+  "name": "Roberto Baggio",
+  "goals": 281,
+  "rank": 151,
+  "flag": "🇮🇹"
+ },
+ {
+  "id": "edin-visca",
+  "name": "Edin Višća",
+  "goals": 280,
+  "rank": 152,
+  "flag": null
+ },
+ {
+  "id": "duvan-zapata",
+  "name": "Duván Zapata",
+  "goals": 279,
+  "rank": 153,
+  "flag": null
+ },
+ {
+  "id": "luis-muriel",
+  "name": "Luis Muriel",
+  "goals": 278,
+  "rank": 154,
+  "flag": null
+ },
+ {
+  "id": "raul-jimenez",
+  "name": "Raúl Jiménez",
+  "goals": 277,
+  "rank": 155,
+  "flag": null
+ },
+ {
+  "id": "carlos-vela",
+  "name": "Carlos Vela",
+  "goals": 276,
+  "rank": 156,
+  "flag": null
+ },
+ {
+  "id": "eduardo-vargas",
+  "name": "Eduardo Vargas",
+  "goals": 275,
+  "rank": 157,
+  "flag": null
+ },
+ {
+  "id": "lucas-pratto",
+  "name": "Lucas Pratto",
+  "goals": 274,
+  "rank": 158,
+  "flag": null
+ },
+ {
+  "id": "dario-benedetto",
+  "name": "Darío Benedetto",
+  "goals": 273,
+  "rank": 159,
+  "flag": null
+ },
+ {
+  "id": "ignacio-scocco",
+  "name": "Ignacio Scocco",
+  "goals": 272,
+  "rank": 160,
+  "flag": null
+ },
+ {
+  "id": "rodrigo-palacio",
+  "name": "Rodrigo Palacio",
+  "goals": 271,
+  "rank": 161,
+  "flag": null
+ },
+ {
+  "id": "landon-donovan",
+  "name": "Landon Donovan",
+  "goals": 270,
+  "rank": 162,
+  "flag": null
+ },
+ {
+  "id": "clint-dempsey",
+  "name": "Clint Dempsey",
+  "goals": 269,
+  "rank": 163,
+  "flag": null
+ },
+ {
+  "id": "tim-cahill",
+  "name": "Tim Cahill",
+  "goals": 268,
+  "rank": 164,
+  "flag": null
+ },
+ {
+  "id": "humberto-suazo",
+  "name": "Humberto Suazo",
+  "goals": 267,
+  "rank": 165,
+  "flag": null
+ },
+ {
+  "id": "marcelo-salas",
+  "name": "Marcelo Salas",
+  "goals": 266,
+  "rank": 166,
+  "flag": "🇨🇱"
+ },
+ {
+  "id": "enzo-francescoli",
+  "name": "Enzo Francescoli",
+  "goals": 265,
+  "rank": 167,
+  "flag": "🇺🇾"
+ },
+ {
+  "id": "oribe-peralta",
+  "name": "Oribe Peralta",
+  "goals": 264,
+  "rank": 168,
+  "flag": null
+ },
+ {
+  "id": "cuauhtemoc-blanco",
+  "name": "Cuauhtémoc Blanco",
+  "goals": 263,
+  "rank": 169,
+  "flag": "🇲🇽"
+ },
+ {
+  "id": "quini",
+  "name": "Quini",
+  "goals": 262,
+  "rank": 170,
+  "flag": null
+ },
+ {
+  "id": "santillana",
+  "name": "Santillana",
+  "goals": 261,
+  "rank": 171,
+  "flag": null
+ },
+ {
+  "id": "emilio-butragueno",
+  "name": "Emilio Butragueño",
+  "goals": 260,
+  "rank": 172,
+  "flag": null
+ },
+ {
+  "id": "fernando-morientes",
+  "name": "Fernando Morientes",
+  "goals": 259,
+  "rank": 173,
+  "flag": null
+ },
+ {
+  "id": "aritz-aduriz",
+  "name": "Aritz Aduriz",
+  "goals": 258,
+  "rank": 174,
+  "flag": null
+ },
+ {
+  "id": "roberto-soldado",
+  "name": "Roberto Soldado",
+  "goals": 257,
+  "rank": 175,
+  "flag": null
+ },
+ {
+  "id": "alvaro-negredo",
+  "name": "Álvaro Negredo",
+  "goals": 256,
+  "rank": 176,
+  "flag": null
+ },
+ {
+  "id": "diego-costa",
+  "name": "Diego Costa",
+  "goals": 255,
+  "rank": 177,
+  "flag": null
+ },
+ {
+  "id": "pedro-rodriguez",
+  "name": "Pedro Rodríguez",
+  "goals": 254,
+  "rank": 178,
+  "flag": null
+ },
+ {
+  "id": "cesc-fabregas",
+  "name": "Cesc Fàbregas",
+  "goals": 253,
+  "rank": 179,
+  "flag": null
+ },
+ {
+  "id": "frank-lampard",
+  "name": "Frank Lampard",
+  "goals": 252,
+  "rank": 180,
+  "flag": null
+ },
+ {
+  "id": "steven-gerrard",
+  "name": "Steven Gerrard",
+  "goals": 251,
+  "rank": 181,
+  "flag": null
+ },
+ {
+  "id": "michael-owen",
+  "name": "Michael Owen",
+  "goals": 250,
+  "rank": 182,
+  "flag": null
+ },
+ {
+  "id": "jermain-defoe",
+  "name": "Jermain Defoe",
+  "goals": 249,
+  "rank": 183,
+  "flag": null
+ },
+ {
+  "id": "andy-cole",
+  "name": "Andy Cole",
+  "goals": 248,
+  "rank": 184,
+  "flag": null
+ },
+ {
+  "id": "robbie-fowler",
+  "name": "Robbie Fowler",
+  "goals": 247,
+  "rank": 185,
+  "flag": null
+ },
+ {
+  "id": "teddy-sheringham",
+  "name": "Teddy Sheringham",
+  "goals": 246,
+  "rank": 186,
+  "flag": null
+ },
+ {
+  "id": "les-ferdinand",
+  "name": "Les Ferdinand",
+  "goals": 245,
+  "rank": 187,
+  "flag": null
+ },
+ {
+  "id": "dwight-yorke",
+  "name": "Dwight Yorke",
+  "goals": 244,
+  "rank": 188,
+  "flag": null
+ },
+ {
+  "id": "nicolas-anelka",
+  "name": "Nicolas Anelka",
+  "goals": 243,
+  "rank": 189,
+  "flag": null
+ },
+ {
+  "id": "david-trezeguet",
+  "name": "David Trezeguet",
+  "goals": 242,
+  "rank": 190,
+  "flag": null
+ },
+ {
+  "id": "jean-pierre-papin",
+  "name": "Jean-Pierre Papin",
+  "goals": 241,
+  "rank": 191,
+  "flag": null
+ },
+ {
+  "id": "pauleta",
+  "name": "Pauleta",
+  "goals": 240,
+  "rank": 192,
+  "flag": null
+ },
+ {
+  "id": "nuno-gomes",
+  "name": "Nuno Gomes",
+  "goals": 239,
+  "rank": 193,
+  "flag": null
+ },
+ {
+  "id": "jonas",
+  "name": "Jonas",
+  "goals": 238,
+  "rank": 194,
+  "flag": null
+ },
+ {
+  "id": "kaka",
+  "name": "Kaká",
+  "goals": 237,
+  "rank": 195,
+  "flag": "🇧🇷"
+ },
+ {
+  "id": "careca",
+  "name": "Careca",
+  "goals": 236,
+  "rank": 196,
+  "flag": null
+ },
+ {
+  "id": "hristo-stoichkov",
+  "name": "Hristo Stoichkov",
+  "goals": 235,
+  "rank": 197,
+  "flag": null
+ },
+ {
+  "id": "davor-suker",
+  "name": "Davor Šuker",
+  "goals": 234,
+  "rank": 198,
+  "flag": null
+ },
+ {
+  "id": "george-weah",
+  "name": "George Weah",
+  "goals": 233,
+  "rank": 199,
+  "flag": "🇱🇷"
+ },
+ {
+  "id": "dennis-bergkamp",
+  "name": "Dennis Bergkamp",
+  "goals": 232,
+  "rank": 200,
+  "flag": "🇳🇱"
+ }
+]

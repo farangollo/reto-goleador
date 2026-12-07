@@ -1,0 +1,990 @@
+[
+  {
+    "id": "p001",
+    "name": "Kian Galiano",
+    "tier": "elite",
+    "stats": {
+      "carrera": 815,
+      "liga": 543,
+      "copa": 80,
+      "seleccion": 103,
+      "mundiales": 14,
+      "finales": 9,
+      "faltas": 10,
+      "penaltis": 45,
+      "cabeza": 56,
+      "derbis": 73,
+      "hattricks": 11,
+      "lejos": 5
+    }
+  },
+  {
+    "id": "p002",
+    "name": "Elian Herrera",
+    "tier": "elite",
+    "stats": {
+      "carrera": 752,
+      "liga": 581,
+      "copa": 111,
+      "seleccion": 75,
+      "mundiales": 4,
+      "finales": 3,
+      "faltas": 23,
+      "penaltis": 131,
+      "cabeza": 144,
+      "derbis": 76,
+      "hattricks": 8,
+      "lejos": 10
+    }
+  },
+  {
+    "id": "p003",
+    "name": "Joel Galiano",
+    "tier": "elite",
+    "stats": {
+      "carrera": 816,
+      "liga": 608,
+      "copa": 95,
+      "seleccion": 172,
+      "mundiales": 2,
+      "finales": 0,
+      "faltas": 11,
+      "penaltis": 123,
+      "cabeza": 134,
+      "derbis": 58,
+      "hattricks": 26,
+      "lejos": 25
+    }
+  },
+  {
+    "id": "p004",
+    "name": "Omar Ibarra",
+    "tier": "elite",
+    "stats": {
+      "carrera": 658,
+      "liga": 525,
+      "copa": 67,
+      "seleccion": 142,
+      "mundiales": 14,
+      "finales": 3,
+      "faltas": 13,
+      "penaltis": 48,
+      "cabeza": 129,
+      "derbis": 58,
+      "hattricks": 19,
+      "lejos": 23
+    }
+  },
+  {
+    "id": "p005",
+    "name": "Nico Lasso",
+    "tier": "elite",
+    "stats": {
+      "carrera": 775,
+      "liga": 563,
+      "copa": 133,
+      "seleccion": 131,
+      "mundiales": 13,
+      "finales": 11,
+      "faltas": 12,
+      "penaltis": 40,
+      "cabeza": 66,
+      "derbis": 36,
+      "hattricks": 25,
+      "lejos": 33
+    }
+  },
+  {
+    "id": "p006",
+    "name": "Dario Dorado",
+    "tier": "elite",
+    "stats": {
+      "carrera": 771,
+      "liga": 506,
+      "copa": 88,
+      "seleccion": 165,
+      "mundiales": 17,
+      "finales": 0,
+      "faltas": 30,
+      "penaltis": 101,
+      "cabeza": 142,
+      "derbis": 45,
+      "hattricks": 16,
+      "lejos": 20
+    }
+  },
+  {
+    "id": "p007",
+    "name": "Aldo Valcárcel",
+    "tier": "elite",
+    "stats": {
+      "carrera": 866,
+      "liga": 682,
+      "copa": 152,
+      "seleccion": 89,
+      "mundiales": 21,
+      "finales": 12,
+      "faltas": 16,
+      "penaltis": 95,
+      "cabeza": 52,
+      "derbis": 51,
+      "hattricks": 24,
+      "lejos": 36
+    }
+  },
+  {
+    "id": "p008",
+    "name": "Mateo Escobar",
+    "tier": "elite",
+    "stats": {
+      "carrera": 674,
+      "liga": 420,
+      "copa": 134,
+      "seleccion": 136,
+      "mundiales": 4,
+      "finales": 3,
+      "faltas": 19,
+      "penaltis": 109,
+      "cabeza": 59,
+      "derbis": 59,
+      "hattricks": 21,
+      "lejos": 2
+    }
+  },
+  {
+    "id": "p009",
+    "name": "Mateo Cárcamo",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 551,
+      "liga": 365,
+      "copa": 58,
+      "seleccion": 70,
+      "mundiales": 4,
+      "finales": 1,
+      "faltas": 20,
+      "penaltis": 54,
+      "cabeza": 38,
+      "derbis": 40,
+      "hattricks": 7,
+      "lejos": 23
+    }
+  },
+  {
+    "id": "p010",
+    "name": "Teo Palacios",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 580,
+      "liga": 335,
+      "copa": 64,
+      "seleccion": 91,
+      "mundiales": 3,
+      "finales": 0,
+      "faltas": 2,
+      "penaltis": 101,
+      "cabeza": 46,
+      "derbis": 61,
+      "hattricks": 19,
+      "lejos": 4
+    }
+  },
+  {
+    "id": "p011",
+    "name": "Dario Escobar",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 476,
+      "liga": 365,
+      "copa": 43,
+      "seleccion": 64,
+      "mundiales": 0,
+      "finales": 4,
+      "faltas": 11,
+      "penaltis": 85,
+      "cabeza": 53,
+      "derbis": 39,
+      "hattricks": 10,
+      "lejos": 15
+    }
+  },
+  {
+    "id": "p012",
+    "name": "Uri Mendaña",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 497,
+      "liga": 338,
+      "copa": 84,
+      "seleccion": 58,
+      "mundiales": 4,
+      "finales": 3,
+      "faltas": 8,
+      "penaltis": 33,
+      "cabeza": 42,
+      "derbis": 34,
+      "hattricks": 2,
+      "lejos": 11
+    }
+  },
+  {
+    "id": "p013",
+    "name": "Kian Dorado",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 452,
+      "liga": 245,
+      "copa": 73,
+      "seleccion": 83,
+      "mundiales": 4,
+      "finales": 1,
+      "faltas": 4,
+      "penaltis": 74,
+      "cabeza": 86,
+      "derbis": 50,
+      "hattricks": 11,
+      "lejos": 4
+    }
+  },
+  {
+    "id": "p014",
+    "name": "Gael Ibarra",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 638,
+      "liga": 412,
+      "copa": 75,
+      "seleccion": 137,
+      "mundiales": 8,
+      "finales": 4,
+      "faltas": 13,
+      "penaltis": 97,
+      "cabeza": 106,
+      "derbis": 35,
+      "hattricks": 21,
+      "lejos": 5
+    }
+  },
+  {
+    "id": "p015",
+    "name": "Caio Herrera",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 426,
+      "liga": 211,
+      "copa": 35,
+      "seleccion": 58,
+      "mundiales": 0,
+      "finales": 4,
+      "faltas": 7,
+      "penaltis": 25,
+      "cabeza": 61,
+      "derbis": 19,
+      "hattricks": 6,
+      "lejos": 2
+    }
+  },
+  {
+    "id": "p016",
+    "name": "Joel Herrera",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 518,
+      "liga": 332,
+      "copa": 76,
+      "seleccion": 105,
+      "mundiales": 5,
+      "finales": 3,
+      "faltas": 3,
+      "penaltis": 76,
+      "cabeza": 89,
+      "derbis": 54,
+      "hattricks": 11,
+      "lejos": 8
+    }
+  },
+  {
+    "id": "p017",
+    "name": "Rafa Rentería",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 431,
+      "liga": 301,
+      "copa": 70,
+      "seleccion": 69,
+      "mundiales": 1,
+      "finales": 6,
+      "faltas": 9,
+      "penaltis": 50,
+      "cabeza": 57,
+      "derbis": 38,
+      "hattricks": 11,
+      "lejos": 19
+    }
+  },
+  {
+    "id": "p018",
+    "name": "Joel Ibarra",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 578,
+      "liga": 439,
+      "copa": 47,
+      "seleccion": 127,
+      "mundiales": 8,
+      "finales": 1,
+      "faltas": 7,
+      "penaltis": 99,
+      "cabeza": 82,
+      "derbis": 62,
+      "hattricks": 17,
+      "lejos": 25
+    }
+  },
+  {
+    "id": "p019",
+    "name": "Vico Fontán",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 484,
+      "liga": 335,
+      "copa": 46,
+      "seleccion": 69,
+      "mundiales": 8,
+      "finales": 3,
+      "faltas": 16,
+      "penaltis": 45,
+      "cabeza": 41,
+      "derbis": 46,
+      "hattricks": 14,
+      "lejos": 17
+    }
+  },
+  {
+    "id": "p020",
+    "name": "Fabio Mendaña",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 408,
+      "liga": 255,
+      "copa": 39,
+      "seleccion": 81,
+      "mundiales": 6,
+      "finales": 4,
+      "faltas": 8,
+      "penaltis": 71,
+      "cabeza": 45,
+      "derbis": 30,
+      "hattricks": 13,
+      "lejos": 17
+    }
+  },
+  {
+    "id": "p021",
+    "name": "Teo Zamudio",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 626,
+      "liga": 289,
+      "copa": 62,
+      "seleccion": 105,
+      "mundiales": 3,
+      "finales": 1,
+      "faltas": 11,
+      "penaltis": 41,
+      "cabeza": 86,
+      "derbis": 31,
+      "hattricks": 18,
+      "lejos": 17
+    }
+  },
+  {
+    "id": "p022",
+    "name": "Iker Ortuño",
+    "tier": "fuerte",
+    "stats": {
+      "carrera": 444,
+      "liga": 224,
+      "copa": 67,
+      "seleccion": 71,
+      "mundiales": 10,
+      "finales": 5,
+      "faltas": 7,
+      "penaltis": 45,
+      "cabeza": 84,
+      "derbis": 28,
+      "hattricks": 6,
+      "lejos": 8
+    }
+  },
+  {
+    "id": "p023",
+    "name": "Leo Escobar",
+    "tier": "medio",
+    "stats": {
+      "carrera": 326,
+      "liga": 188,
+      "copa": 29,
+      "seleccion": 36,
+      "mundiales": 4,
+      "finales": 2,
+      "faltas": 4,
+      "penaltis": 27,
+      "cabeza": 63,
+      "derbis": 30,
+      "hattricks": 9,
+      "lejos": 2
+    }
+  },
+  {
+    "id": "p024",
+    "name": "Omar Palacios",
+    "tier": "medio",
+    "stats": {
+      "carrera": 252,
+      "liga": 123,
+      "copa": 34,
+      "seleccion": 52,
+      "mundiales": 4,
+      "finales": 2,
+      "faltas": 1,
+      "penaltis": 39,
+      "cabeza": 42,
+      "derbis": 28,
+      "hattricks": 6,
+      "lejos": 10
+    }
+  },
+  {
+    "id": "p025",
+    "name": "Rafa Dorado",
+    "tier": "medio",
+    "stats": {
+      "carrera": 255,
+      "liga": 135,
+      "copa": 25,
+      "seleccion": 46,
+      "mundiales": 6,
+      "finales": 1,
+      "faltas": 6,
+      "penaltis": 29,
+      "cabeza": 31,
+      "derbis": 11,
+      "hattricks": 8,
+      "lejos": 5
+    }
+  },
+  {
+    "id": "p026",
+    "name": "Joel Jaramillo",
+    "tier": "medio",
+    "stats": {
+      "carrera": 285,
+      "liga": 152,
+      "copa": 41,
+      "seleccion": 43,
+      "mundiales": 5,
+      "finales": 1,
+      "faltas": 5,
+      "penaltis": 45,
+      "cabeza": 55,
+      "derbis": 21,
+      "hattricks": 3,
+      "lejos": 13
+    }
+  },
+  {
+    "id": "p027",
+    "name": "Uri Herrera",
+    "tier": "medio",
+    "stats": {
+      "carrera": 327,
+      "liga": 203,
+      "copa": 27,
+      "seleccion": 49,
+      "mundiales": 6,
+      "finales": 4,
+      "faltas": 10,
+      "penaltis": 30,
+      "cabeza": 65,
+      "derbis": 23,
+      "hattricks": 4,
+      "lejos": 5
+    }
+  },
+  {
+    "id": "p028",
+    "name": "Dario Navarro",
+    "tier": "medio",
+    "stats": {
+      "carrera": 301,
+      "liga": 225,
+      "copa": 51,
+      "seleccion": 56,
+      "mundiales": 2,
+      "finales": 0,
+      "faltas": 5,
+      "penaltis": 31,
+      "cabeza": 32,
+      "derbis": 24,
+      "hattricks": 8,
+      "lejos": 2
+    }
+  },
+  {
+    "id": "p029",
+    "name": "Leo Fontán",
+    "tier": "medio",
+    "stats": {
+      "carrera": 365,
+      "liga": 200,
+      "copa": 45,
+      "seleccion": 38,
+      "mundiales": 1,
+      "finales": 1,
+      "faltas": 1,
+      "penaltis": 53,
+      "cabeza": 66,
+      "derbis": 18,
+      "hattricks": 12,
+      "lejos": 16
+    }
+  },
+  {
+    "id": "p030",
+    "name": "Bruno Ibarra",
+    "tier": "medio",
+    "stats": {
+      "carrera": 230,
+      "liga": 117,
+      "copa": 39,
+      "seleccion": 43,
+      "mundiales": 4,
+      "finales": 0,
+      "faltas": 9,
+      "penaltis": 20,
+      "cabeza": 15,
+      "derbis": 18,
+      "hattricks": 6,
+      "lejos": 10
+    }
+  },
+  {
+    "id": "p031",
+    "name": "Teo Jaramillo",
+    "tier": "medio",
+    "stats": {
+      "carrera": 348,
+      "liga": 208,
+      "copa": 65,
+      "seleccion": 59,
+      "mundiales": 3,
+      "finales": 0,
+      "faltas": 9,
+      "penaltis": 58,
+      "cabeza": 40,
+      "derbis": 28,
+      "hattricks": 10,
+      "lejos": 7
+    }
+  },
+  {
+    "id": "p032",
+    "name": "Bruno Tarifa",
+    "tier": "medio",
+    "stats": {
+      "carrera": 285,
+      "liga": 141,
+      "copa": 23,
+      "seleccion": 43,
+      "mundiales": 0,
+      "finales": 3,
+      "faltas": 2,
+      "penaltis": 47,
+      "cabeza": 50,
+      "derbis": 33,
+      "hattricks": 7,
+      "lejos": 5
+    }
+  },
+  {
+    "id": "p033",
+    "name": "Iker Rentería",
+    "tier": "medio",
+    "stats": {
+      "carrera": 319,
+      "liga": 232,
+      "copa": 38,
+      "seleccion": 68,
+      "mundiales": 8,
+      "finales": 1,
+      "faltas": 5,
+      "penaltis": 29,
+      "cabeza": 60,
+      "derbis": 37,
+      "hattricks": 4,
+      "lejos": 5
+    }
+  },
+  {
+    "id": "p034",
+    "name": "Caio Valcárcel",
+    "tier": "medio",
+    "stats": {
+      "carrera": 363,
+      "liga": 201,
+      "copa": 41,
+      "seleccion": 44,
+      "mundiales": 5,
+      "finales": 2,
+      "faltas": 5,
+      "penaltis": 37,
+      "cabeza": 43,
+      "derbis": 22,
+      "hattricks": 10,
+      "lejos": 9
+    }
+  },
+  {
+    "id": "p035",
+    "name": "Elian Ortuño",
+    "tier": "medio",
+    "stats": {
+      "carrera": 344,
+      "liga": 226,
+      "copa": 66,
+      "seleccion": 71,
+      "mundiales": 5,
+      "finales": 1,
+      "faltas": 8,
+      "penaltis": 27,
+      "cabeza": 24,
+      "derbis": 40,
+      "hattricks": 2,
+      "lejos": 7
+    }
+  },
+  {
+    "id": "p036",
+    "name": "Elian Uribe",
+    "tier": "medio",
+    "stats": {
+      "carrera": 240,
+      "liga": 116,
+      "copa": 45,
+      "seleccion": 45,
+      "mundiales": 2,
+      "finales": 1,
+      "faltas": 8,
+      "penaltis": 32,
+      "cabeza": 30,
+      "derbis": 24,
+      "hattricks": 6,
+      "lejos": 5
+    }
+  },
+  {
+    "id": "p037",
+    "name": "Omar Mendaña",
+    "tier": "medio",
+    "stats": {
+      "carrera": 338,
+      "liga": 205,
+      "copa": 53,
+      "seleccion": 50,
+      "mundiales": 6,
+      "finales": 5,
+      "faltas": 11,
+      "penaltis": 36,
+      "cabeza": 55,
+      "derbis": 33,
+      "hattricks": 8,
+      "lejos": 1
+    }
+  },
+  {
+    "id": "p038",
+    "name": "Nico Escobar",
+    "tier": "medio",
+    "stats": {
+      "carrera": 331,
+      "liga": 254,
+      "copa": 42,
+      "seleccion": 60,
+      "mundiales": 1,
+      "finales": 2,
+      "faltas": 4,
+      "penaltis": 19,
+      "cabeza": 33,
+      "derbis": 36,
+      "hattricks": 7,
+      "lejos": 11
+    }
+  },
+  {
+    "id": "p039",
+    "name": "Joel Tarifa",
+    "tier": "medio",
+    "stats": {
+      "carrera": 384,
+      "liga": 210,
+      "copa": 48,
+      "seleccion": 62,
+      "mundiales": 9,
+      "finales": 4,
+      "faltas": 6,
+      "penaltis": 23,
+      "cabeza": 38,
+      "derbis": 31,
+      "hattricks": 9,
+      "lejos": 15
+    }
+  },
+  {
+    "id": "p040",
+    "name": "Uri Valcárcel",
+    "tier": "medio",
+    "stats": {
+      "carrera": 343,
+      "liga": 175,
+      "copa": 66,
+      "seleccion": 53,
+      "mundiales": 8,
+      "finales": 1,
+      "faltas": 4,
+      "penaltis": 30,
+      "cabeza": 64,
+      "derbis": 29,
+      "hattricks": 11,
+      "lejos": 8
+    }
+  },
+  {
+    "id": "p041",
+    "name": "Iker Dorado",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 101,
+      "liga": 66,
+      "copa": 12,
+      "seleccion": 22,
+      "mundiales": 2,
+      "finales": 0,
+      "faltas": 4,
+      "penaltis": 14,
+      "cabeza": 11,
+      "derbis": 5,
+      "hattricks": 3,
+      "lejos": 4
+    }
+  },
+  {
+    "id": "p042",
+    "name": "Fabio Arroyo",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 140,
+      "liga": 79,
+      "copa": 18,
+      "seleccion": 16,
+      "mundiales": 1,
+      "finales": 1,
+      "faltas": 4,
+      "penaltis": 8,
+      "cabeza": 25,
+      "derbis": 16,
+      "hattricks": 3,
+      "lejos": 3
+    }
+  },
+  {
+    "id": "p043",
+    "name": "Quim Sandoval",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 209,
+      "liga": 109,
+      "copa": 22,
+      "seleccion": 44,
+      "mundiales": 3,
+      "finales": 1,
+      "faltas": 3,
+      "penaltis": 22,
+      "cabeza": 20,
+      "derbis": 18,
+      "hattricks": 5,
+      "lejos": 3
+    }
+  },
+  {
+    "id": "p044",
+    "name": "Gael Ortuño",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 99,
+      "liga": 78,
+      "copa": 17,
+      "seleccion": 13,
+      "mundiales": 1,
+      "finales": 0,
+      "faltas": 1,
+      "penaltis": 14,
+      "cabeza": 9,
+      "derbis": 5,
+      "hattricks": 1,
+      "lejos": 4
+    }
+  },
+  {
+    "id": "p045",
+    "name": "Dario Bellido",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 171,
+      "liga": 81,
+      "copa": 34,
+      "seleccion": 27,
+      "mundiales": 3,
+      "finales": 1,
+      "faltas": 6,
+      "penaltis": 30,
+      "cabeza": 26,
+      "derbis": 12,
+      "hattricks": 4,
+      "lejos": 3
+    }
+  },
+  {
+    "id": "p046",
+    "name": "Bruno Herrera",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 173,
+      "liga": 117,
+      "copa": 34,
+      "seleccion": 30,
+      "mundiales": 3,
+      "finales": 2,
+      "faltas": 4,
+      "penaltis": 16,
+      "cabeza": 31,
+      "derbis": 14,
+      "hattricks": 5,
+      "lejos": 5
+    }
+  },
+  {
+    "id": "p047",
+    "name": "Joel Ortuño",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 207,
+      "liga": 95,
+      "copa": 20,
+      "seleccion": 32,
+      "mundiales": 5,
+      "finales": 1,
+      "faltas": 5,
+      "penaltis": 32,
+      "cabeza": 40,
+      "derbis": 13,
+      "hattricks": 4,
+      "lejos": 4
+    }
+  },
+  {
+    "id": "p048",
+    "name": "Gael Valcárcel",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 179,
+      "liga": 98,
+      "copa": 35,
+      "seleccion": 36,
+      "mundiales": 1,
+      "finales": 2,
+      "faltas": 1,
+      "penaltis": 18,
+      "cabeza": 30,
+      "derbis": 11,
+      "hattricks": 6,
+      "lejos": 2
+    }
+  },
+  {
+    "id": "p049",
+    "name": "Iker Tarifa",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 111,
+      "liga": 80,
+      "copa": 11,
+      "seleccion": 11,
+      "mundiales": 0,
+      "finales": 0,
+      "faltas": 2,
+      "penaltis": 13,
+      "cabeza": 7,
+      "derbis": 8,
+      "hattricks": 2,
+      "lejos": 3
+    }
+  },
+  {
+    "id": "p050",
+    "name": "Dario Ibarra",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 160,
+      "liga": 82,
+      "copa": 25,
+      "seleccion": 31,
+      "mundiales": 1,
+      "finales": 2,
+      "faltas": 0,
+      "penaltis": 11,
+      "cabeza": 31,
+      "derbis": 7,
+      "hattricks": 3,
+      "lejos": 6
+    }
+  },
+  {
+    "id": "p051",
+    "name": "Hugo Mendaña",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 192,
+      "liga": 150,
+      "copa": 37,
+      "seleccion": 25,
+      "mundiales": 2,
+      "finales": 2,
+      "faltas": 5,
+      "penaltis": 21,
+      "cabeza": 19,
+      "derbis": 17,
+      "hattricks": 2,
+      "lejos": 1
+    }
+  },
+  {
+    "id": "p052",
+    "name": "Zeno Escobar",
+    "tier": "bajo",
+    "stats": {
+      "carrera": 138,
+      "liga": 88,
+      "copa": 25,
+      "seleccion": 29,
+      "mundiales": 3,
+      "finales": 2,
+      "faltas": 0,
+      "penaltis": 11,
+      "cabeza": 26,
+      "derbis": 10,
+      "hattricks": 1,
+      "lejos": 6
+    }
+  }
+]

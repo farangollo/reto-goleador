@@ -1,0 +1,27 @@
+{
+  "name": "reto-goleador",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/engine/",
+    "data": "node scripts/generate-players.mjs",
+    "calibrate:goles": "node scripts/calibrate-goles.mjs",
+    "calibrate:millon": "node scripts/calibrate-millon.mjs",
+    "calibrate:clasico": "node scripts/calibrate-clasico.mjs",
+    "calibrate": "node scripts/calibrate.mjs",
+    "photos": "node scripts/list-photos.mjs",
+    "extract": "node scripts/extract-players.mjs && node scripts/convert-real-data.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}

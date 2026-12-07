@@ -1,0 +1,50 @@
+// Pantalla principal: elegir reto.
+const RETOS = [
+  {
+    id: 'goleador', icon: '🎯', title: 'Reto Goleador', target: '15.000',
+    text: 'Reparte jugadores en 17 casillas con multiplicadores y una ruleta de liga. Los goles se revelan al elegir.',
+    tags: ['17 casillas', 'Ruleta', 'Muy difícil'],
+  },
+  {
+    id: 'goles', icon: '⚽', title: 'Reto de Goles', target: '30.000',
+    text: 'Te salen 10 jugadores al azar de una lista de 200 goleadores. Colócalos de ×1 a ×10 y descarta hasta 3.',
+    tags: ['10 casillas ×1 a ×10', '3 descartes', '200 jugadores', 'Muy difícil'],
+  },
+  {
+    id: 'clasico', icon: '🏆', title: 'El Clásico', target: 'Gana al Madrid',
+    text: 'Tú juegas con el Barça contra el Madrid. Primero eliges a tus 5 goleadores: fichas o descartas (1 descarte). Después se desvelan los 5 del Madrid, al azar. Si el Barça suma más goles, ganas.',
+    tags: ['Barça vs Madrid', '5 por equipo', '1 descarte', 'Madrid al azar'],
+  },
+  {
+    id: 'millon', icon: '💎', title: 'El Millón', target: '900.000',
+    text: 'Te salen 10 jugadores al azar de los 200 goleadores. Colócalos en casillas de ×100 a ×300 y usa tu único descarte con cabeza. Llegar a 900.000 es muy difícil.',
+    tags: ['10 casillas ×100 a ×300', '1 descarte', 'Muy difícil'],
+  },
+];
+
+export default function Home({ name, onPick, onRename }) {
+  return (
+    <main className="app home">
+      <header className="top">
+        <h1>Retos Goleadores</h1>
+        <div className="actions">
+          <button className="ghost player-chip" onClick={onRename} title="Cambiar nombre">👤 {name}</button>
+        </div>
+      </header>
+      <p className="home-lead">Elige un reto, <b>{name}</b>.</p>
+      <div className="retos">
+        {RETOS.map((r) => (
+          <button key={r.id} className="reto-card" onClick={() => onPick(r.id)}>
+            <span className="reto-icon" aria-hidden="true">{r.icon}</span>
+            <span className="reto-body">
+              <span className="reto-title">{r.title}</span>
+              <span className="reto-text">{r.text}</span>
+              <span className="reto-tags">{r.tags.map((t) => <i key={t}>{t}</i>)}</span>
+            </span>
+            <span className="reto-goal"><small>{r.id === 'clasico' ? 'Objetivo' : 'Meta'}</small><b>{r.target}</b>{r.id !== 'clasico' && <small>goles</small>}</span>
+          </button>
+        ))}
+      </div>
+    </main>
+  );
+}

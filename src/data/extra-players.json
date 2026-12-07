@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Raúl González",
+    "flag": "🇪🇸",
+    "region": "EUROPA",
+    "goals": 427,
+    "position": "SD / MCO",
+    "era": "LEYENDA",
+    "stats": {
+      "Carrera": 427,
+      "Champions": 71,
+      "Premier": 0,
+      "LaLiga": 228,
+      "SerieA": 0,
+      "Bundesliga": 40,
+      "Ligue1": 0,
+      "Eredivisie": 0,
+      "Selección": 44,
+      "América": 0,
+      "Faltas": 0,
+      "Penaltis": 0,
+      "Mundiales": 5,
+      "Final Champions": 2,
+      "Final Libertadores": 0,
+      "Final Mundial": 0,
+      "Cabeza": 0,
+      "Olímpicos": 0
+    },
+    "notes": {
+      "fullName": "Raúl González Blanco",
+      "verified": {
+        "LaLiga": "228 goles en 550 partidos (Wikipedia, infobox, liga doméstica)",
+        "Selección": "44 goles en 102 partidos con España (Wikipedia)",
+        "Champions": "71 goles, máximo goleador español de la historia (Wikipedia, texto de la cabecera)",
+        "Final Champions": "marcó en las finales de 2000 (Valencia) y 2002 (Bayer Leverkusen): al menos 1 gol en cada una, se cuentan 2",
+        "Carrera": "427 = 323 Real Madrid + 40 Schalke + 11 Al-Sadd + 9 Cosmos + 44 selección (tabla aportada por el usuario, todas las competiciones)",
+        "Bundesliga": "40 goles con el Schalke 04 en todas las competiciones (tabla aportada por el usuario; solo liga serían 28)"
+      },
+      "notVerifiedLiterally": {
+        "Mundiales": "5 goles (1998: 1, 2002: 3, 2006: 1) según dos resúmenes secundarios; no leído literalmente"
+      },
+      "noData": ["Faltas", "Penaltis", "Cabeza", "Olímpicos", "América"]
+    }
+  }
+]

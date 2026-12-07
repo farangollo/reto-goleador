@@ -1,0 +1,1806 @@
+{
+ "barca": [
+  {
+   "id": "barca-lionel-messi",
+   "name": "Lionel Messi",
+   "goals": 672,
+   "club": "barca",
+   "flag": "🇦🇷",
+   "years": "2004–2021",
+   "rank": 1
+  },
+  {
+   "id": "barca-cesar-rodriguez",
+   "name": "César Rodríguez",
+   "goals": 230,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1942–1955",
+   "rank": 2
+  },
+  {
+   "id": "barca-luis-suarez",
+   "name": "Luis Suárez",
+   "goals": 198,
+   "club": "barca",
+   "flag": "🇺🇾",
+   "years": "2014–2020",
+   "rank": 3
+  },
+  {
+   "id": "barca-laszlo-kubala",
+   "name": "László Kubala",
+   "goals": 194,
+   "club": "barca",
+   "flag": "🇭🇺",
+   "years": "1950–1961",
+   "rank": 4
+  },
+  {
+   "id": "barca-mariano-martin",
+   "name": "Mariano Martín",
+   "goals": 132,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1939–1948",
+   "rank": 5
+  },
+  {
+   "id": "barca-samuel-eto-o",
+   "name": "Samuel Eto'o",
+   "goals": 130,
+   "club": "barca",
+   "flag": "🇨🇲",
+   "years": "2004–2009",
+   "rank": 6
+  },
+  {
+   "id": "barca-rivaldo",
+   "name": "Rivaldo",
+   "goals": 130,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "1997–2002",
+   "rank": 7
+  },
+  {
+   "id": "barca-carles-rexach",
+   "name": "Carles Rexach",
+   "goals": 122,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1964–1981",
+   "rank": 8
+  },
+  {
+   "id": "barca-josep-escola",
+   "name": "Josep Escolà",
+   "goals": 121,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1934–1948",
+   "rank": 9
+  },
+  {
+   "id": "barca-patrick-kluivert",
+   "name": "Patrick Kluivert",
+   "goals": 121,
+   "club": "barca",
+   "flag": "🇳🇱",
+   "years": "1998–2004",
+   "rank": 10
+  },
+  {
+   "id": "barca-robert-lewandowski",
+   "name": "Robert Lewandowski",
+   "goals": 120,
+   "club": "barca",
+   "flag": "🇵🇱",
+   "years": "2022–2026",
+   "rank": 11
+  },
+  {
+   "id": "barca-hristo-stoichkov",
+   "name": "Hristo Stoichkov",
+   "goals": 117,
+   "club": "barca",
+   "flag": "🇧🇬",
+   "years": "1990–1998",
+   "rank": 12
+  },
+  {
+   "id": "barca-estanislao-basora",
+   "name": "Estanislao Basora",
+   "goals": 113,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1946–1958",
+   "rank": 13
+  },
+  {
+   "id": "barca-luis-enrique",
+   "name": "Luis Enrique",
+   "goals": 108,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1996–2004",
+   "rank": 14
+  },
+  {
+   "id": "barca-eulogio-martinez",
+   "name": "Eulogio Martínez",
+   "goals": 106,
+   "club": "barca",
+   "flag": "🇵🇾",
+   "years": "1956–1962",
+   "rank": 15
+  },
+  {
+   "id": "barca-jose-zaldua",
+   "name": "José Zaldúa",
+   "goals": 106,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1961–1971",
+   "rank": 16
+  },
+  {
+   "id": "barca-evaristo",
+   "name": "Evaristo",
+   "goals": 105,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "1957–1962",
+   "rank": 17
+  },
+  {
+   "id": "barca-neymar",
+   "name": "Neymar",
+   "goals": 105,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "2013–2017",
+   "rank": 18
+  },
+  {
+   "id": "barca-juan-asensi",
+   "name": "Juan Asensi",
+   "goals": 101,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1970–1981",
+   "rank": 19
+  },
+  {
+   "id": "barca-raphinha",
+   "name": "Raphinha",
+   "goals": 100,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "2022–2027",
+   "rank": 20
+  },
+  {
+   "id": "barca-pedro-eliezer",
+   "name": "Pedro Eliezer",
+   "goals": 99,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2007–2016",
+   "rank": 21
+  },
+  {
+   "id": "barca-jose-bakero",
+   "name": "José Bakero",
+   "goals": 94,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1988–1997",
+   "rank": 22
+  },
+  {
+   "id": "barca-ronaldinho",
+   "name": "Ronaldinho",
+   "goals": 93,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "2003–2008",
+   "rank": 23
+  },
+  {
+   "id": "barca-justo-tejada",
+   "name": "Justo Tejada",
+   "goals": 92,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1953–1961",
+   "rank": 24
+  },
+  {
+   "id": "barca-josep-samitier",
+   "name": "Josep Samitier",
+   "goals": 89,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1919–1932",
+   "rank": 25
+  },
+  {
+   "id": "barca-bernhard-schuster",
+   "name": "Bernhard Schuster",
+   "goals": 89,
+   "club": "barca",
+   "flag": "🇩🇪",
+   "years": "1980–1988",
+   "rank": 26
+  },
+  {
+   "id": "barca-ronald-koeman",
+   "name": "Ronald Koeman",
+   "goals": 88,
+   "club": "barca",
+   "flag": "🇳🇱",
+   "years": "1989–1995",
+   "rank": 27
+  },
+  {
+   "id": "barca-julio-salinas",
+   "name": "Julio Salinas",
+   "goals": 85,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1988–1994",
+   "rank": 28
+  },
+  {
+   "id": "barca-xavi",
+   "name": "Xavi",
+   "goals": 85,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1997–2015",
+   "rank": 29
+  },
+  {
+   "id": "barca-angel-arocha",
+   "name": "Ángel Arocha",
+   "goals": 83,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1927–1933",
+   "rank": 30
+  },
+  {
+   "id": "barca-sandor-kocsis",
+   "name": "Sándor Kocsis",
+   "goals": 81,
+   "club": "barca",
+   "flag": "🇭🇺",
+   "years": "1958–1966",
+   "rank": 31
+  },
+  {
+   "id": "barca-aitor-begiristain",
+   "name": "Aitor Begiristain",
+   "goals": 81,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1988–1995",
+   "rank": 32
+  },
+  {
+   "id": "barca-luis-suarez-miramontes",
+   "name": "Luis Suárez Miramontes",
+   "goals": 80,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1953–1961",
+   "rank": 33
+  },
+  {
+   "id": "barca-ramon-villaverde",
+   "name": "Ramón Villaverde",
+   "goals": 75,
+   "club": "barca",
+   "flag": "🇺🇾",
+   "years": "1954–1963",
+   "rank": 34
+  },
+  {
+   "id": "barca-quini",
+   "name": "Quini",
+   "goals": 73,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1980–1984",
+   "rank": 35
+  },
+  {
+   "id": "barca-javier-saviola",
+   "name": "Javier Saviola",
+   "goals": 72,
+   "club": "barca",
+   "flag": "🇦🇷",
+   "years": "2001–2007",
+   "rank": 36
+  },
+  {
+   "id": "barca-josep-fuste",
+   "name": "Josep Fusté",
+   "goals": 72,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1961–1972",
+   "rank": 37
+  },
+  {
+   "id": "barca-guillermo-amor",
+   "name": "Guillermo Amor",
+   "goals": 68,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1988–1998",
+   "rank": 38
+  },
+  {
+   "id": "barca-cayetano-re",
+   "name": "Cayetano Ré",
+   "goals": 66,
+   "club": "barca",
+   "flag": "🇵🇾",
+   "years": "1961–1966",
+   "rank": 39
+  },
+  {
+   "id": "barca-francisco-carrasco",
+   "name": "Francisco Carrasco",
+   "goals": 66,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1978–1989",
+   "rank": 40
+  },
+  {
+   "id": "barca-eduardo-manchon",
+   "name": "Eduardo Manchón",
+   "goals": 65,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1950–1957",
+   "rank": 41
+  },
+  {
+   "id": "barca-jesus-pereda",
+   "name": "Jesús Pereda",
+   "goals": 65,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1961–1969",
+   "rank": 42
+  },
+  {
+   "id": "barca-ferran-torres",
+   "name": "Ferran Torres",
+   "goals": 65,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2021–2026",
+   "rank": 43
+  },
+  {
+   "id": "barca-lamine-yamal",
+   "name": "Lamine Yamal",
+   "goals": 64,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2022–2027",
+   "rank": 44
+  },
+  {
+   "id": "barca-marcial-manuel",
+   "name": "Marcial Manuel",
+   "goals": 62,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1969–1977",
+   "rank": 45
+  },
+  {
+   "id": "barca-johan-cruyff",
+   "name": "Johan Cruyff",
+   "goals": 60,
+   "club": "barca",
+   "flag": "🇳🇱",
+   "years": "1973–1978",
+   "rank": 46
+  },
+  {
+   "id": "barca-jose-bravo",
+   "name": "José Bravo",
+   "goals": 59,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1940–1948",
+   "rank": 47
+  },
+  {
+   "id": "barca-andres-iniesta",
+   "name": "Andrés Iniesta",
+   "goals": 57,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2002–2018",
+   "rank": 48
+  },
+  {
+   "id": "barca-manuel-clares",
+   "name": "Manuel Clares",
+   "goals": 54,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1973–1979",
+   "rank": 49
+  },
+  {
+   "id": "barca-michael-laudrup",
+   "name": "Michael Laudrup",
+   "goals": 54,
+   "club": "barca",
+   "flag": "🇩🇰",
+   "years": "1989–1994",
+   "rank": 50
+  },
+  {
+   "id": "barca-gary-lineker",
+   "name": "Gary Lineker",
+   "goals": 52,
+   "club": "barca",
+   "flag": "🇬🇧",
+   "years": "1986–1989",
+   "rank": 51
+  },
+  {
+   "id": "barca-gerard-pique",
+   "name": "Gerard Piqué",
+   "goals": 52,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2008–2023",
+   "rank": 52
+  },
+  {
+   "id": "barca-thierry-henry",
+   "name": "Thierry Henry",
+   "goals": 49,
+   "club": "barca",
+   "flag": "🇫🇷",
+   "years": "2007–2010",
+   "rank": 53
+  },
+  {
+   "id": "barca-david-villa",
+   "name": "David Villa",
+   "goals": 48,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2010–2013",
+   "rank": 54
+  },
+  {
+   "id": "barca-ronaldo-nazario",
+   "name": "Ronaldo Nazário",
+   "goals": 47,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "1996–1997",
+   "rank": 55
+  },
+  {
+   "id": "barca-robert",
+   "name": "Robert",
+   "goals": 47,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1986–1990",
+   "rank": 56
+  },
+  {
+   "id": "barca-jose-seguer",
+   "name": "José Seguer",
+   "goals": 47,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1943–1957",
+   "rank": 57
+  },
+  {
+   "id": "barca-alexis-sanchez",
+   "name": "Alexis Sánchez",
+   "goals": 46,
+   "club": "barca",
+   "flag": "🇨🇱",
+   "years": "2011–2014",
+   "rank": 58
+  },
+  {
+   "id": "barca-hans-krankl",
+   "name": "Hans Krankl",
+   "goals": 45,
+   "club": "barca",
+   "flag": "🇦🇹",
+   "years": "1978–1981",
+   "rank": 59
+  },
+  {
+   "id": "barca-luis-figo",
+   "name": "Luís Figo",
+   "goals": 45,
+   "club": "barca",
+   "flag": "🇵🇹",
+   "years": "1995–2000",
+   "rank": 60
+  },
+  {
+   "id": "barca-johan-neeskens",
+   "name": "Johan Neeskens",
+   "goals": 44,
+   "club": "barca",
+   "flag": "🇳🇱",
+   "years": "1974–1979",
+   "rank": 61
+  },
+  {
+   "id": "barca-moreno",
+   "name": "Moreno",
+   "goals": 42,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1951–1956",
+   "rank": 62
+  },
+  {
+   "id": "barca-allan-simonsen",
+   "name": "Allan Simonsen",
+   "goals": 42,
+   "club": "barca",
+   "flag": "🇩🇰",
+   "years": "1979–1982",
+   "rank": 63
+  },
+  {
+   "id": "barca-cesc-fabregas",
+   "name": "Cesc Fàbregas",
+   "goals": 42,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2011–2014",
+   "rank": 64
+  },
+  {
+   "id": "barca-jose-alexanco",
+   "name": "José Alexanco",
+   "goals": 42,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1980–1993",
+   "rank": 65
+  },
+  {
+   "id": "barca-juan-ramon",
+   "name": "Juan Ramón",
+   "goals": 41,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1927–1935",
+   "rank": 66
+  },
+  {
+   "id": "barca-fermin-lopez",
+   "name": "Fermín López",
+   "goals": 41,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2023–2027",
+   "rank": 67
+  },
+  {
+   "id": "barca-bojan-krkic",
+   "name": "Bojan Krkić",
+   "goals": 41,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2007–2011",
+   "rank": 68
+  },
+  {
+   "id": "barca-pedro-zaballa",
+   "name": "Pedro Zaballa",
+   "goals": 40,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1961–1967",
+   "rank": 69
+  },
+  {
+   "id": "barca-ousmane-dembele",
+   "name": "Ousmane Dembélé",
+   "goals": 40,
+   "club": "barca",
+   "flag": "🇫🇷",
+   "years": "2017–2023",
+   "rank": 70
+  },
+  {
+   "id": "barca-romario",
+   "name": "Romário",
+   "goals": 39,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "1993–1995",
+   "rank": 71
+  },
+  {
+   "id": "barca-marcos-alonso-pena",
+   "name": "Marcos Alonso Peña",
+   "goals": 39,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1982–1987",
+   "rank": 72
+  },
+  {
+   "id": "barca-diego-maradona",
+   "name": "Diego Maradona",
+   "goals": 38,
+   "club": "barca",
+   "flag": "🇦🇷",
+   "years": "1982–1984",
+   "rank": 73
+  },
+  {
+   "id": "barca-martin-vantolra",
+   "name": "Martín Vantolrà",
+   "goals": 38,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1933–1936",
+   "rank": 74
+  },
+  {
+   "id": "barca-paulino-alcantara",
+   "name": "Paulino Alcántara",
+   "goals": 37,
+   "club": "barca",
+   "flag": "🇵🇭",
+   "years": "1912–1927",
+   "rank": 75
+  },
+  {
+   "id": "barca-severiano-goiburu",
+   "name": "Severiano Goiburu",
+   "goals": 37,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1929–1934",
+   "rank": 76
+  },
+  {
+   "id": "barca-phillip-cocu",
+   "name": "Phillip Cocu",
+   "goals": 37,
+   "club": "barca",
+   "flag": "🇳🇱",
+   "years": "1998–2004",
+   "rank": 77
+  },
+  {
+   "id": "barca-joaquim-rife",
+   "name": "Joaquim Rifé",
+   "goals": 37,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1964–1976",
+   "rank": 78
+  },
+  {
+   "id": "barca-jose-sastre",
+   "name": "José Sastre",
+   "goals": 36,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1926–1932",
+   "rank": 79
+  },
+  {
+   "id": "barca-giovanni-silva",
+   "name": "Giovanni Silva",
+   "goals": 35,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "1996–1999",
+   "rank": 80
+  },
+  {
+   "id": "barca-ivan-rakitic",
+   "name": "Ivan Rakitić",
+   "goals": 35,
+   "club": "barca",
+   "flag": "🇨🇭",
+   "years": "2014–2020",
+   "rank": 81
+  },
+  {
+   "id": "barca-antoine-griezmann",
+   "name": "Antoine Griezmann",
+   "goals": 34,
+   "club": "barca",
+   "flag": "🇫🇷",
+   "years": "2019–2022",
+   "rank": 82
+  },
+  {
+   "id": "barca-jose-valle",
+   "name": "José Valle",
+   "goals": 33,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1940–1950",
+   "rank": 83
+  },
+  {
+   "id": "barca-zoltan-czibor",
+   "name": "Zoltán Czibor",
+   "goals": 32,
+   "club": "barca",
+   "flag": "🇭🇺",
+   "years": "1958–1961",
+   "rank": 84
+  },
+  {
+   "id": "barca-steve-archibald",
+   "name": "Steve Archibald",
+   "goals": 32,
+   "club": "barca",
+   "flag": "🇬🇧",
+   "years": "1984–1987",
+   "rank": 85
+  },
+  {
+   "id": "barca-esteban-vigo",
+   "name": "Esteban Vigo",
+   "goals": 30,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1977–1987",
+   "rank": 86
+  },
+  {
+   "id": "barca-juan-heredia",
+   "name": "Juan Heredia",
+   "goals": 29,
+   "club": "barca",
+   "flag": "🇦🇷",
+   "years": "1974–1980",
+   "rank": 87
+  },
+  {
+   "id": "barca-ansu-fati",
+   "name": "Ansu Fati",
+   "goals": 29,
+   "club": "barca",
+   "flag": "🇬🇼",
+   "years": "2019–2025",
+   "rank": 88
+  },
+  {
+   "id": "barca-pedri",
+   "name": "Pedri",
+   "goals": 29,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2020–2027",
+   "rank": 89
+  },
+  {
+   "id": "barca-oscar-garcia",
+   "name": "Òscar García",
+   "goals": 28,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1992–1999",
+   "rank": 90
+  },
+  {
+   "id": "barca-gonzalvo-iii",
+   "name": "Gonzalvo III",
+   "goals": 28,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1940–1956",
+   "rank": 91
+  },
+  {
+   "id": "barca-vicente-piera",
+   "name": "Vicente Piera",
+   "goals": 27,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1921–1933",
+   "rank": 92
+  },
+  {
+   "id": "barca-jordi-alba",
+   "name": "Jordi Alba",
+   "goals": 27,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "2012–2023",
+   "rank": 93
+  },
+  {
+   "id": "barca-migueli",
+   "name": "Migueli",
+   "goals": 27,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1973–1989",
+   "rank": 94
+  },
+  {
+   "id": "barca-carlos-bestit",
+   "name": "Carlos Bestit",
+   "goals": 26,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1929–1934",
+   "rank": 95
+  },
+  {
+   "id": "barca-patricio-arnau",
+   "name": "Patricio Arnau",
+   "goals": 26,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1924–1934",
+   "rank": 96
+  },
+  {
+   "id": "barca-jaime-sospedra",
+   "name": "Jaime Sospedra",
+   "goals": 26,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1939–1947",
+   "rank": 97
+  },
+  {
+   "id": "barca-ludovic-giuly",
+   "name": "Ludovic Giuly",
+   "goals": 26,
+   "club": "barca",
+   "flag": "🇫🇷",
+   "years": "2004–2007",
+   "rank": 98
+  },
+  {
+   "id": "barca-marti-verges",
+   "name": "Martí Vergés",
+   "goals": 26,
+   "club": "barca",
+   "flag": "🇪🇸",
+   "years": "1956–1966",
+   "rank": 99
+  },
+  {
+   "id": "barca-philippe-coutinho",
+   "name": "Philippe Coutinho",
+   "goals": 25,
+   "club": "barca",
+   "flag": "🇧🇷",
+   "years": "2017–2022",
+   "rank": 100
+  }
+ ],
+ "madrid": [
+  {
+   "id": "madrid-cristiano-ronaldo",
+   "name": "Cristiano Ronaldo",
+   "goals": 450,
+   "club": "madrid",
+   "flag": "🇵🇹",
+   "years": "2009–2018",
+   "rank": 1
+  },
+  {
+   "id": "madrid-karim-benzema",
+   "name": "Karim Benzema",
+   "goals": 354,
+   "club": "madrid",
+   "flag": "🇫🇷",
+   "years": "2009–2023",
+   "rank": 2
+  },
+  {
+   "id": "madrid-raul-gonzalez",
+   "name": "Raúl González",
+   "goals": 323,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1994–2010",
+   "rank": 3
+  },
+  {
+   "id": "madrid-alfredo-di-stefano",
+   "name": "Alfredo Di Stéfano",
+   "goals": 308,
+   "club": "madrid",
+   "flag": "🇦🇷",
+   "years": "1953–1964",
+   "rank": 4
+  },
+  {
+   "id": "madrid-santillana",
+   "name": "Santillana",
+   "goals": 289,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1971–1988",
+   "rank": 5
+  },
+  {
+   "id": "madrid-ferenc-puskas",
+   "name": "Ferenc Puskás",
+   "goals": 242,
+   "club": "madrid",
+   "flag": "🇭🇺",
+   "years": "1958–1967",
+   "rank": 6
+  },
+  {
+   "id": "madrid-hugo-sanchez",
+   "name": "Hugo Sánchez",
+   "goals": 207,
+   "club": "madrid",
+   "flag": "🇲🇽",
+   "years": "1985–1992",
+   "rank": 7
+  },
+  {
+   "id": "madrid-paco-gento",
+   "name": "Paco Gento",
+   "goals": 183,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1953–1971",
+   "rank": 8
+  },
+  {
+   "id": "madrid-pirri",
+   "name": "Pirri",
+   "goals": 172,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1964–1980",
+   "rank": 9
+  },
+  {
+   "id": "madrid-emilio-butragueno",
+   "name": "Emilio Butragueño",
+   "goals": 170,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1983–1995",
+   "rank": 10
+  },
+  {
+   "id": "madrid-amancio",
+   "name": "Amancio",
+   "goals": 154,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1962–1976",
+   "rank": 11
+  },
+  {
+   "id": "madrid-vinicius-junior",
+   "name": "Vinícius Júnior",
+   "goals": 130,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "2018–2027",
+   "rank": 12
+  },
+  {
+   "id": "madrid-michel",
+   "name": "Míchel",
+   "goals": 130,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1981–1996",
+   "rank": 13
+  },
+  {
+   "id": "madrid-fernando-hierro",
+   "name": "Fernando Hierro",
+   "goals": 128,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1989–2003",
+   "rank": 14
+  },
+  {
+   "id": "madrid-pahino",
+   "name": "Pahiño",
+   "goals": 125,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1948–1953",
+   "rank": 15
+  },
+  {
+   "id": "madrid-gonzalo-higuain",
+   "name": "Gonzalo Higuaín",
+   "goals": 121,
+   "club": "madrid",
+   "flag": "🇫🇷",
+   "years": "2006–2013",
+   "rank": 16
+  },
+  {
+   "id": "madrid-juanito",
+   "name": "Juanito",
+   "goals": 121,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1977–1987",
+   "rank": 17
+  },
+  {
+   "id": "madrid-kylian-mbappe",
+   "name": "Kylian Mbappé",
+   "goals": 106,
+   "club": "madrid",
+   "flag": "🇫🇷",
+   "years": "2024–2027",
+   "rank": 18
+  },
+  {
+   "id": "madrid-gareth-bale",
+   "name": "Gareth Bale",
+   "goals": 106,
+   "club": "madrid",
+   "flag": "🇬🇧",
+   "years": "2013–2022",
+   "rank": 19
+  },
+  {
+   "id": "madrid-ronaldo-nazario",
+   "name": "Ronaldo Nazário",
+   "goals": 104,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "2002–2007",
+   "rank": 20
+  },
+  {
+   "id": "madrid-luis-molowny",
+   "name": "Luis Molowny",
+   "goals": 104,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1946–1957",
+   "rank": 21
+  },
+  {
+   "id": "madrid-ivan-zamorano",
+   "name": "Iván Zamorano",
+   "goals": 101,
+   "club": "madrid",
+   "flag": "🇨🇱",
+   "years": "1992–1996",
+   "rank": 22
+  },
+  {
+   "id": "madrid-sergio-ramos",
+   "name": "Sergio Ramos",
+   "goals": 101,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "2005–2021",
+   "rank": 23
+  },
+  {
+   "id": "madrid-fernando-morientes",
+   "name": "Fernando Morientes",
+   "goals": 100,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1997–2005",
+   "rank": 24
+  },
+  {
+   "id": "madrid-sabino-barinaga",
+   "name": "Sabino Barinaga",
+   "goals": 92,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1939–1950",
+   "rank": 25
+  },
+  {
+   "id": "madrid-pruden",
+   "name": "Pruden",
+   "goals": 90,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1942–1948",
+   "rank": 26
+  },
+  {
+   "id": "madrid-jose-rial",
+   "name": "José Rial",
+   "goals": 83,
+   "club": "madrid",
+   "flag": "🇦🇷",
+   "years": "1954–1961",
+   "rank": 27
+  },
+  {
+   "id": "madrid-manuel-alday",
+   "name": "Manuel Alday",
+   "goals": 81,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1939–1944",
+   "rank": 28
+  },
+  {
+   "id": "madrid-joseito",
+   "name": "Joseíto",
+   "goals": 77,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1951–1959",
+   "rank": 29
+  },
+  {
+   "id": "madrid-guti",
+   "name": "Guti",
+   "goals": 77,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1995–2010",
+   "rank": 30
+  },
+  {
+   "id": "madrid-ramon-grosso",
+   "name": "Ramón Grosso",
+   "goals": 75,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1963–1976",
+   "rank": 31
+  },
+  {
+   "id": "madrid-rodrygo",
+   "name": "Rodrygo",
+   "goals": 71,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "2019–2027",
+   "rank": 32
+  },
+  {
+   "id": "madrid-roberto-carlos",
+   "name": "Roberto Carlos",
+   "goals": 69,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "1996–2007",
+   "rank": 33
+  },
+  {
+   "id": "madrid-roque-olsen",
+   "name": "Roque Olsen",
+   "goals": 66,
+   "club": "madrid",
+   "flag": "🇦🇷",
+   "years": "1950–1957",
+   "rank": 34
+  },
+  {
+   "id": "madrid-jesus-alonso",
+   "name": "Jesús Alonso",
+   "goals": 66,
+   "club": "madrid",
+   "flag": "🇨🇺",
+   "years": "1939–1949",
+   "rank": 35
+  },
+  {
+   "id": "madrid-ruud-van-nistelrooy",
+   "name": "Ruud van Nistelrooy",
+   "goals": 64,
+   "club": "madrid",
+   "flag": "🇳🇱",
+   "years": "2006–2010",
+   "rank": 36
+  },
+  {
+   "id": "madrid-luis-regueiro",
+   "name": "Luis Regueiro",
+   "goals": 64,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1931–1936",
+   "rank": 37
+  },
+  {
+   "id": "madrid-roberto-martinez",
+   "name": "Roberto Martínez",
+   "goals": 61,
+   "club": "madrid",
+   "flag": "🇦🇷",
+   "years": "1974–1980",
+   "rank": 38
+  },
+  {
+   "id": "madrid-marco-asensio",
+   "name": "Marco Asensio",
+   "goals": 61,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "2016–2023",
+   "rank": 39
+  },
+  {
+   "id": "madrid-jaime-lazcano",
+   "name": "Jaime Lazcano",
+   "goals": 59,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1928–1935",
+   "rank": 40
+  },
+  {
+   "id": "madrid-manuel-velazquez",
+   "name": "Manuel Velázquez",
+   "goals": 59,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1965–1977",
+   "rank": 41
+  },
+  {
+   "id": "madrid-luis-figo",
+   "name": "Luís Figo",
+   "goals": 58,
+   "club": "madrid",
+   "flag": "🇵🇹",
+   "years": "2000–2005",
+   "rank": 42
+  },
+  {
+   "id": "madrid-jorge-valdano",
+   "name": "Jorge Valdano",
+   "goals": 56,
+   "club": "madrid",
+   "flag": "🇦🇷",
+   "years": "1984–1988",
+   "rank": 43
+  },
+  {
+   "id": "madrid-jude-bellingham",
+   "name": "Jude Bellingham",
+   "goals": 53,
+   "club": "madrid",
+   "flag": "🇬🇧",
+   "years": "2023–2027",
+   "rank": 44
+  },
+  {
+   "id": "madrid-isco",
+   "name": "Isco",
+   "goals": 53,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "2013–2022",
+   "rank": 45
+  },
+  {
+   "id": "madrid-ildefonso-sanudo",
+   "name": "Ildefonso Sañudo",
+   "goals": 50,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1934–1936",
+   "rank": 46
+  },
+  {
+   "id": "madrid-gaspar-rubio",
+   "name": "Gaspar Rubio",
+   "goals": 50,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1928–1932",
+   "rank": 47
+  },
+  {
+   "id": "madrid-enrique-mateos",
+   "name": "Enrique Mateos",
+   "goals": 50,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1953–1961",
+   "rank": 48
+  },
+  {
+   "id": "madrid-francisco-aguilar",
+   "name": "Francisco Aguilar",
+   "goals": 50,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1971–1979",
+   "rank": 49
+  },
+  {
+   "id": "madrid-uli-stielike",
+   "name": "Uli Stielike",
+   "goals": 50,
+   "club": "madrid",
+   "flag": "🇩🇪",
+   "years": "1977–1985",
+   "rank": 50
+  },
+  {
+   "id": "madrid-davor-suker",
+   "name": "Davor Šuker",
+   "goals": 49,
+   "club": "madrid",
+   "flag": "🇭🇷",
+   "years": "1996–1999",
+   "rank": 51
+  },
+  {
+   "id": "madrid-zinedine-zidane",
+   "name": "Zinédine Zidane",
+   "goals": 49,
+   "club": "madrid",
+   "flag": "🇫🇷",
+   "years": "2001–2006",
+   "rank": 52
+  },
+  {
+   "id": "madrid-martin-vazquez",
+   "name": "Martín Vázquez",
+   "goals": 47,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1983–1995",
+   "rank": 53
+  },
+  {
+   "id": "madrid-federico-valverde",
+   "name": "Federico Valverde",
+   "goals": 45,
+   "club": "madrid",
+   "flag": "🇺🇾",
+   "years": "2018–2027",
+   "rank": 54
+  },
+  {
+   "id": "madrid-felix-ruiz",
+   "name": "Félix Ruiz",
+   "goals": 44,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1961–1969",
+   "rank": 55
+  },
+  {
+   "id": "madrid-manuel-olivares",
+   "name": "Manuel Olivares",
+   "goals": 43,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1931–1934",
+   "rank": 56
+  },
+  {
+   "id": "madrid-francisco-pineda",
+   "name": "Francisco Pineda",
+   "goals": 43,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1980–1985",
+   "rank": 57
+  },
+  {
+   "id": "madrid-luka-modric",
+   "name": "Luka Modrić",
+   "goals": 43,
+   "club": "madrid",
+   "flag": "🇭🇷",
+   "years": "2012–2025",
+   "rank": 58
+  },
+  {
+   "id": "madrid-antonio-alsua",
+   "name": "Antonio Alsúa",
+   "goals": 42,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1940–1948",
+   "rank": 59
+  },
+  {
+   "id": "madrid-manuel-sanchis",
+   "name": "Manuel Sanchis",
+   "goals": 41,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1983–2001",
+   "rank": 60
+  },
+  {
+   "id": "madrid-lucas-vazquez",
+   "name": "Lucas Vázquez",
+   "goals": 38,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "2013–2025",
+   "rank": 61
+  },
+  {
+   "id": "madrid-marcelo",
+   "name": "Marcelo",
+   "goals": 38,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "2006–2022",
+   "rank": 62
+  },
+  {
+   "id": "madrid-james-rodriguez",
+   "name": "James Rodríguez",
+   "goals": 37,
+   "club": "madrid",
+   "flag": "🇨🇴",
+   "years": "2014–2020",
+   "rank": 63
+  },
+  {
+   "id": "madrid-paco-garcia-hernandez",
+   "name": "Paco García Hernández",
+   "goals": 37,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1978–1983",
+   "rank": 64
+  },
+  {
+   "id": "madrid-predrag-mijatovic",
+   "name": "Predrag Mijatović",
+   "goals": 36,
+   "club": "madrid",
+   "flag": "🇲🇪",
+   "years": "1996–1999",
+   "rank": 65
+  },
+  {
+   "id": "madrid-angel-di-maria",
+   "name": "Ángel Di María",
+   "goals": 36,
+   "club": "madrid",
+   "flag": "🇦🇷",
+   "years": "2010–2015",
+   "rank": 66
+  },
+  {
+   "id": "madrid-robinho",
+   "name": "Robinho",
+   "goals": 35,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "2005–2009",
+   "rank": 67
+  },
+  {
+   "id": "madrid-juan-hilario",
+   "name": "Juan Hilario",
+   "goals": 33,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1931–1936",
+   "rank": 68
+  },
+  {
+   "id": "madrid-ivan-helguera",
+   "name": "Iván Helguera",
+   "goals": 33,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1999–2007",
+   "rank": 69
+  },
+  {
+   "id": "madrid-luis-del-sol",
+   "name": "Luis del Sol",
+   "goals": 32,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1959–1962",
+   "rank": 70
+  },
+  {
+   "id": "madrid-pablo-olmedo",
+   "name": "Pablo Olmedo",
+   "goals": 32,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1948–1953",
+   "rank": 71
+  },
+  {
+   "id": "madrid-eugenio-hilario",
+   "name": "Eugenio Hilario",
+   "goals": 31,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1930–1936",
+   "rank": 72
+  },
+  {
+   "id": "madrid-casemiro",
+   "name": "Casemiro",
+   "goals": 31,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "2012–2023",
+   "rank": 73
+  },
+  {
+   "id": "madrid-alvaro-morata",
+   "name": "Álvaro Morata",
+   "goals": 30,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "2010–2017",
+   "rank": 74
+  },
+  {
+   "id": "madrid-simon-lecue",
+   "name": "Simón Lecue",
+   "goals": 30,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1935–1942",
+   "rank": 75
+  },
+  {
+   "id": "madrid-raymond-kopa",
+   "name": "Raymond Kopa",
+   "goals": 30,
+   "club": "madrid",
+   "flag": "🇫🇷",
+   "years": "1956–1959",
+   "rank": 76
+  },
+  {
+   "id": "madrid-savio-bortolini",
+   "name": "Sávio Bortolini",
+   "goals": 30,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "1997–2002",
+   "rank": 77
+  },
+  {
+   "id": "madrid-marcial-arbiza",
+   "name": "Marcial Arbiza",
+   "goals": 29,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1940–1943",
+   "rank": 78
+  },
+  {
+   "id": "madrid-kaka",
+   "name": "Kaká",
+   "goals": 29,
+   "club": "madrid",
+   "flag": "🇧🇷",
+   "years": "2009–2014",
+   "rank": 79
+  },
+  {
+   "id": "madrid-pepillo",
+   "name": "Pepillo",
+   "goals": 28,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1959–1962",
+   "rank": 80
+  },
+  {
+   "id": "madrid-luis-uribe",
+   "name": "Luis Uribe",
+   "goals": 28,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1926–1929",
+   "rank": 81
+  },
+  {
+   "id": "madrid-ramon-marsal",
+   "name": "Ramón Marsal",
+   "goals": 28,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1954–1962",
+   "rank": 82
+  },
+  {
+   "id": "madrid-ricardo-gallego",
+   "name": "Ricardo Gallego",
+   "goals": 28,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1980–1989",
+   "rank": 83
+  },
+  {
+   "id": "madrid-toni-kroos",
+   "name": "Toni Kroos",
+   "goals": 28,
+   "club": "madrid",
+   "flag": "🇩🇪",
+   "years": "2014–2024",
+   "rank": 84
+  },
+  {
+   "id": "madrid-nazario-belmar",
+   "name": "Nazario Belmar",
+   "goals": 27,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1941–1950",
+   "rank": 85
+  },
+  {
+   "id": "madrid-mesut-ozil",
+   "name": "Mesut Özil",
+   "goals": 27,
+   "club": "madrid",
+   "flag": "🇩🇪",
+   "years": "2010–2014",
+   "rank": 86
+  },
+  {
+   "id": "madrid-rafael-gordillo",
+   "name": "Rafael Gordillo",
+   "goals": 27,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1985–1992",
+   "rank": 87
+  },
+  {
+   "id": "madrid-sebastian-losada",
+   "name": "Sebastián Losada",
+   "goals": 26,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1984–1991",
+   "rank": 88
+  },
+  {
+   "id": "madrid-manuel-bueno",
+   "name": "Manuel Bueno",
+   "goals": 26,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1959–1971",
+   "rank": 89
+  },
+  {
+   "id": "madrid-isidro-diaz",
+   "name": "Isidro Díaz",
+   "goals": 26,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1977–1985",
+   "rank": 90
+  },
+  {
+   "id": "madrid-sebastian-fleitas",
+   "name": "Sebastián Fleitas",
+   "goals": 25,
+   "club": "madrid",
+   "flag": "🇵🇾",
+   "years": "1969–1973",
+   "rank": 91
+  },
+  {
+   "id": "madrid-vicente-del-bosque",
+   "name": "Vicente del Bosque",
+   "goals": 25,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1973–1984",
+   "rank": 92
+  },
+  {
+   "id": "madrid-perez-paya",
+   "name": "Pérez Payá",
+   "goals": 24,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1953–1957",
+   "rank": 93
+  },
+  {
+   "id": "madrid-pedro-arsuaga",
+   "name": "Pedro Arsuaga",
+   "goals": 24,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1946–1954",
+   "rank": 94
+  },
+  {
+   "id": "madrid-miguel-munoz",
+   "name": "Miguel Muñoz",
+   "goals": 24,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1948–1958",
+   "rank": 95
+  },
+  {
+   "id": "madrid-jesus-herrera",
+   "name": "Jesús Herrera",
+   "goals": 23,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1958–1962",
+   "rank": 96
+  },
+  {
+   "id": "madrid-arda-guler",
+   "name": "Arda Güler",
+   "goals": 23,
+   "club": "madrid",
+   "flag": "🇹🇷",
+   "years": "2023–2027",
+   "rank": 97
+  },
+  {
+   "id": "madrid-brahim-diaz",
+   "name": "Brahim Díaz",
+   "goals": 23,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "2018–2027",
+   "rank": 98
+  },
+  {
+   "id": "madrid-justo-tejada",
+   "name": "Justo Tejada",
+   "goals": 22,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1961–1963",
+   "rank": 99
+  },
+  {
+   "id": "madrid-alfonso-perez",
+   "name": "Alfonso Pérez",
+   "goals": 22,
+   "club": "madrid",
+   "flag": "🇪🇸",
+   "years": "1990–1995",
+   "rank": 100
+  }
+ ]
+}

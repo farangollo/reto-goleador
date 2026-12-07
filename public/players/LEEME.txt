@@ -1,0 +1,7 @@
+Fotos de jugadores
+==================
+Pon aquí una imagen por jugador con el nombre <id>.jpg (por ejemplo lionel-messi.jpg).
+La lista completa de nombres esperados está en fotos-necesarias.csv (en la raíz del proyecto).
+Si falta una foto, el juego muestra un avatar con la bandera y las iniciales.
+
+Usa solo imágenes propias o con licencia que permita este uso.
