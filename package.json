@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test src/engine/",
+    "test": "node --test src/engine/*.test.js",
     "data": "node scripts/generate-players.mjs",
     "calibrate:goles": "node scripts/calibrate-goles.mjs",
     "calibrate:millon": "node scripts/calibrate-millon.mjs",
