@@ -34,6 +34,9 @@ de calibración.
 `npm run build`, sirve `dist/` (`npx vite preview --port 4173`) y ejecuta `npm run screenshots` (necesita Google Chrome; usa
 `CHROME_PATH` si no está en la ruta por defecto).
 
+### Imagen para compartir
+`docs/social/preview.html` es la fuente de la imagen de 1280 × 640 que se ve al compartir el enlace; `npm run social` la regenera en `docs/social/preview.png`.
+
 ## Reglas básicas
 - Sé amable y respetuoso en las incidencias y revisiones.
 - No subas fotos de jugadores ni material con derechos de autor que no tengas permiso para compartir.

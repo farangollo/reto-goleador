@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Imagen para compartir (1280×640)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif; color: #f1f6f0;
+    background:
+      radial-gradient(900px 420px at 30% -60px, #1d6b3a88, transparent 70%),
+      repeating-linear-gradient(90deg, #08170e 0 80px, #0a1c11 80px 160px), #06120b;
+    position: relative;
+  }
+  /* líneas de campo */
+  body::before { content: ''; position: absolute; inset: 22px; border: 3px solid #ffffff14; border-radius: 22px; }
+  .left { position: absolute; left: 64px; top: 52px; width: 640px; }
+  .eyebrow { font-family: 'Oswald'; font-weight: 500; font-size: 22px; letter-spacing: .22em; color: #f5c542; text-transform: uppercase; }
+  h1 { font-family: 'Oswald'; font-weight: 700; font-size: 96px; line-height: .98; text-transform: uppercase; letter-spacing: .03em; margin: 8px 0 16px;
+       background: linear-gradient(180deg, #fff3c4, #f5c542); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { font-size: 25px; line-height: 1.3; color: #cfe0d3; font-weight: 500; max-width: 560px; }
+  .chips { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; margin-top: 24px; width: 600px; }
+  .chip { display: flex; align-items: center; gap: 12px; padding: 9px 13px; border-radius: 13px; background: linear-gradient(180deg, #112619, #0b1710); border: 1.5px solid #2b4a33; font-family: 'Oswald'; font-size: 21px; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+  .chip small { display: block; font-family: 'Inter'; font-size: 13px; letter-spacing: 0; text-transform: none; color: #9bb2a1; font-weight: 500; margin-top: 1px; }
+  .chip b { font-family: 'Oswald'; color: #f5c542; font-weight: 700; margin-left: auto; font-size: 22px; }
+  .ico { width: 36px; height: 36px; flex: none; border-radius: 10px; background: #050d08; border: 1px solid #1f3a27; display: grid; place-items: center; font-size: 19px; }
+  .url { position: absolute; left: 64px; bottom: 36px; font-family: 'Oswald'; font-size: 27px; letter-spacing: .06em; color: #f5c542; }
+  .url span { color: #9bb2a1; font-family: 'Inter'; font-size: 17px; letter-spacing: 0; margin-left: 12px; }
+  /* móviles */
+  .phone { position: absolute; width: 232px; border-radius: 34px; border: 9px solid #0c0f0d; box-shadow: 0 0 0 2px #2b4a33, 0 30px 60px #000c; overflow: hidden; background: #000; }
+  .phone img { display: block; width: 100%; }
+  .p1 { right: 308px; top: 150px; transform: rotate(-6deg); }
+  .p2 { right: 58px; top: 64px; transform: rotate(5deg); width: 244px; z-index: 2; }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="eyebrow">Juego gratis · sin registro</div>
+    <h1>Retos<br>Goleadores</h1>
+    <p class="lead">Reparte, ficha, descarta y multiplica a los goleadores de la historia.</p>
+    <div class="chips">
+      <div class="chip"><span class="ico">🎯</span><div>Goleador<small>17 casillas y ruleta</small></div><b>15.000</b></div>
+      <div class="chip"><span class="ico">⚽</span><div>Goles<small>10 jugadores ×1 a ×10</small></div><b>30.000</b></div>
+      <div class="chip"><span class="ico">🏆</span><div>El Clásico<small>Que el Barça gane</small></div><b>vs Madrid</b></div>
+      <div class="chip"><span class="ico">💎</span><div>El Millón<small>×100 a ×300</small></div><b>900.000</b></div>
+    </div>
+  </div>
+  <div class="phone p1"><img src="../screenshots/06-clasico.jpg" alt=""></div>
+  <div class="phone p2"><img src="../screenshots/04-goleador-partida.jpg" alt=""></div>
+  <div class="url">farangollo.github.io/reto-goleador<span>móvil y ordenador</span></div>
+</body>
+</html>
