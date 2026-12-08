@@ -1,0 +1,15 @@
+name: 💡 Proponer una idea
+description: Un reto nuevo, un ajuste de dificultad o una mejora
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Tu idea
+      description: ¿Qué quieres que haga el juego y por qué sería divertido?
+    validations: { required: true }
+  - type: textarea
+    id: ejemplo
+    attributes:
+      label: Ejemplo
+      description: Si es un reto, describe las reglas, la meta y los multiplicadores que imaginas.

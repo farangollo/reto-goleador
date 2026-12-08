@@ -2,6 +2,21 @@
   "name": "reto-goleador",
   "private": true,
   "version": "0.1.0",
+  "description": "Retos de goleadores históricos: reparte, ficha, descarta y multiplica. Juego web gratuito (React + Vite).",
+  "license": "MIT",
+  "homepage": "https://farangollo.github.io/reto-goleador/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farangollo/reto-goleador.git"
+  },
+  "keywords": [
+    "futbol",
+    "juego",
+    "react",
+    "vite",
+    "goleadores",
+    "minijuego"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,6 +29,7 @@
     "calibrate:clasico": "node scripts/calibrate-clasico.mjs",
     "calibrate": "node scripts/calibrate.mjs",
     "photos": "node scripts/list-photos.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
     "extract": "node scripts/extract-players.mjs && node scripts/convert-real-data.mjs"
   },
   "dependencies": {

@@ -1,0 +1,24 @@
+name: 📊 Corregir una cifra
+description: Un jugador tiene un número de goles incorrecto
+labels: [datos]
+body:
+  - type: input
+    id: jugador
+    attributes: { label: Jugador }
+    validations: { required: true }
+  - type: input
+    id: actual
+    attributes:
+      label: Cifra que muestra el juego
+      description: Y en qué reto o estadística la ves.
+    validations: { required: true }
+  - type: input
+    id: correcta
+    attributes: { label: Cifra correcta }
+    validations: { required: true }
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente
+      description: Enlace a una fuente fiable.
+    validations: { required: true }

@@ -1,0 +1,25 @@
+name: 🐞 Informar de un fallo
+description: Algo no funciona como esperabas
+labels: [bug]
+body:
+  - type: dropdown
+    id: reto
+    attributes:
+      label: Reto
+      options: [Reto Goleador, Reto de Goles, El Clásico, El Millón, Menú / nombre / clasificación, Otro]
+    validations: { required: true }
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué hiciste y qué pasó?
+      description: Cuéntanos los pasos y lo que viste. Una captura ayuda mucho.
+    validations: { required: true }
+  - type: textarea
+    id: esperado
+    attributes:
+      label: ¿Qué esperabas que pasara?
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo y navegador
+      placeholder: "Ej.: iPhone 14, Safari / Windows 11, Chrome 130"
