@@ -10,6 +10,8 @@ import NamePrompt from './NamePrompt.jsx';
 import EndScreen from './EndScreen.jsx';
 import Leaderboard from './Leaderboard.jsx';
 import PlayerPhoto from './PlayerPhoto.jsx';
+import SoundToggle from './SoundToggle.jsx';
+import { play } from './sound.js';
 import { useCountUp } from './useCountUp.js';
 
 const players = buildPools(data);
@@ -61,7 +63,7 @@ export default function RetoClasico({ name, onName, onHome }) {
   // Turno del rival: su jugador entra solo, sin posibilidad de descartarlo.
   useEffect(() => {
     if (finished || myTurn) return undefined;
-    const id = setTimeout(() => setGame((g) => (g && !isFinished(g) && !isMyTurn(g) ? sign(g) : g)), RIVAL_MS);
+    const id = setTimeout(() => { play('rival'); setGame((g) => (g && !isFinished(g) && !isMyTurn(g) ? sign(g) : g)); }, RIVAL_MS);
     return () => clearTimeout(id);
   }, [game, finished, myTurn]);
 
@@ -94,8 +96,8 @@ export default function RetoClasico({ name, onName, onHome }) {
     start();
   }
 
-  const keep = () => myTurn && setGame((g) => sign(g));
-  const skip = () => canDiscard(game) && setGame((g) => discard(g));
+  const keep = () => { if (myTurn) { play('place'); setGame((g) => sign(g)); } };
+  const skip = () => { if (canDiscard(game)) { play('discard'); setGame((g) => discard(g)); } };
 
   function clearBoard() {
     clearResults(KEYS.clasico);
@@ -116,8 +118,9 @@ export default function RetoClasico({ name, onName, onHome }) {
             <button className="ghost" onClick={() => setConfirmRestart(false)}>Cancelar</button>
           </>
         ) : (
-          <button className="ghost" onClick={restart}>Reiniciar reto</button>
+          <button className="ghost" onClick={restart} aria-label="Reiniciar reto"><span className="lbl-long">Reiniciar reto</span><span className="lbl-short" aria-hidden="true">↻</span></button>
         )}
+        <SoundToggle />
         <button className="ghost player-chip" onClick={() => setEditingName(true)} title="Cambiar nombre">👤 {name}</button>
         <button className="ghost" aria-expanded={showBoard} onClick={() => setShowBoard((v) => !v)}>
           Clasificación{results.length ? ` (${results.length})` : ''}

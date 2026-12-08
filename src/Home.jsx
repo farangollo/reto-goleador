@@ -1,3 +1,6 @@
+import SoundToggle from './SoundToggle.jsx';
+import { play } from './sound.js';
+
 // Pantalla principal: elegir reto.
 const RETOS = [
   {
@@ -28,13 +31,14 @@ export default function Home({ name, onPick, onRename }) {
       <header className="top">
         <h1>Retos Goleadores</h1>
         <div className="actions">
+          <SoundToggle />
           <button className="ghost player-chip" onClick={onRename} title="Cambiar nombre">👤 {name}</button>
         </div>
       </header>
       <p className="home-lead">Elige un reto, <b>{name}</b>.</p>
       <div className="retos">
         {RETOS.map((r) => (
-          <button key={r.id} className="reto-card" onClick={() => onPick(r.id)}>
+          <button key={r.id} className="reto-card" onClick={() => { play('click'); onPick(r.id); }}>
             <span className="reto-icon" aria-hidden="true">{r.icon}</span>
             <span className="reto-body">
               <span className="reto-title">{r.title}</span>

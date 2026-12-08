@@ -12,6 +12,9 @@ import EndScreen from './EndScreen.jsx';
 import LeagueWheel from './LeagueWheel.jsx';
 import Leaderboard from './Leaderboard.jsx';
 import PlayerPhoto from './PlayerPhoto.jsx';
+import { LeagueFlag } from './Flag.jsx';
+import SoundToggle from './SoundToggle.jsx';
+import { play } from './sound.js';
 import { useCountUp } from './useCountUp.js';
 
 const fmt = (n) => n.toLocaleString('es-ES', { useGrouping: 'always' });
@@ -88,6 +91,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
 
   function choose(i) {
     if (busy || !wheelDone) return;
+    play('place');
     setGame((g) => place(g, i));
     setBusy(true);
     timer.current = setTimeout(() => setBusy(false), REVEAL_MS);
@@ -107,8 +111,9 @@ export default function RetoGoleador({ name, onName, onHome }) {
               <button className="ghost" onClick={() => setConfirmRestart(false)}>Cancelar</button>
             </>
           ) : (
-            <button className="ghost" onClick={restart}>Reiniciar reto</button>
+            <button className="ghost" onClick={restart} aria-label="Reiniciar reto"><span className="lbl-long">Reiniciar reto</span><span className="lbl-short" aria-hidden="true">↻</span></button>
           )}
+          <SoundToggle />
           <button className="ghost player-chip" onClick={() => setEditingName(true)} title="Cambiar nombre">👤 {name}</button>
           <button className="ghost" aria-expanded={showBoard} onClick={() => setShowBoard((v) => !v)}>
             Clasificación{results.length ? ` (${results.length})` : ''}
@@ -160,7 +165,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
               disabled={finished || !!placed || busy || !wheelDone}
               onClick={() => choose(i)}
             >
-              <span className="slot-name">{slot.label}</span>
+              <span className="slot-name"><LeagueFlag league={slot.id} />{slot.label}</span>
               <span className="slot-mult">×{multiplierFor(game, i)}{boosted && wheelDone ? ' · ruleta' : ''}</span>
               {placed && (
                 <span className="slot-result">

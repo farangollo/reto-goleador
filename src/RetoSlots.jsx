@@ -5,6 +5,8 @@ import NamePrompt from './NamePrompt.jsx';
 import EndScreen from './EndScreen.jsx';
 import Leaderboard from './Leaderboard.jsx';
 import PlayerPhoto from './PlayerPhoto.jsx';
+import SoundToggle from './SoundToggle.jsx';
+import { play } from './sound.js';
 import { useCountUp } from './useCountUp.js';
 
 const fmt = (n) => n.toLocaleString('es-ES', { useGrouping: 'always' });
@@ -75,12 +77,14 @@ export default function RetoSlots({ engine, players, title, storageKey, demo, na
 
   function choose(i) {
     if (busy || finished) return;
+    play('place');
     setGame((g) => place(g, i));
     reveal();
   }
 
   function skip() {
     if (busy || !canDiscard(game)) return;
+    play('discard');
     setGame((g) => discard(g));
   }
 
@@ -104,8 +108,9 @@ export default function RetoSlots({ engine, players, title, storageKey, demo, na
               <button className="ghost" onClick={() => setConfirmRestart(false)}>Cancelar</button>
             </>
           ) : (
-            <button className="ghost" onClick={restart}>Reiniciar reto</button>
+            <button className="ghost" onClick={restart} aria-label="Reiniciar reto"><span className="lbl-long">Reiniciar reto</span><span className="lbl-short" aria-hidden="true">↻</span></button>
           )}
+          <SoundToggle />
           <button className="ghost player-chip" onClick={() => setEditingName(true)} title="Cambiar nombre">👤 {name}</button>
           <button className="ghost" aria-expanded={showBoard} onClick={() => setShowBoard((v) => !v)}>
             Clasificación{results.length ? ` (${results.length})` : ''}

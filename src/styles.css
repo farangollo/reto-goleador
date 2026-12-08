@@ -414,3 +414,19 @@ button:focus-visible, input:focus-visible { outline:2px solid var(--accent); out
   .home .reto-goal b { font-size:1.25rem; }
   .home .reto-goal small { font-size:.6rem; }
 }
+
+/* Banderas de liga y botón de sonido */
+.flag { display:inline-block; width:22px; height:15px; margin-right:7px; border-radius:3px; vertical-align:-2px; flex:none; box-shadow:0 0 0 1px #0008; }
+.flag-lg { width:42px; height:28px; margin:0 12px 0 0; border-radius:4px; vertical-align:-5px; }
+.wheel-name { display:inline-flex; align-items:center; justify-content:center; }
+.lbl-short { display:none; }
+.sound-btn { display:inline-grid; place-items:center; padding:6px 10px; min-width:40px; }
+.sound-btn[aria-pressed="false"] { color:var(--muted); }
+@media (max-width:640px) {
+  .lbl-long { display:none; }
+  .lbl-short { display:inline; font-size:1rem; line-height:1; }
+  .actions .sound-btn { padding:4px 7px; min-width:32px; }
+  .actions .sound-btn svg { width:15px; height:15px; }
+  .flag { width:16px; height:11px; margin-right:5px; vertical-align:-1px; }
+  .flag-lg { width:32px; height:21px; margin-right:9px; vertical-align:-4px; }
+}
