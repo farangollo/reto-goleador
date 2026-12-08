@@ -29,7 +29,7 @@
     "calibrate:clasico": "node scripts/calibrate-clasico.mjs",
     "calibrate": "node scripts/calibrate.mjs",
     "photos": "node scripts/list-photos.mjs",
-    "social": "\"${CHROME_PATH:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}\" --headless=new --hide-scrollbars --window-size=1280,640 --force-device-scale-factor=1 --virtual-time-budget=6000 --screenshot=docs/social/preview.png file://$PWD/docs/social/preview.html",
+    "social": "node scripts/social.mjs",
     "screenshots": "node scripts/screenshots.mjs",
     "extract": "node scripts/extract-players.mjs && node scripts/convert-real-data.mjs"
   },
