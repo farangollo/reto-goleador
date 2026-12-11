@@ -6,6 +6,7 @@ import {
 } from './engine/clasico.js';
 import { makeResult, addResult, DEMO_RESULTS_CLASICO } from './engine/leaderboard.js';
 import { loadResults, saveResults, clearResults, KEYS } from './storage.js';
+import { submitScore } from './supabase.js';
 import NamePrompt from './NamePrompt.jsx';
 import EndScreen from './EndScreen.jsx';
 import Leaderboard from './Leaderboard.jsx';
@@ -48,6 +49,7 @@ export default function RetoClasico({ name, onName, onHome }) {
   const [game, setGame] = useState(newGame);
   const [results, setResults] = useState(() => loadResults(KEYS.clasico));
   const [lastId, setLastId] = useState(null);
+  const [globalLastId, setGlobalLastId] = useState(null);
   const [editingName, setEditingName] = useState(false);
   const [showBoard, setShowBoard] = useState(false);
   const [confirmRestart, setConfirmRestart] = useState(false);
@@ -77,6 +79,8 @@ export default function RetoClasico({ name, onName, onHome }) {
       new Date(), name,
     );
     setLastId(result.id);
+    setGlobalLastId(null);
+    submitScore('clasico', result).then((row) => { if (row?.id) setGlobalLastId(row.id); });
     setShowBoard(!window.matchMedia?.('(max-width: 640px)').matches);
     setResults((prev) => {
       const next = addResult(prev, result);
@@ -88,6 +92,7 @@ export default function RetoClasico({ name, onName, onHome }) {
   function start() {
     setConfirmRestart(false);
     setLastId(null);
+    setGlobalLastId(null);
     setGame(newGame());
   }
 
@@ -103,6 +108,7 @@ export default function RetoClasico({ name, onName, onHome }) {
     clearResults(KEYS.clasico);
     setResults([]);
     setLastId(null);
+    setGlobalLastId(null);
   }
 
   const header = (
@@ -136,7 +142,7 @@ export default function RetoClasico({ name, onName, onHome }) {
       )}
       {showBoard && (
         <Leaderboard
-          results={results} demo={DEMO_RESULTS_CLASICO} highlightId={lastId} showWon winsLabel="Victorias"
+          results={results} demo={DEMO_RESULTS_CLASICO} highlightId={lastId} globalHighlightId={globalLastId} challenge="clasico" showWon winsLabel="Victorias"
           onClear={clearBoard} onClose={() => setShowBoard(false)}
         />
       )}

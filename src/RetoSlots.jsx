@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { makeResult, addResult } from './engine/leaderboard.js';
 import { loadResults, saveResults, clearResults } from './storage.js';
+import { submitScore } from './supabase.js';
 import NamePrompt from './NamePrompt.jsx';
 import EndScreen from './EndScreen.jsx';
 import Leaderboard from './Leaderboard.jsx';
@@ -19,7 +20,7 @@ function Points({ value }) {
 
 // Pantalla genérica de los retos de casillas con multiplicador (Goles, Millón…).
 // `engine` viene de makeSlotGame; `storageKey` y `demo` son de la clasificación de cada reto.
-export default function RetoSlots({ engine, players, title, storageKey, demo, name, onName, onHome }) {
+export default function RetoSlots({ engine, players, title, storageKey, challenge, demo, name, onName, onHome }) {
   const {
     create, currentCard, place, discard, canDiscard, total, isFinished, isWon, multiplier, slots,
   } = engine;
@@ -27,6 +28,7 @@ export default function RetoSlots({ engine, players, title, storageKey, demo, na
   const [busy, setBusy] = useState(false);
   const [results, setResults] = useState(() => loadResults(storageKey));
   const [lastId, setLastId] = useState(null);
+  const [globalLastId, setGlobalLastId] = useState(null);
   const [editingName, setEditingName] = useState(false);
   const [showBoard, setShowBoard] = useState(false);
   const [confirmRestart, setConfirmRestart] = useState(false);
@@ -49,6 +51,8 @@ export default function RetoSlots({ engine, players, title, storageKey, demo, na
       new Date(), name,
     );
     setLastId(result.id);
+    setGlobalLastId(null);
+    submitScore(challenge, result).then((row) => { if (row?.id) setGlobalLastId(row.id); });
     setShowBoard(!window.matchMedia?.('(max-width: 640px)').matches);
     setResults((prev) => {
       const next = addResult(prev, result);
@@ -62,6 +66,7 @@ export default function RetoSlots({ engine, players, title, storageKey, demo, na
     setBusy(false);
     setConfirmRestart(false);
     setLastId(null);
+    setGlobalLastId(null);
     setGame(create({ players }));
   }
 
@@ -92,6 +97,7 @@ export default function RetoSlots({ engine, players, title, storageKey, demo, na
     clearResults(storageKey);
     setResults([]);
     setLastId(null);
+    setGlobalLastId(null);
   }
 
   return (
@@ -176,7 +182,7 @@ export default function RetoSlots({ engine, players, title, storageKey, demo, na
       </section>
 
       {showBoard && (
-        <Leaderboard results={results} demo={demo} highlightId={lastId} onClear={clearBoard} onClose={() => setShowBoard(false)} />
+        <Leaderboard results={results} demo={demo} highlightId={lastId} globalHighlightId={globalLastId} challenge={challenge} onClear={clearBoard} onClose={() => setShowBoard(false)} />
       )}
     </main>
   );

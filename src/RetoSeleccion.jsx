@@ -6,6 +6,7 @@ import {
 } from './engine/seleccion.js';
 import { makeResult, addResult, DEMO_RESULTS_SELECCION } from './engine/leaderboard.js';
 import { loadResults, saveResults, clearResults, KEYS } from './storage.js';
+import { submitScore } from './supabase.js';
 import NamePrompt from './NamePrompt.jsx';
 import EndScreen from './EndScreen.jsx';
 import Leaderboard from './Leaderboard.jsx';
@@ -21,6 +22,7 @@ export default function RetoSeleccion({ name, onName, onHome }) {
   const [busy, setBusy] = useState(false);
   const [results, setResults] = useState(() => loadResults(KEYS.seleccion));
   const [lastId, setLastId] = useState(null);
+  const [globalLastId, setGlobalLastId] = useState(null);
   const [editingName, setEditingName] = useState(false);
   const [showBoard, setShowBoard] = useState(false);
   const [confirmRestart, setConfirmRestart] = useState(false);
@@ -44,6 +46,8 @@ export default function RetoSeleccion({ name, onName, onHome }) {
       new Date(), name,
     );
     setLastId(result.id);
+    setGlobalLastId(null);
+    submitScore('seleccion', result).then((row) => { if (row?.id) setGlobalLastId(row.id); });
     setShowBoard(!window.matchMedia?.('(max-width: 640px)').matches);
     setResults((prev) => {
       const next = addResult(prev, result);
@@ -57,6 +61,7 @@ export default function RetoSeleccion({ name, onName, onHome }) {
     setBusy(false);
     setConfirmRestart(false);
     setLastId(null);
+    setGlobalLastId(null);
     setGame(createSeleccion({ players }));
   }
 
@@ -78,6 +83,7 @@ export default function RetoSeleccion({ name, onName, onHome }) {
     clearResults(KEYS.seleccion);
     setResults([]);
     setLastId(null);
+    setGlobalLastId(null);
   }
 
   const failMsg = game.failed
@@ -187,6 +193,8 @@ export default function RetoSeleccion({ name, onName, onHome }) {
           results={results}
           demo={DEMO_RESULTS_SELECCION}
           highlightId={lastId}
+          globalHighlightId={globalLastId}
+          challenge="seleccion"
           onClear={clearBoard}
           onClose={() => setShowBoard(false)}
           scoreLabel="Aciertos"

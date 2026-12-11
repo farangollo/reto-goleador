@@ -458,3 +458,9 @@ button:focus-visible, input:focus-visible { outline:2px solid var(--accent); out
   .seleccion-board .slot-result b { font-size:.9rem; line-height:1.15; }
   .seleccion-board .slot-result em { font-size:1.45rem; }
 }
+
+/* Pestañas de clasificación Global / Mis partidas */
+.lb-head { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
+.lb-head h2 { margin:0; }
+.lb-tabs { display:flex; gap:6px; margin-right:auto; }
+.lb-tabs .chip { padding:5px 11px; font-size:.82rem; }

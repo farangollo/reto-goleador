@@ -7,6 +7,7 @@ import { SLOTS } from './engine/slots.js';
 import { multiplierFor } from './engine/game.js';
 import { makeResult, addResult, DEMO_RESULTS } from './engine/leaderboard.js';
 import { loadResults, saveResults, clearResults, KEYS } from './storage.js';
+import { submitScore } from './supabase.js';
 import NamePrompt from './NamePrompt.jsx';
 import EndScreen from './EndScreen.jsx';
 import LeagueWheel from './LeagueWheel.jsx';
@@ -31,6 +32,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
   const [wheelDone, setWheelDone] = useState(false); // la ruleta de inicio ya giró
   const [results, setResults] = useState(() => loadResults(KEYS.goleador)); // partidas guardadas (clasificación)
   const [lastId, setLastId] = useState(null); // id de la partida recién terminada
+  const [globalLastId, setGlobalLastId] = useState(null);
   const [editingName, setEditingName] = useState(false);
   const [showBoard, setShowBoard] = useState(false);
   const [confirmRestart, setConfirmRestart] = useState(false);
@@ -54,6 +56,8 @@ export default function RetoGoleador({ name, onName, onHome }) {
       new Date(), name,
     );
     setLastId(result.id);
+    setGlobalLastId(null);
+    submitScore('goleador', result).then((row) => { if (row?.id) setGlobalLastId(row.id); });
     // En móvil la clasificación es una pantalla completa: se abre desde la pantalla final.
     setShowBoard(!window.matchMedia?.('(max-width: 640px)').matches);
     setResults((prev) => {
@@ -69,6 +73,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
     setWheelDone(false);
     setConfirmRestart(false);
     setLastId(null);
+    setGlobalLastId(null);
     setGame(createGame({ players }));
   }
 
@@ -82,6 +87,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
     clearResults(KEYS.goleador);
     setResults([]);
     setLastId(null);
+    setGlobalLastId(null);
   }
 
   function chooseName(n) {
@@ -179,7 +185,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
         })}
       </section>
 
-      {showBoard && <Leaderboard results={results} demo={DEMO_RESULTS} highlightId={lastId} onClear={clearBoard} onClose={() => setShowBoard(false)} />}
+      {showBoard && <Leaderboard results={results} demo={DEMO_RESULTS} highlightId={lastId} globalHighlightId={globalLastId} challenge="goleador" onClear={clearBoard} onClose={() => setShowBoard(false)} />}
     </main>
   );
 }

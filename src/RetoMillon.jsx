@@ -5,5 +5,5 @@ import { KEYS } from './storage.js';
 import RetoSlots from './RetoSlots.jsx';
 
 export default function RetoMillon(props) {
-  return <RetoSlots {...props} engine={millonGame} players={players} title="El Millón" storageKey={KEYS.millon} demo={DEMO_RESULTS_MILLON} />;
+  return <RetoSlots {...props} engine={millonGame} players={players} title="El Millón" storageKey={KEYS.millon} challenge="millon" demo={DEMO_RESULTS_MILLON} />;
 }
