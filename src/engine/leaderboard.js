@@ -91,3 +91,11 @@ export const DEMO_RESULTS_MILLON = demoList([
   ['El Cañonero', 731200, null], ['Sofía Goleadora', 709600, null], ['Tiki Taka', 688300, null],
   ['Novato Feliz', 664500, null],
 ], 900000);
+
+// Reto Ordenar Selección (meta 10/10): récords de ejemplo (inventados).
+export const DEMO_RESULTS_SELECCION = demoList([
+  ['Capitán Gol', 10, null], ['Pichichi99', 9, null], ['La Pantera', 8, null],
+  ['Don Remate', 7, null], ['Nueve de Área', 6, null], ['Rayo Verde', 5, null],
+  ['El Cañonero', 5, null], ['Sofía Goleadora', 4, null], ['Tiki Taka', 3, null],
+  ['Novato Feliz', 2, null],
+], 10);

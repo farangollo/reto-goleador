@@ -23,6 +23,11 @@ const RETOS = [
     text: 'Te salen 10 jugadores al azar de los 200 goleadores. Colócalos en casillas de ×100 a ×300 y usa tu único descarte con cabeza. Llegar a 900.000 es muy difícil.',
     tags: ['10 casillas ×100 a ×300', '1 descarte', 'Muy difícil'],
   },
+  {
+    id: 'seleccion', icon: '🌍', title: 'Ordenar Selección', target: '10 / 10', unit: 'en orden',
+    text: 'Coloca 10 goleadores al azar del 1 (más goles con su selección) al 10 (menos) sin ver sus cifras. Si pones a alguien con menos goles por encima de otro con más, pierdes.',
+    tags: ['10 puestos', 'Sin ver goles', 'Selección'],
+  },
 ];
 
 export default function Home({ name, onPick, onRename }) {
@@ -45,7 +50,7 @@ export default function Home({ name, onPick, onRename }) {
               <span className="reto-text">{r.text}</span>
               <span className="reto-tags">{r.tags.map((t) => <i key={t}>{t}</i>)}</span>
             </span>
-            <span className="reto-goal"><small>{r.id === 'clasico' ? 'Objetivo' : 'Meta'}</small><b>{r.target}</b>{r.id !== 'clasico' && <small>goles</small>}</span>
+            <span className="reto-goal"><small>{r.id === 'clasico' ? 'Objetivo' : 'Meta'}</small><b>{r.target}</b>{r.unit ? <small>{r.unit}</small> : (r.id !== 'clasico' && <small>goles</small>)}</span>
           </button>
         ))}
       </div>

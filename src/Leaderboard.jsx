@@ -5,7 +5,7 @@ const fmt = (n) => n.toLocaleString('es-ES', { useGrouping: 'always' });
 const fmtDate = (iso) =>
   new Date(iso).toLocaleString('es-ES', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
 
-export default function Leaderboard({ results, demo = [], highlightId, onClear, onClose, showWon = false, winsLabel = 'Metas' }) {
+export default function Leaderboard({ results, demo = [], highlightId, onClear, onClose, showWon = false, winsLabel = 'Metas', scoreLabel = 'Goles' }) {
   const [confirmClear, setConfirmClear] = useState(false);
   const ranked = ranking([...demo, ...results]);
   const stats = summary(results);
@@ -33,7 +33,7 @@ export default function Leaderboard({ results, demo = [], highlightId, onClear, 
           </dl>}
           <table>
             <thead>
-              <tr><th>#</th><th>Jugador</th><th>Goles</th>{showWon && <th>Ganó</th>}<th>Fecha</th></tr>
+              <tr><th>#</th><th>Jugador</th><th>{scoreLabel}</th>{showWon && <th>Ganó</th>}<th>Fecha</th></tr>
             </thead>
             <tbody>
               {top.map((r, i) => (

@@ -6,6 +6,7 @@ export const KEYS = {
   goles: 'reto-goles-resultados-v1',
   clasico: 'reto-clasico-resultados-v1',
   millon: 'reto-millon-resultados-v1',
+  seleccion: 'reto-seleccion-resultados-v1',
 };
 const NAME_KEY = 'reto-goleador-jugador-v1';
 
