@@ -7,11 +7,14 @@ import RetoGoles from './RetoGoles.jsx';
 import RetoClasico from './RetoClasico.jsx';
 import RetoMillon from './RetoMillon.jsx';
 import RetoSeleccion from './RetoSeleccion.jsx';
+import RetoMayorMenor from './RetoMayorMenor.jsx';
+import RetoSinPasarse from './RetoSinPasarse.jsx';
+import RetoTrio from './RetoTrio.jsx';
 
 // Raíz: pide el nombre una vez, muestra el menú de retos y monta el reto elegido.
 export default function App() {
   const [name, setName] = useState(() => loadName());
-  const [screen, setScreen] = useState('home'); // home | goleador | goles | clasico | millon | seleccion
+  const [screen, setScreen] = useState('home'); // home | goleador | goles | clasico | millon | seleccion | mayor_menor | sin_pasarse | trio
   const [renaming, setRenaming] = useState(false);
 
   function chooseName(n) {
@@ -34,5 +37,8 @@ export default function App() {
   if (screen === 'millon') return <RetoMillon name={name} onName={chooseName} onHome={home} />;
   if (screen === 'clasico') return <RetoClasico name={name} onName={chooseName} onHome={home} />;
   if (screen === 'seleccion') return <RetoSeleccion name={name} onName={chooseName} onHome={home} />;
+  if (screen === 'mayor_menor') return <RetoMayorMenor name={name} onName={chooseName} onHome={home} />;
+  if (screen === 'sin_pasarse') return <RetoSinPasarse name={name} onName={chooseName} onHome={home} />;
+  if (screen === 'trio') return <RetoTrio name={name} onName={chooseName} onHome={home} />;
   return <Home name={name} onPick={setScreen} onRename={() => setRenaming(true)} />;
 }

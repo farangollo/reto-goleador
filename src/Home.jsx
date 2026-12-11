@@ -28,6 +28,21 @@ const RETOS = [
     text: 'Coloca 10 goleadores al azar del 1 (más goles con su selección) al 10 (menos) sin ver sus cifras. Si pones a alguien con menos goles por encima de otro con más, pierdes.',
     tags: ['10 puestos', 'Sin ver goles', 'Selección'],
   },
+  {
+    id: 'mayor_menor', icon: '⚖️', title: 'Mayor o Menor', target: '5+', unit: 'racha',
+    text: '¿El nuevo jugador tiene más o menos goles que el anterior en la categoría indicada? Encadena aciertos seguidos: al primer fallo termina la racha.',
+    tags: ['Racha infinita', '7 categorías', 'Rápido'],
+  },
+  {
+    id: 'sin_pasarse', icon: '🃏', title: 'Sin Pasarse', target: '2.500', unit: 'máximo',
+    text: 'Ficha jugadores sin ver sus goles para acercarte a 2.500 sin pasarte. Llega al menos a 2.000 y plántate antes de pasarte.',
+    tags: ['Estilo Blackjack', '200 jugadores', 'Tensión'],
+  },
+  {
+    id: 'trio', icon: '🔥', title: 'El Trío', target: '5+', unit: 'racha',
+    text: 'Salen 3 jugadores y una categoría (Champions, faltas, cabeza, mundiales…). Elige al que más goles tiene para sumar a tu racha.',
+    tags: ['3 opciones', 'Supervivencia', 'Sin empates'],
+  },
 ];
 
 export default function Home({ name, onPick, onRename }) {

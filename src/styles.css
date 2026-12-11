@@ -464,3 +464,33 @@ button:focus-visible, input:focus-visible { outline:2px solid var(--accent); out
 .lb-head h2 { margin:0; }
 .lb-tabs { display:flex; gap:6px; margin-right:auto; }
 .lb-tabs .chip { padding:5px 11px; font-size:.82rem; }
+
+/* Mayor o Menor, Sin Pasarse y El Trío */
+.mm-arena { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:16px; }
+.mm-card { margin-bottom:0; display:grid; gap:8px; justify-items:center; align-content:center; }
+.mm-card.mm-ok { border-color:var(--accent-2); }
+.mm-card.mm-bad { border-color:var(--bad); }
+.mm-stat { margin:0; display:grid; gap:2px; text-align:center; }
+.mm-stat strong { font-family:var(--display); font-size:2.4rem; line-height:1; color:var(--accent); }
+.mm-stat small { color:var(--muted); text-transform:uppercase; letter-spacing:.08em; font-size:.75rem; }
+.mm-actions { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:4px; }
+.score.bust { color:var(--bad); }
+.bar i.bust { background:var(--bad); }
+
+.trio-prompt h2 span { color:var(--accent); }
+.trio-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:12px; margin-bottom:16px; }
+.trio-card { display:grid; gap:8px; justify-items:center; text-align:center; padding:16px 12px; background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:14px; cursor:pointer; }
+.trio-card:hover:not(:disabled) { border-color:var(--accent); transform:translateY(-2px); }
+.trio-card:disabled { cursor:default; }
+.trio-card strong { font-size:1.1rem; line-height:1.2; }
+.trio-card.win { border-color:var(--accent-2); background:linear-gradient(180deg,#122b1a,#0b1910); }
+.trio-card.bad { border-color:var(--bad); background:linear-gradient(180deg,#2d1212,#160909); }
+.trio-val { font-family:var(--display); font-size:1.6rem; font-style:normal; color:var(--accent); }
+.trio-card.bad .trio-val { color:var(--bad); }
+
+@media (max-width:640px) {
+  .mm-arena { grid-template-columns:1fr; gap:10px; }
+  .trio-grid { grid-template-columns:1fr; gap:8px; }
+  .trio-card { grid-template-columns:auto 1fr auto; text-align:left; justify-items:start; align-items:center; padding:10px 12px; }
+  .trio-card .photo.lg { width:54px; height:54px; margin:0; }
+}

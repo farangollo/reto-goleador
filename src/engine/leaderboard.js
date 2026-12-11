@@ -99,3 +99,24 @@ export const DEMO_RESULTS_SELECCION = demoList([
   ['El Cañonero', 5, null], ['Sofía Goleadora', 4, null], ['Tiki Taka', 3, null],
   ['Novato Feliz', 2, null],
 ], 10);
+
+export const DEMO_RESULTS_MAYOR_MENOR = demoList([
+  ['Capitán Gol', 14, null], ['Pichichi99', 11, null], ['La Pantera', 9, null],
+  ['Don Remate', 8, null], ['Nueve de Área', 7, null], ['Rayo Verde', 6, null],
+  ['El Cañonero', 5, null], ['Sofía Goleadora', 4, null], ['Tiki Taka', 3, null],
+  ['Novato Feliz', 2, null],
+], 5);
+
+export const DEMO_RESULTS_SIN_PASARSE = demoList([
+  ['Capitán Gol', 2495, null], ['Pichichi99', 2460, null], ['La Pantera', 2410, null],
+  ['Don Remate', 2365, null], ['Nueve de Área', 2310, null], ['Rayo Verde', 2250, null],
+  ['El Cañonero', 2180, null], ['Sofía Goleadora', 2110, null], ['Tiki Taka', 2045, null],
+  ['Novato Feliz', 1980, null],
+], 2000);
+
+export const DEMO_RESULTS_TRIO = demoList([
+  ['Capitán Gol', 12, null], ['Pichichi99', 10, null], ['La Pantera', 8, null],
+  ['Don Remate', 7, null], ['Nueve de Área', 6, null], ['Rayo Verde', 5, null],
+  ['El Cañonero', 4, null], ['Sofía Goleadora', 3, null], ['Tiki Taka', 2, null],
+  ['Novato Feliz', 1, null],
+], 5);

@@ -7,6 +7,9 @@ export const KEYS = {
   clasico: 'reto-clasico-resultados-v1',
   millon: 'reto-millon-resultados-v1',
   seleccion: 'reto-seleccion-resultados-v1',
+  mayor_menor: 'reto-mayor-menor-resultados-v1',
+  sin_pasarse: 'reto-sin-pasarse-resultados-v1',
+  trio: 'reto-trio-resultados-v1',
 };
 const NAME_KEY = 'reto-goleador-jugador-v1';
 
