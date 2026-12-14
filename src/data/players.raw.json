@@ -3,7 +3,6 @@
     "name": "Lionel Messi",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 879,
     "position": "ED / MCO",
     "era": "ACTUAL",
     "stats": {
@@ -31,7 +30,6 @@
     "name": "Cristiano Ronaldo",
     "flag": "🇵🇹",
     "region": "EUROPA",
-    "goals": 938,
     "position": "EI / DC",
     "era": "ACTUAL",
     "stats": {
@@ -59,7 +57,6 @@
     "name": "Luis Suárez",
     "flag": "🇺🇾",
     "region": "SUDAMÉRICA",
-    "goals": 590,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -87,7 +84,6 @@
     "name": "Robert Lewandowski",
     "flag": "🇵🇱",
     "region": "EUROPA",
-    "goals": 700,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -115,7 +111,6 @@
     "name": "Neymar",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 445,
     "position": "EI / MCO",
     "era": "ACTUAL",
     "stats": {
@@ -143,7 +138,6 @@
     "name": "Karim Benzema",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 490,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -171,7 +165,6 @@
     "name": "Edinson Cavani",
     "flag": "🇺🇾",
     "region": "SUDAMÉRICA",
-    "goals": 470,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -199,7 +192,6 @@
     "name": "Harry Kane",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "region": "EUROPA",
-    "goals": 480,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -227,7 +219,6 @@
     "name": "Ángel Di María",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 247,
     "position": "ED / MC",
     "era": "ACTUAL",
     "stats": {
@@ -255,7 +246,6 @@
     "name": "Kylian Mbappé",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 390,
     "position": "EI / DC",
     "era": "ACTUAL",
     "stats": {
@@ -283,7 +273,6 @@
     "name": "Vinícius Júnior",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 180,
     "position": "EI",
     "era": "ACTUAL",
     "stats": {
@@ -311,7 +300,6 @@
     "name": "Rodrygo Goes",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 125,
     "position": "ED",
     "era": "ACTUAL",
     "stats": {
@@ -339,7 +327,6 @@
     "name": "Lautaro Martínez",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 270,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -367,7 +354,6 @@
     "name": "Julián Álvarez",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 160,
     "position": "DC / MP",
     "era": "ACTUAL",
     "stats": {
@@ -395,7 +381,6 @@
     "name": "Federico Valverde",
     "flag": "🇺🇾",
     "region": "SUDAMÉRICA",
-    "goals": 70,
     "position": "MC",
     "era": "ACTUAL",
     "stats": {
@@ -423,7 +408,6 @@
     "name": "Alexis Sánchez",
     "flag": "🇨🇱",
     "region": "SUDAMÉRICA",
-    "goals": 310,
     "position": "EI / DC",
     "era": "ACTUAL",
     "stats": {
@@ -451,7 +435,6 @@
     "name": "James Rodríguez",
     "flag": "🇨🇴",
     "region": "SUDAMÉRICA",
-    "goals": 160,
     "position": "MCO",
     "era": "ACTUAL",
     "stats": {
@@ -479,7 +462,6 @@
     "name": "Paulo Dybala",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 220,
     "position": "MP",
     "era": "ACTUAL",
     "stats": {
@@ -507,7 +489,6 @@
     "name": "Raphinha",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 150,
     "position": "ED",
     "era": "ACTUAL",
     "stats": {
@@ -535,7 +516,6 @@
     "name": "Darwin Núñez",
     "flag": "🇺🇾",
     "region": "SUDAMÉRICA",
-    "goals": 145,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -563,7 +543,6 @@
     "name": "Mohamed Salah",
     "flag": "🇪🇬",
     "region": "ÁFRICA",
-    "goals": 380,
     "position": "ED",
     "era": "ACTUAL",
     "stats": {
@@ -591,7 +570,6 @@
     "name": "Sadio Mané",
     "flag": "🇸🇳",
     "region": "ÁFRICA",
-    "goals": 290,
     "position": "EI",
     "era": "ACTUAL",
     "stats": {
@@ -619,7 +597,6 @@
     "name": "Victor Osimhen",
     "flag": "🇳🇬",
     "region": "ÁFRICA",
-    "goals": 190,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -647,7 +624,6 @@
     "name": "Riyad Mahrez",
     "flag": "🇩🇿",
     "region": "ÁFRICA",
-    "goals": 210,
     "position": "ED",
     "era": "ACTUAL",
     "stats": {
@@ -675,7 +651,6 @@
     "name": "Achraf Hakimi",
     "flag": "🇲🇦",
     "region": "ÁFRICA",
-    "goals": 55,
     "position": "LD",
     "era": "ACTUAL",
     "stats": {
@@ -703,7 +678,6 @@
     "name": "Kevin De Bruyne",
     "flag": "🇧🇪",
     "region": "EUROPA",
-    "goals": 180,
     "position": "MC / MCO",
     "era": "ACTUAL",
     "stats": {
@@ -731,7 +705,6 @@
     "name": "Erling Haaland",
     "flag": "🇳🇴",
     "region": "EUROPA",
-    "goals": 359,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -759,7 +732,6 @@
     "name": "Jude Bellingham",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "region": "EUROPA",
-    "goals": 100,
     "position": "MC",
     "era": "ACTUAL",
     "stats": {
@@ -787,7 +759,6 @@
     "name": "Lamine Yamal",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 45,
     "position": "ED",
     "era": "ACTUAL",
     "stats": {
@@ -815,7 +786,6 @@
     "name": "Pedri",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 35,
     "position": "MC",
     "era": "ACTUAL",
     "stats": {
@@ -843,7 +813,6 @@
     "name": "Rodri",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 65,
     "position": "MCD",
     "era": "ACTUAL",
     "stats": {
@@ -871,7 +840,6 @@
     "name": "Antoine Griezmann",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 330,
     "position": "MP / DC",
     "era": "ACTUAL",
     "stats": {
@@ -899,7 +867,6 @@
     "name": "Bruno Fernandes",
     "flag": "🇵🇹",
     "region": "EUROPA",
-    "goals": 190,
     "position": "MCO",
     "era": "ACTUAL",
     "stats": {
@@ -927,7 +894,6 @@
     "name": "Bernardo Silva",
     "flag": "🇵🇹",
     "region": "EUROPA",
-    "goals": 130,
     "position": "MC / ED",
     "era": "ACTUAL",
     "stats": {
@@ -955,7 +921,6 @@
     "name": "Bukayo Saka",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "region": "EUROPA",
-    "goals": 120,
     "position": "ED",
     "era": "ACTUAL",
     "stats": {
@@ -983,7 +948,6 @@
     "name": "Phil Foden",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "region": "EUROPA",
-    "goals": 115,
     "position": "MCO / EI",
     "era": "ACTUAL",
     "stats": {
@@ -1011,7 +975,6 @@
     "name": "Son Heung-min",
     "flag": "🇰🇷",
     "region": "ASIA",
-    "goals": 300,
     "position": "EI / DC",
     "era": "ACTUAL",
     "stats": {
@@ -1039,7 +1002,6 @@
     "name": "Luka Modrić",
     "flag": "🇭🇷",
     "region": "EUROPA",
-    "goals": 125,
     "position": "MC",
     "era": "ACTUAL",
     "stats": {
@@ -1067,7 +1029,6 @@
     "name": "Toni Kroos",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 110,
     "position": "MC",
     "era": "LEYENDA",
     "stats": {
@@ -1095,7 +1056,6 @@
     "name": "Sergio Ramos",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 145,
     "position": "DFC",
     "era": "ACTUAL",
     "stats": {
@@ -1123,7 +1083,6 @@
     "name": "Virgil van Dijk",
     "flag": "🇳🇱",
     "region": "EUROPA",
-    "goals": 65,
     "position": "DFC",
     "era": "ACTUAL",
     "stats": {
@@ -1151,7 +1110,6 @@
     "name": "Trent Alexander-Arnold",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "region": "EUROPA",
-    "goals": 35,
     "position": "LD / MC",
     "era": "ACTUAL",
     "stats": {
@@ -1179,7 +1137,6 @@
     "name": "Alphonso Davies",
     "flag": "🇨🇦",
     "region": "NORTE/CENTROAMÉRICA",
-    "goals": 30,
     "position": "LI",
     "era": "ACTUAL",
     "stats": {
@@ -1207,7 +1164,6 @@
     "name": "Joshua Kimmich",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 55,
     "position": "MCD / LD",
     "era": "ACTUAL",
     "stats": {
@@ -1235,7 +1191,6 @@
     "name": "Florian Wirtz",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 80,
     "position": "MCO",
     "era": "ACTUAL",
     "stats": {
@@ -1263,7 +1218,6 @@
     "name": "Jamal Musiala",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 80,
     "position": "MCO",
     "era": "ACTUAL",
     "stats": {
@@ -1291,7 +1245,6 @@
     "name": "Ronaldo Nazário",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 414,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1319,7 +1272,6 @@
     "name": "Pelé",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 757,
     "position": "DC / MP",
     "era": "LEYENDA",
     "stats": {
@@ -1347,7 +1299,6 @@
     "name": "Diego Maradona",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 346,
     "position": "MCO",
     "era": "LEYENDA",
     "stats": {
@@ -1375,7 +1326,6 @@
     "name": "Ferenc Puskás",
     "flag": "🇭🇺",
     "region": "EUROPA",
-    "goals": 746,
     "position": "DC / EI",
     "era": "LEYENDA",
     "stats": {
@@ -1403,7 +1353,6 @@
     "name": "Alfredo Di Stéfano",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 509,
     "position": "DC / MCO",
     "era": "LEYENDA",
     "stats": {
@@ -1431,7 +1380,6 @@
     "name": "Eusébio",
     "flag": "🇵🇹",
     "region": "EUROPA",
-    "goals": 621,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1459,7 +1407,6 @@
     "name": "Ronaldinho",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 313,
     "position": "MCO / EI",
     "era": "LEYENDA",
     "stats": {
@@ -1487,7 +1434,6 @@
     "name": "Romário",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 772,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1515,7 +1461,6 @@
     "name": "Rivaldo",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 377,
     "position": "MCO / EI",
     "era": "LEYENDA",
     "stats": {
@@ -1543,7 +1488,6 @@
     "name": "Kaká",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 237,
     "position": "MCO",
     "era": "LEYENDA",
     "stats": {
@@ -1571,7 +1515,6 @@
     "name": "Roberto Carlos",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 113,
     "position": "LI",
     "era": "LEYENDA",
     "stats": {
@@ -1599,7 +1542,6 @@
     "name": "Cafu",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 52,
     "position": "LD",
     "era": "LEYENDA",
     "stats": {
@@ -1627,7 +1569,6 @@
     "name": "Zico",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 525,
     "position": "MCO",
     "era": "LEYENDA",
     "stats": {
@@ -1655,7 +1596,6 @@
     "name": "Garrincha",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 232,
     "position": "ED",
     "era": "LEYENDA",
     "stats": {
@@ -1683,7 +1623,6 @@
     "name": "Gabriel Batistuta",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 356,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1711,7 +1650,6 @@
     "name": "Juan Román Riquelme",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 185,
     "position": "MCO",
     "era": "LEYENDA",
     "stats": {
@@ -1739,7 +1677,6 @@
     "name": "Hernán Crespo",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 323,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1767,7 +1704,6 @@
     "name": "Carlos Tévez",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 308,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1795,7 +1731,6 @@
     "name": "Javier Zanetti",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 31,
     "position": "LD / MC",
     "era": "LEYENDA",
     "stats": {
@@ -1823,7 +1758,6 @@
     "name": "Diego Forlán",
     "flag": "🇺🇾",
     "region": "SUDAMÉRICA",
-    "goals": 313,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1851,7 +1785,6 @@
     "name": "Enzo Francescoli",
     "flag": "🇺🇾",
     "region": "SUDAMÉRICA",
-    "goals": 301,
     "position": "MP",
     "era": "LEYENDA",
     "stats": {
@@ -1879,7 +1812,6 @@
     "name": "Iván Zamorano",
     "flag": "🇨🇱",
     "region": "SUDAMÉRICA",
-    "goals": 348,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1907,7 +1839,6 @@
     "name": "Marcelo Salas",
     "flag": "🇨🇱",
     "region": "SUDAMÉRICA",
-    "goals": 249,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -1935,7 +1866,6 @@
     "name": "Radamel Falcao",
     "flag": "🇨🇴",
     "region": "SUDAMÉRICA",
-    "goals": 351,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -1963,7 +1893,6 @@
     "name": "Carlos Valderrama",
     "flag": "🇨🇴",
     "region": "SUDAMÉRICA",
-    "goals": 42,
     "position": "MCO",
     "era": "LEYENDA",
     "stats": {
@@ -1991,7 +1920,6 @@
     "name": "Hugo Sánchez",
     "flag": "🇲🇽",
     "region": "NORTE/CENTROAMÉRICA",
-    "goals": 516,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2019,7 +1947,6 @@
     "name": "Rafael Márquez",
     "flag": "🇲🇽",
     "region": "NORTE/CENTROAMÉRICA",
-    "goals": 45,
     "position": "DFC / MCD",
     "era": "LEYENDA",
     "stats": {
@@ -2047,7 +1974,6 @@
     "name": "Cuauhtémoc Blanco",
     "flag": "🇲🇽",
     "region": "NORTE/CENTROAMÉRICA",
-    "goals": 223,
     "position": "MP",
     "era": "LEYENDA",
     "stats": {
@@ -2075,7 +2001,6 @@
     "name": "Javier Hernández",
     "flag": "🇲🇽",
     "region": "NORTE/CENTROAMÉRICA",
-    "goals": 260,
     "position": "DC",
     "era": "ACTUAL",
     "stats": {
@@ -2103,7 +2028,6 @@
     "name": "Zinedine Zidane",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 156,
     "position": "MCO",
     "era": "LEYENDA",
     "stats": {
@@ -2131,7 +2055,6 @@
     "name": "Thierry Henry",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 411,
     "position": "DC / EI",
     "era": "LEYENDA",
     "stats": {
@@ -2159,7 +2082,6 @@
     "name": "Michel Platini",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 353,
     "position": "MCO",
     "era": "LEYENDA",
     "stats": {
@@ -2187,7 +2109,6 @@
     "name": "Didier Drogba",
     "flag": "🇨🇮",
     "region": "ÁFRICA",
-    "goals": 370,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2215,7 +2136,6 @@
     "name": "Samuel Eto'o",
     "flag": "🇨🇲",
     "region": "ÁFRICA",
-    "goals": 427,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2243,7 +2163,6 @@
     "name": "George Weah",
     "flag": "🇱🇷",
     "region": "ÁFRICA",
-    "goals": 260,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2271,7 +2190,6 @@
     "name": "Yaya Touré",
     "flag": "🇨🇮",
     "region": "ÁFRICA",
-    "goals": 124,
     "position": "MC",
     "era": "LEYENDA",
     "stats": {
@@ -2299,7 +2217,6 @@
     "name": "Ruud Gullit",
     "flag": "🇳🇱",
     "region": "EUROPA",
-    "goals": 219,
     "position": "MCO / DC",
     "era": "LEYENDA",
     "stats": {
@@ -2327,7 +2244,6 @@
     "name": "Marco van Basten",
     "flag": "🇳🇱",
     "region": "EUROPA",
-    "goals": 301,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2355,7 +2271,6 @@
     "name": "Johan Cruyff",
     "flag": "🇳🇱",
     "region": "EUROPA",
-    "goals": 433,
     "position": "MP",
     "era": "LEYENDA",
     "stats": {
@@ -2383,7 +2298,6 @@
     "name": "Arjen Robben",
     "flag": "🇳🇱",
     "region": "EUROPA",
-    "goals": 246,
     "position": "ED",
     "era": "LEYENDA",
     "stats": {
@@ -2411,7 +2325,6 @@
     "name": "Dennis Bergkamp",
     "flag": "🇳🇱",
     "region": "EUROPA",
-    "goals": 301,
     "position": "MP",
     "era": "LEYENDA",
     "stats": {
@@ -2439,7 +2352,6 @@
     "name": "Franz Beckenbauer",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 109,
     "position": "DFC / MCD",
     "era": "LEYENDA",
     "stats": {
@@ -2467,7 +2379,6 @@
     "name": "Gerd Müller",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 735,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2495,7 +2406,6 @@
     "name": "Miroslav Klose",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 306,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2523,7 +2433,6 @@
     "name": "Lothar Matthäus",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 227,
     "position": "MC",
     "era": "LEYENDA",
     "stats": {
@@ -2551,7 +2460,6 @@
     "name": "Andrés Iniesta",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 107,
     "position": "MC",
     "era": "LEYENDA",
     "stats": {
@@ -2579,7 +2487,6 @@
     "name": "Xavi Hernández",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 123,
     "position": "MC",
     "era": "LEYENDA",
     "stats": {
@@ -2607,7 +2514,6 @@
     "name": "David Villa",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 427,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2635,7 +2541,6 @@
     "name": "Fernando Torres",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 301,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2663,7 +2568,6 @@
     "name": "Carles Puyol",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 26,
     "position": "DFC",
     "era": "LEYENDA",
     "stats": {
@@ -2691,7 +2595,6 @@
     "name": "Paolo Maldini",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 40,
     "position": "DFC / LI",
     "era": "LEYENDA",
     "stats": {
@@ -2719,7 +2622,6 @@
     "name": "Andrea Pirlo",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 86,
     "position": "MC",
     "era": "LEYENDA",
     "stats": {
@@ -2747,7 +2649,6 @@
     "name": "Alessandro Del Piero",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 346,
     "position": "MP / DC",
     "era": "LEYENDA",
     "stats": {
@@ -2775,7 +2676,6 @@
     "name": "Francesco Totti",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 316,
     "position": "MCO / DC",
     "era": "LEYENDA",
     "stats": {
@@ -2803,7 +2703,6 @@
     "name": "Roberto Baggio",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 318,
     "position": "MP",
     "era": "LEYENDA",
     "stats": {
@@ -2831,7 +2730,6 @@
     "name": "Paolo Rossi",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 134,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2859,7 +2757,6 @@
     "name": "Zlatan Ibrahimović",
     "flag": "🇸🇪",
     "region": "EUROPA",
-    "goals": 573,
     "position": "DC",
     "era": "LEYENDA",
     "stats": {
@@ -2887,7 +2784,6 @@
     "name": "Mesut Özil",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 114,
     "position": "MCO",
     "era": "LEYENDA",
     "stats": {
@@ -2915,7 +2811,6 @@
     "name": "Wayne Rooney",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "region": "EUROPA",
-    "goals": 366,
     "position": "DC / MCO",
     "era": "LEYENDA",
     "stats": {
@@ -2943,7 +2838,6 @@
     "name": "Leonardo Bonucci",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 54,
     "position": "DFC",
     "era": "LEYENDA",
     "stats": {
@@ -2972,7 +2866,6 @@
     "name": "Giorgio Chiellini",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 55,
     "position": "DFC / LI",
     "era": "LEYENDA",
     "stats": {
@@ -3001,7 +2894,6 @@
     "name": "N'Golo Kanté",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 36,
     "position": "MCD / MC",
     "era": "ACTUAL",
     "stats": {
@@ -3030,7 +2922,6 @@
     "name": "Javier Mascherano",
     "flag": "🇦🇷",
     "region": "SUDAMÉRICA",
-    "goals": 8,
     "position": "MCD / DFC",
     "era": "LEYENDA",
     "stats": {
@@ -3059,7 +2950,6 @@
     "name": "Sergio Busquets",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 23,
     "position": "MCD",
     "era": "LEYENDA",
     "stats": {
@@ -3088,7 +2978,6 @@
     "name": "Casemiro",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 75,
     "position": "MCD",
     "era": "ACTUAL",
     "stats": {
@@ -3117,7 +3006,6 @@
     "name": "Claude Makélélé",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 22,
     "position": "MCD",
     "era": "LEYENDA",
     "stats": {
@@ -3146,7 +3034,6 @@
     "name": "Patrick Vieira",
     "flag": "🇫🇷",
     "region": "EUROPA",
-    "goals": 64,
     "position": "MCD / MC",
     "era": "LEYENDA",
     "stats": {
@@ -3175,7 +3062,6 @@
     "name": "Gennaro Gattuso",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 18,
     "position": "MCD / MC",
     "era": "LEYENDA",
     "stats": {
@@ -3204,7 +3090,6 @@
     "name": "Xabi Alonso",
     "flag": "🇪🇸",
     "region": "EUROPA",
-    "goals": 60,
     "position": "MCD / MC",
     "era": "LEYENDA",
     "stats": {
@@ -3233,7 +3118,6 @@
     "name": "Franco Baresi",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 34,
     "position": "DFC",
     "era": "LEYENDA",
     "stats": {
@@ -3262,7 +3146,6 @@
     "name": "Alessandro Nesta",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 13,
     "position": "DFC",
     "era": "LEYENDA",
     "stats": {
@@ -3291,7 +3174,6 @@
     "name": "Fabio Cannavaro",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 19,
     "position": "DFC",
     "era": "LEYENDA",
     "stats": {
@@ -3320,7 +3202,6 @@
     "name": "Diego Godín",
     "flag": "🇺🇾",
     "region": "SUDAMÉRICA",
-    "goals": 52,
     "position": "DFC",
     "era": "LEYENDA",
     "stats": {
@@ -3349,7 +3230,6 @@
     "name": "Thiago Silva",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 53,
     "position": "DFC",
     "era": "LEYENDA",
     "stats": {
@@ -3378,7 +3258,6 @@
     "name": "Philipp Lahm",
     "flag": "🇩🇪",
     "region": "EUROPA",
-    "goals": 25,
     "position": "LD / LI / MCD",
     "era": "LEYENDA",
     "stats": {
@@ -3407,7 +3286,6 @@
     "name": "Ashley Cole",
     "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "region": "EUROPA",
-    "goals": 21,
     "position": "LI",
     "era": "LEYENDA",
     "stats": {
@@ -3436,7 +3314,6 @@
     "name": "Dani Alves",
     "flag": "🇧🇷",
     "region": "SUDAMÉRICA",
-    "goals": 74,
     "position": "LD",
     "era": "LEYENDA",
     "stats": {
@@ -3465,7 +3342,6 @@
     "name": "Daniele De Rossi",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 84,
     "position": "MCD / MC",
     "era": "LEYENDA",
     "stats": {
@@ -3494,7 +3370,6 @@
     "name": "Andrea Barzagli",
     "flag": "🇮🇹",
     "region": "EUROPA",
-    "goals": 15,
     "position": "DFC",
     "era": "LEYENDA",
     "stats": {

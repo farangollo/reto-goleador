@@ -7,14 +7,13 @@ const read = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.m
 const raw = [...read('players.raw.json'), ...read('extra-players.json')];
 const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-const players = raw.map(({ name, flag, region, goals, position, era, americaCompleta, stats: s }) => ({
+const players = raw.map(({ name, flag, region, position, era, americaCompleta, stats: s }) => ({
   id: slug(name),
   name,
   flag,
   region,
   position,
   era,
-  goals,
   stats: {
     carrera: s.Carrera,
     champions: s.Champions,

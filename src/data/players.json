@@ -6,7 +6,6 @@
     "region": "SUDAMÉRICA",
     "position": "ED / MCO",
     "era": "ACTUAL",
-    "goals": 879,
     "stats": {
       "carrera": 936,
       "champions": 129,
@@ -35,7 +34,6 @@
     "region": "EUROPA",
     "position": "EI / DC",
     "era": "ACTUAL",
-    "goals": 938,
     "stats": {
       "carrera": 982,
       "champions": 141,
@@ -64,7 +62,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 590,
     "stats": {
       "carrera": 615,
       "champions": 31,
@@ -93,7 +90,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 700,
     "stats": {
       "carrera": 749,
       "champions": 109,
@@ -122,7 +118,6 @@
     "region": "SUDAMÉRICA",
     "position": "EI / MCO",
     "era": "ACTUAL",
-    "goals": 445,
     "stats": {
       "carrera": 463,
       "champions": 43,
@@ -151,7 +146,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 490,
     "stats": {
       "carrera": 524,
       "champions": 90,
@@ -180,7 +174,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 470,
     "stats": {
       "carrera": 465,
       "champions": 35,
@@ -209,7 +202,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 480,
     "stats": {
       "carrera": 543,
       "champions": 58,
@@ -238,7 +230,6 @@
     "region": "SUDAMÉRICA",
     "position": "ED / MC",
     "era": "ACTUAL",
-    "goals": 247,
     "stats": {
       "carrera": 249,
       "champions": 24,
@@ -267,7 +258,6 @@
     "region": "EUROPA",
     "position": "EI / DC",
     "era": "ACTUAL",
-    "goals": 390,
     "stats": {
       "carrera": 448,
       "champions": 73,
@@ -296,7 +286,6 @@
     "region": "SUDAMÉRICA",
     "position": "EI",
     "era": "ACTUAL",
-    "goals": 180,
     "stats": {
       "carrera": 157,
       "champions": 34,
@@ -325,7 +314,6 @@
     "region": "SUDAMÉRICA",
     "position": "ED",
     "era": "ACTUAL",
-    "goals": 125,
     "stats": {
       "carrera": 97,
       "champions": 26,
@@ -354,7 +342,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 270,
     "stats": {
       "carrera": 250,
       "champions": 27,
@@ -383,7 +370,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC / MP",
     "era": "ACTUAL",
-    "goals": 160,
     "stats": {
       "carrera": 156,
       "champions": 26,
@@ -412,7 +398,6 @@
     "region": "SUDAMÉRICA",
     "position": "MC",
     "era": "ACTUAL",
-    "goals": 70,
     "stats": {
       "carrera": 51,
       "champions": 7,
@@ -441,7 +426,6 @@
     "region": "SUDAMÉRICA",
     "position": "EI / DC",
     "era": "ACTUAL",
-    "goals": 310,
     "stats": {
       "carrera": 275,
       "champions": 18,
@@ -470,7 +454,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCO",
     "era": "ACTUAL",
-    "goals": 160,
     "stats": {
       "carrera": 167,
       "champions": 5,
@@ -499,7 +482,6 @@
     "region": "SUDAMÉRICA",
     "position": "MP",
     "era": "ACTUAL",
-    "goals": 220,
     "stats": {
       "carrera": 202,
       "champions": 18,
@@ -528,7 +510,6 @@
     "region": "SUDAMÉRICA",
     "position": "ED",
     "era": "ACTUAL",
-    "goals": 150,
     "stats": {
       "carrera": 157,
       "champions": 21,
@@ -557,7 +538,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 145,
     "stats": {
       "carrera": 136,
       "champions": 11,
@@ -586,7 +566,6 @@
     "region": "ÁFRICA",
     "position": "ED",
     "era": "ACTUAL",
-    "goals": 380,
     "stats": {
       "carrera": 411,
       "champions": 54,
@@ -615,7 +594,6 @@
     "region": "ÁFRICA",
     "position": "EI",
     "era": "ACTUAL",
-    "goals": 290,
     "stats": {
       "carrera": 312,
       "champions": 27,
@@ -644,7 +622,6 @@
     "region": "ÁFRICA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 190,
     "stats": {
       "carrera": 215,
       "champions": 17,
@@ -673,7 +650,6 @@
     "region": "ÁFRICA",
     "position": "ED",
     "era": "ACTUAL",
-    "goals": 210,
     "stats": {
       "carrera": 215,
       "champions": 20,
@@ -702,7 +678,6 @@
     "region": "ÁFRICA",
     "position": "LD",
     "era": "ACTUAL",
-    "goals": 55,
     "stats": {
       "carrera": 61,
       "champions": 10,
@@ -731,7 +706,6 @@
     "region": "EUROPA",
     "position": "MC / MCO",
     "era": "ACTUAL",
-    "goals": 180,
     "stats": {
       "carrera": 203,
       "champions": 16,
@@ -760,7 +734,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 359,
     "stats": {
       "carrera": 374,
       "champions": 61,
@@ -789,7 +762,6 @@
     "region": "EUROPA",
     "position": "MC",
     "era": "ACTUAL",
-    "goals": 100,
     "stats": {
       "carrera": 91,
       "champions": 15,
@@ -818,7 +790,6 @@
     "region": "EUROPA",
     "position": "ED",
     "era": "ACTUAL",
-    "goals": 45,
     "stats": {
       "carrera": 70,
       "champions": 13,
@@ -847,7 +818,6 @@
     "region": "EUROPA",
     "position": "MC",
     "era": "ACTUAL",
-    "goals": 35,
     "stats": {
       "carrera": 39,
       "champions": 1,
@@ -876,7 +846,6 @@
     "region": "EUROPA",
     "position": "MCD",
     "era": "ACTUAL",
-    "goals": 65,
     "stats": {
       "carrera": 39,
       "champions": 3,
@@ -905,7 +874,6 @@
     "region": "EUROPA",
     "position": "MP / DC",
     "era": "ACTUAL",
-    "goals": 330,
     "stats": {
       "carrera": 356,
       "champions": 45,
@@ -934,7 +902,6 @@
     "region": "EUROPA",
     "position": "MCO",
     "era": "ACTUAL",
-    "goals": 190,
     "stats": {
       "carrera": 223,
       "champions": 8,
@@ -963,7 +930,6 @@
     "region": "EUROPA",
     "position": "MC / ED",
     "era": "ACTUAL",
-    "goals": 130,
     "stats": {
       "carrera": 119,
       "champions": 19,
@@ -992,7 +958,6 @@
     "region": "EUROPA",
     "position": "ED",
     "era": "ACTUAL",
-    "goals": 120,
     "stats": {
       "carrera": 104,
       "champions": 14,
@@ -1021,7 +986,6 @@
     "region": "EUROPA",
     "position": "MCO / EI",
     "era": "ACTUAL",
-    "goals": 115,
     "stats": {
       "carrera": 118,
       "champions": 23,
@@ -1050,7 +1014,6 @@
     "region": "ASIA",
     "position": "EI / DC",
     "era": "ACTUAL",
-    "goals": 300,
     "stats": {
       "carrera": 302,
       "champions": 21,
@@ -1079,7 +1042,6 @@
     "region": "EUROPA",
     "position": "MC",
     "era": "ACTUAL",
-    "goals": 125,
     "stats": {
       "carrera": 136,
       "champions": 11,
@@ -1108,7 +1070,6 @@
     "region": "EUROPA",
     "position": "MC",
     "era": "LEYENDA",
-    "goals": 110,
     "stats": {
       "carrera": 80,
       "champions": 11,
@@ -1137,7 +1098,6 @@
     "region": "EUROPA",
     "position": "DFC",
     "era": "ACTUAL",
-    "goals": 145,
     "stats": {
       "carrera": 148,
       "champions": 17,
@@ -1166,7 +1126,6 @@
     "region": "EUROPA",
     "position": "DFC",
     "era": "ACTUAL",
-    "goals": 65,
     "stats": {
       "carrera": 79,
       "champions": 7,
@@ -1195,7 +1154,6 @@
     "region": "EUROPA",
     "position": "LD / MC",
     "era": "ACTUAL",
-    "goals": 35,
     "stats": {
       "carrera": 27,
       "champions": 3,
@@ -1224,7 +1182,6 @@
     "region": "NORTE/CENTROAMÉRICA",
     "position": "LI",
     "era": "ACTUAL",
-    "goals": 30,
     "stats": {
       "carrera": 44,
       "champions": 5,
@@ -1253,7 +1210,6 @@
     "region": "EUROPA",
     "position": "MCD / LD",
     "era": "ACTUAL",
-    "goals": 55,
     "stats": {
       "carrera": 60,
       "champions": 12,
@@ -1282,7 +1238,6 @@
     "region": "EUROPA",
     "position": "MCO",
     "era": "ACTUAL",
-    "goals": 80,
     "stats": {
       "carrera": 77,
       "champions": 8,
@@ -1311,7 +1266,6 @@
     "region": "EUROPA",
     "position": "MCO",
     "era": "ACTUAL",
-    "goals": 80,
     "stats": {
       "carrera": 81,
       "champions": 10,
@@ -1340,7 +1294,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 414,
     "stats": {
       "carrera": 414,
       "champions": 16,
@@ -1369,7 +1322,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC / MP",
     "era": "LEYENDA",
-    "goals": 757,
     "stats": {
       "carrera": 757,
       "champions": 0,
@@ -1398,7 +1350,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCO",
     "era": "LEYENDA",
-    "goals": 346,
     "stats": {
       "carrera": 345,
       "champions": 2,
@@ -1427,7 +1378,6 @@
     "region": "EUROPA",
     "position": "DC / EI",
     "era": "LEYENDA",
-    "goals": 746,
     "stats": {
       "carrera": 729,
       "champions": 36,
@@ -1456,7 +1406,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC / MCO",
     "era": "LEYENDA",
-    "goals": 509,
     "stats": {
       "carrera": 515,
       "champions": 49,
@@ -1485,7 +1434,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 621,
     "stats": {
       "carrera": 594,
       "champions": 47,
@@ -1514,7 +1462,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCO / EI",
     "era": "LEYENDA",
-    "goals": 313,
     "stats": {
       "carrera": 299,
       "champions": 18,
@@ -1543,7 +1490,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 772,
     "stats": {
       "carrera": 744,
       "champions": 20,
@@ -1572,7 +1518,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCO / EI",
     "era": "LEYENDA",
-    "goals": 377,
     "stats": {
       "carrera": 435,
       "champions": 31,
@@ -1601,7 +1546,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCO",
     "era": "LEYENDA",
-    "goals": 237,
     "stats": {
       "carrera": 237,
       "champions": 30,
@@ -1630,7 +1574,6 @@
     "region": "SUDAMÉRICA",
     "position": "LI",
     "era": "LEYENDA",
-    "goals": 113,
     "stats": {
       "carrera": 127,
       "champions": 17,
@@ -1659,7 +1602,6 @@
     "region": "SUDAMÉRICA",
     "position": "LD",
     "era": "LEYENDA",
-    "goals": 52,
     "stats": {
       "carrera": 63,
       "champions": 2,
@@ -1688,7 +1630,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCO",
     "era": "LEYENDA",
-    "goals": 525,
     "stats": {
       "carrera": 521,
       "champions": 0,
@@ -1717,7 +1658,6 @@
     "region": "SUDAMÉRICA",
     "position": "ED",
     "era": "LEYENDA",
-    "goals": 232,
     "stats": {
       "carrera": 116,
       "champions": 0,
@@ -1746,7 +1686,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 356,
     "stats": {
       "carrera": 354,
       "champions": 7,
@@ -1775,7 +1714,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCO",
     "era": "LEYENDA",
-    "goals": 185,
     "stats": {
       "carrera": 165,
       "champions": 4,
@@ -1804,7 +1742,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 323,
     "stats": {
       "carrera": 307,
       "champions": 28,
@@ -1833,7 +1770,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 308,
     "stats": {
       "carrera": 321,
       "champions": 13,
@@ -1862,7 +1798,6 @@
     "region": "SUDAMÉRICA",
     "position": "LD / MC",
     "era": "LEYENDA",
-    "goals": 31,
     "stats": {
       "carrera": 31,
       "champions": 2,
@@ -1891,7 +1826,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 313,
     "stats": {
       "carrera": 310,
       "champions": 9,
@@ -1920,7 +1854,6 @@
     "region": "SUDAMÉRICA",
     "position": "MP",
     "era": "LEYENDA",
-    "goals": 301,
     "stats": {
       "carrera": 242,
       "champions": 0,
@@ -1949,7 +1882,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 348,
     "stats": {
       "carrera": 346,
       "champions": 7,
@@ -1978,7 +1910,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 249,
     "stats": {
       "carrera": 248,
       "champions": 5,
@@ -2007,7 +1938,6 @@
     "region": "SUDAMÉRICA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 351,
     "stats": {
       "carrera": 357,
       "champions": 14,
@@ -2036,7 +1966,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCO",
     "era": "LEYENDA",
-    "goals": 42,
     "stats": {
       "carrera": 75,
       "champions": 0,
@@ -2065,7 +1994,6 @@
     "region": "NORTE/CENTROAMÉRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 516,
     "stats": {
       "carrera": 509,
       "champions": 17,
@@ -2094,7 +2022,6 @@
     "region": "NORTE/CENTROAMÉRICA",
     "position": "DFC / MCD",
     "era": "LEYENDA",
-    "goals": 45,
     "stats": {
       "carrera": 44,
       "champions": 1,
@@ -2123,7 +2050,6 @@
     "region": "NORTE/CENTROAMÉRICA",
     "position": "MP",
     "era": "LEYENDA",
-    "goals": 223,
     "stats": {
       "carrera": 273,
       "champions": 0,
@@ -2152,7 +2078,6 @@
     "region": "NORTE/CENTROAMÉRICA",
     "position": "DC",
     "era": "ACTUAL",
-    "goals": 260,
     "stats": {
       "carrera": 251,
       "champions": 14,
@@ -2181,7 +2106,6 @@
     "region": "EUROPA",
     "position": "MCO",
     "era": "LEYENDA",
-    "goals": 156,
     "stats": {
       "carrera": 156,
       "champions": 14,
@@ -2210,7 +2134,6 @@
     "region": "EUROPA",
     "position": "DC / EI",
     "era": "LEYENDA",
-    "goals": 411,
     "stats": {
       "carrera": 411,
       "champions": 51,
@@ -2239,7 +2162,6 @@
     "region": "EUROPA",
     "position": "MCO",
     "era": "LEYENDA",
-    "goals": 353,
     "stats": {
       "carrera": 354,
       "champions": 17,
@@ -2268,7 +2190,6 @@
     "region": "ÁFRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 370,
     "stats": {
       "carrera": 368,
       "champions": 44,
@@ -2297,7 +2218,6 @@
     "region": "ÁFRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 427,
     "stats": {
       "carrera": 427,
       "champions": 33,
@@ -2326,7 +2246,6 @@
     "region": "ÁFRICA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 260,
     "stats": {
       "carrera": 285,
       "champions": 14,
@@ -2355,7 +2274,6 @@
     "region": "ÁFRICA",
     "position": "MC",
     "era": "LEYENDA",
-    "goals": 124,
     "stats": {
       "carrera": 125,
       "champions": 8,
@@ -2384,7 +2302,6 @@
     "region": "EUROPA",
     "position": "MCO / DC",
     "era": "LEYENDA",
-    "goals": 219,
     "stats": {
       "carrera": 236,
       "champions": 5,
@@ -2413,7 +2330,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 301,
     "stats": {
       "carrera": 301,
       "champions": 19,
@@ -2442,7 +2358,6 @@
     "region": "EUROPA",
     "position": "MP",
     "era": "LEYENDA",
-    "goals": 433,
     "stats": {
       "carrera": 405,
       "champions": 19,
@@ -2471,7 +2386,6 @@
     "region": "EUROPA",
     "position": "ED",
     "era": "LEYENDA",
-    "goals": 246,
     "stats": {
       "carrera": 246,
       "champions": 32,
@@ -2500,7 +2414,6 @@
     "region": "EUROPA",
     "position": "MP",
     "era": "LEYENDA",
-    "goals": 301,
     "stats": {
       "carrera": 301,
       "champions": 7,
@@ -2529,7 +2442,6 @@
     "region": "EUROPA",
     "position": "DFC / MCD",
     "era": "LEYENDA",
-    "goals": 109,
     "stats": {
       "carrera": 112,
       "champions": 4,
@@ -2558,7 +2470,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 735,
     "stats": {
       "carrera": 730,
       "champions": 34,
@@ -2587,7 +2498,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 306,
     "stats": {
       "carrera": 314,
       "champions": 15,
@@ -2616,7 +2526,6 @@
     "region": "EUROPA",
     "position": "MC",
     "era": "LEYENDA",
-    "goals": 227,
     "stats": {
       "carrera": 249,
       "champions": 6,
@@ -2645,7 +2554,6 @@
     "region": "EUROPA",
     "position": "MC",
     "era": "LEYENDA",
-    "goals": 107,
     "stats": {
       "carrera": 101,
       "champions": 11,
@@ -2674,7 +2582,6 @@
     "region": "EUROPA",
     "position": "MC",
     "era": "LEYENDA",
-    "goals": 123,
     "stats": {
       "carrera": 123,
       "champions": 12,
@@ -2703,7 +2610,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 427,
     "stats": {
       "carrera": 425,
       "champions": 16,
@@ -2732,7 +2638,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 301,
     "stats": {
       "carrera": 301,
       "champions": 20,
@@ -2761,7 +2666,6 @@
     "region": "EUROPA",
     "position": "DFC",
     "era": "LEYENDA",
-    "goals": 26,
     "stats": {
       "carrera": 21,
       "champions": 2,
@@ -2790,7 +2694,6 @@
     "region": "EUROPA",
     "position": "DFC / LI",
     "era": "LEYENDA",
-    "goals": 40,
     "stats": {
       "carrera": 40,
       "champions": 3,
@@ -2819,7 +2722,6 @@
     "region": "EUROPA",
     "position": "MC",
     "era": "LEYENDA",
-    "goals": 86,
     "stats": {
       "carrera": 86,
       "champions": 8,
@@ -2848,7 +2750,6 @@
     "region": "EUROPA",
     "position": "MP / DC",
     "era": "LEYENDA",
-    "goals": 346,
     "stats": {
       "carrera": 343,
       "champions": 44,
@@ -2877,7 +2778,6 @@
     "region": "EUROPA",
     "position": "MCO / DC",
     "era": "LEYENDA",
-    "goals": 316,
     "stats": {
       "carrera": 316,
       "champions": 17,
@@ -2906,7 +2806,6 @@
     "region": "EUROPA",
     "position": "MP",
     "era": "LEYENDA",
-    "goals": 318,
     "stats": {
       "carrera": 318,
       "champions": 5,
@@ -2935,7 +2834,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 134,
     "stats": {
       "carrera": 154,
       "champions": 10,
@@ -2964,7 +2862,6 @@
     "region": "EUROPA",
     "position": "DC",
     "era": "LEYENDA",
-    "goals": 573,
     "stats": {
       "carrera": 573,
       "champions": 49,
@@ -2993,7 +2890,6 @@
     "region": "EUROPA",
     "position": "MCO",
     "era": "LEYENDA",
-    "goals": 114,
     "stats": {
       "carrera": 120,
       "champions": 11,
@@ -3022,7 +2918,6 @@
     "region": "EUROPA",
     "position": "DC / MCO",
     "era": "LEYENDA",
-    "goals": 366,
     "stats": {
       "carrera": 366,
       "champions": 34,
@@ -3051,7 +2946,6 @@
     "region": "EUROPA",
     "position": "DFC",
     "era": "LEYENDA",
-    "goals": 54,
     "stats": {
       "carrera": 54,
       "champions": 3,
@@ -3080,7 +2974,6 @@
     "region": "EUROPA",
     "position": "DFC / LI",
     "era": "LEYENDA",
-    "goals": 55,
     "stats": {
       "carrera": 52,
       "champions": 3,
@@ -3109,7 +3002,6 @@
     "region": "EUROPA",
     "position": "MCD / MC",
     "era": "ACTUAL",
-    "goals": 36,
     "stats": {
       "carrera": 38,
       "champions": 0,
@@ -3138,7 +3030,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCD / DFC",
     "era": "LEYENDA",
-    "goals": 8,
     "stats": {
       "carrera": 8,
       "champions": 0,
@@ -3167,7 +3058,6 @@
     "region": "EUROPA",
     "position": "MCD",
     "era": "LEYENDA",
-    "goals": 23,
     "stats": {
       "carrera": 21,
       "champions": 4,
@@ -3196,7 +3086,6 @@
     "region": "SUDAMÉRICA",
     "position": "MCD",
     "era": "ACTUAL",
-    "goals": 75,
     "stats": {
       "carrera": 86,
       "champions": 9,
@@ -3225,7 +3114,6 @@
     "region": "EUROPA",
     "position": "MCD",
     "era": "LEYENDA",
-    "goals": 22,
     "stats": {
       "carrera": 25,
       "champions": 1,
@@ -3254,7 +3142,6 @@
     "region": "EUROPA",
     "position": "MCD / MC",
     "era": "LEYENDA",
-    "goals": 64,
     "stats": {
       "carrera": 63,
       "champions": 3,
@@ -3283,7 +3170,6 @@
     "region": "EUROPA",
     "position": "MCD / MC",
     "era": "LEYENDA",
-    "goals": 18,
     "stats": {
       "carrera": 18,
       "champions": 1,
@@ -3312,7 +3198,6 @@
     "region": "EUROPA",
     "position": "MCD / MC",
     "era": "LEYENDA",
-    "goals": 60,
     "stats": {
       "carrera": 59,
       "champions": 6,
@@ -3341,7 +3226,6 @@
     "region": "EUROPA",
     "position": "DFC",
     "era": "LEYENDA",
-    "goals": 34,
     "stats": {
       "carrera": 34,
       "champions": 0,
@@ -3370,7 +3254,6 @@
     "region": "EUROPA",
     "position": "DFC",
     "era": "LEYENDA",
-    "goals": 13,
     "stats": {
       "carrera": 13,
       "champions": 0,
@@ -3399,7 +3282,6 @@
     "region": "EUROPA",
     "position": "DFC",
     "era": "LEYENDA",
-    "goals": 19,
     "stats": {
       "carrera": 18,
       "champions": 1,
@@ -3428,7 +3310,6 @@
     "region": "SUDAMÉRICA",
     "position": "DFC",
     "era": "LEYENDA",
-    "goals": 52,
     "stats": {
       "carrera": 52,
       "champions": 4,
@@ -3457,7 +3338,6 @@
     "region": "SUDAMÉRICA",
     "position": "DFC",
     "era": "LEYENDA",
-    "goals": 53,
     "stats": {
       "carrera": 63,
       "champions": 4,
@@ -3486,7 +3366,6 @@
     "region": "EUROPA",
     "position": "LD / LI / MCD",
     "era": "LEYENDA",
-    "goals": 25,
     "stats": {
       "carrera": 24,
       "champions": 0,
@@ -3515,7 +3394,6 @@
     "region": "EUROPA",
     "position": "LI",
     "era": "LEYENDA",
-    "goals": 21,
     "stats": {
       "carrera": 21,
       "champions": 1,
@@ -3544,7 +3422,6 @@
     "region": "SUDAMÉRICA",
     "position": "LD",
     "era": "LEYENDA",
-    "goals": 74,
     "stats": {
       "carrera": 73,
       "champions": 12,
@@ -3573,7 +3450,6 @@
     "region": "EUROPA",
     "position": "MCD / MC",
     "era": "LEYENDA",
-    "goals": 84,
     "stats": {
       "carrera": 85,
       "champions": 8,
@@ -3602,7 +3478,6 @@
     "region": "EUROPA",
     "position": "DFC",
     "era": "LEYENDA",
-    "goals": 15,
     "stats": {
       "carrera": 17,
       "champions": 0,
@@ -3631,7 +3506,6 @@
     "region": "EUROPA",
     "position": "SD / MCO",
     "era": "LEYENDA",
-    "goals": 427,
     "stats": {
       "carrera": 427,
       "champions": 71,

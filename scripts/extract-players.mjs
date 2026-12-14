@@ -37,7 +37,7 @@ const rows = y.players.map((p) => {
   Object.assign(base, y.stats[p.name] ?? {}, M[p.name] ?? {});
   base['América'] = Math.max(base['América'] ?? 0, y.america[p.name] ?? 0);
   return {
-    name: p.name, flag: p.flag, region: p.region, goals: p.goals, position: p.position, era: p.era,
+    name: p.name, flag: p.flag, region: p.region, position: p.position, era: p.era,
     stats: base,
   };
 });
