@@ -33,6 +33,7 @@ const players = raw.map(({ name, flag, region, position, era, americaCompleta, s
     finalMundial: s['Final Mundial'],
     cabeza: s.Cabeza,
     olimpicos: s.Olímpicos,
+    tarjetasRojas: s['Tarjetas Rojas'] ?? 0,
   },
 }));
 

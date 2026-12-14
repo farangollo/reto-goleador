@@ -30,7 +30,7 @@ const evalLit = (t) => runInNewContext(`(${t})`, Object.create(null), { timeout:
 
 const y = evalLit(literalAfter('var y='));
 const M = evalLit(literalAfter(',M='));
-const KEYS = ['Carrera','Champions','Premier','LaLiga','SerieA','Bundesliga','Ligue1','Eredivisie','Selección','América','Faltas','Penaltis','Mundiales','Final Champions','Final Libertadores','Final Mundial','Cabeza','Olímpicos'];
+const KEYS = ['Carrera','Champions','Premier','LaLiga','SerieA','Bundesliga','Ligue1','Eredivisie','Selección','América','Faltas','Penaltis','Mundiales','Final Champions','Final Libertadores','Final Mundial','Cabeza','Olímpicos','Tarjetas Rojas'];
 
 const rows = y.players.map((p) => {
   const base = Object.fromEntries(KEYS.map((k) => [k, 0]));

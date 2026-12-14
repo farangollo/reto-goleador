@@ -24,7 +24,8 @@
       "Final Libertadores": 0,
       "Final Mundial": 0,
       "Cabeza": 0,
-      "Olímpicos": 0
+      "Olímpicos": 0,
+      "Tarjetas Rojas": 0
     },
     "notes": {
       "fullName": "Raúl González Blanco",
@@ -39,7 +40,13 @@
       "notVerifiedLiterally": {
         "Mundiales": "5 goles (1998: 1, 2002: 3, 2006: 1) según dos resúmenes secundarios; no leído literalmente"
       },
-      "noData": ["Faltas", "Penaltis", "Cabeza", "Olímpicos", "América"]
+      "noData": [
+        "Faltas",
+        "Penaltis",
+        "Cabeza",
+        "Olímpicos",
+        "América"
+      ]
     }
   }
 ]
