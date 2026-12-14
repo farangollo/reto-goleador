@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#1d6b3a" />
+      <stop offset="100%" stop-color="#06120b" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff3c4" />
+      <stop offset="100%" stop-color="#f5c542" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="url(#gold)" stroke-width="14" opacity="0.9" />
+  <circle cx="256" cy="240" r="128" fill="#0b1810" stroke="url(#gold)" stroke-width="16" />
+  <polygon points="256,162 308,200 288,262 224,262 204,200" fill="url(#gold)" />
+  <line x1="256" y1="112" x2="256" y2="162" stroke="#f5c542" stroke-width="12" stroke-linecap="round" />
+  <line x1="378" y1="200" x2="308" y2="200" stroke="#f5c542" stroke-width="12" stroke-linecap="round" />
+  <line x1="134" y1="200" x2="204" y2="200" stroke="#f5c542" stroke-width="12" stroke-linecap="round" />
+  <line x1="332" y1="342" x2="288" y2="262" stroke="#f5c542" stroke-width="12" stroke-linecap="round" />
+  <line x1="180" y1="342" x2="224" y2="262" stroke="#f5c542" stroke-width="12" stroke-linecap="round" />
+  <rect x="136" y="392" width="240" height="52" rx="26" fill="url(#gold)" />
+  <text x="256" y="429" text-anchor="middle" font-family="Impact, Arial Narrow, sans-serif" font-size="34" font-weight="700" fill="#06120b" letter-spacing="3">GOLEADORES</text>
+</svg>

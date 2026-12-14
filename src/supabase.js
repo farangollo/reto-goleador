@@ -34,7 +34,7 @@ export async function submitScore(challenge, result) {
 }
 
 // Lee el top global de un reto ordenado por puntuación descendente y antigüedad ascendente.
-export async function fetchGlobalScores(challenge, limit = 25) {
+export async function fetchGlobalScores(challenge, limit = 10) {
   if (!isSupabaseConfigured || !challenge) return { ok: false, rows: [] };
   try {
     const url = `${SUPABASE_URL}/rest/v1/scores`
@@ -59,5 +59,23 @@ export async function fetchGlobalScores(challenge, limit = 25) {
     };
   } catch {
     return { ok: false, rows: [] };
+  }
+}
+
+// Calcula la posición global (1-based) de una puntuación concreta usando Content-Range.
+export async function fetchGlobalRank(challenge, score) {
+  if (!isSupabaseConfigured || !challenge || !Number.isFinite(score)) return null;
+  try {
+    const url = `${SUPABASE_URL}/rest/v1/scores`
+      + `?challenge=eq.${encodeURIComponent(challenge)}`
+      + `&score=gt.${Math.round(score)}`
+      + '&select=id&limit=1';
+    const res = await fetch(url, { headers: { ...headers(), Prefer: 'count=exact' } });
+    if (!res.ok) return null;
+    const range = res.headers.get('content-range');
+    const totalAbove = range ? Number.parseInt(range.split('/')[1], 10) : NaN;
+    return Number.isFinite(totalAbove) ? totalAbove + 1 : null;
+  } catch {
+    return null;
   }
 }

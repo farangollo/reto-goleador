@@ -464,6 +464,8 @@ button:focus-visible, input:focus-visible { outline:2px solid var(--accent); out
 .lb-head h2 { margin:0; }
 .lb-tabs { display:flex; gap:6px; margin-right:auto; }
 .lb-tabs .chip { padding:5px 11px; font-size:.82rem; }
+.lb-mypos { margin:10px 0 0; font-size:.9rem; }
+.lb-mypos b { color:var(--accent); }
 
 /* Mayor o Menor, Sin Pasarse y El Trío */
 .mm-arena { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:16px; }
