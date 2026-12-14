@@ -6,7 +6,6 @@
     "goals": 879,
     "position": "ED / MCO",
     "era": "ACTUAL",
-    "americaCompleta": 106,
     "stats": {
       "Carrera": 936,
       "Champions": 129,
@@ -17,7 +16,7 @@
       "Ligue1": 22,
       "Eredivisie": 0,
       "Selección": 126,
-      "América": 0,
+      "América": 106,
       "Faltas": 76,
       "Penaltis": 115,
       "Mundiales": 21,
@@ -35,7 +34,6 @@
     "goals": 938,
     "position": "EI / DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 982,
       "Champions": 141,
@@ -64,7 +62,6 @@
     "goals": 590,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": 106,
     "stats": {
       "Carrera": 615,
       "Champions": 31,
@@ -75,7 +72,7 @@
       "Ligue1": 0,
       "Eredivisie": 91,
       "Selección": 69,
-      "América": 49,
+      "América": 106,
       "Faltas": 16,
       "Penaltis": 61,
       "Mundiales": 7,
@@ -93,7 +90,6 @@
     "goals": 700,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 749,
       "Champions": 109,
@@ -122,7 +118,6 @@
     "goals": 445,
     "position": "EI / MCO",
     "era": "ACTUAL",
-    "americaCompleta": 159,
     "stats": {
       "Carrera": 463,
       "Champions": 43,
@@ -151,7 +146,6 @@
     "goals": 490,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 524,
       "Champions": 90,
@@ -180,7 +174,6 @@
     "goals": 470,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 465,
       "Champions": 35,
@@ -209,7 +202,6 @@
     "goals": 480,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 543,
       "Champions": 58,
@@ -238,7 +230,6 @@
     "goals": 247,
     "position": "ED / MC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 249,
       "Champions": 24,
@@ -267,7 +258,6 @@
     "goals": 390,
     "position": "EI / DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 448,
       "Champions": 73,
@@ -296,7 +286,6 @@
     "goals": 180,
     "position": "EI",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 157,
       "Champions": 34,
@@ -325,7 +314,6 @@
     "goals": 125,
     "position": "ED",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 97,
       "Champions": 26,
@@ -354,7 +342,6 @@
     "goals": 270,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 250,
       "Champions": 27,
@@ -383,7 +370,6 @@
     "goals": 160,
     "position": "DC / MP",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 156,
       "Champions": 26,
@@ -412,7 +398,6 @@
     "goals": 70,
     "position": "MC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 51,
       "Champions": 7,
@@ -441,7 +426,6 @@
     "goals": 310,
     "position": "EI / DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 275,
       "Champions": 18,
@@ -470,7 +454,6 @@
     "goals": 160,
     "position": "MCO",
     "era": "ACTUAL",
-    "americaCompleta": 26,
     "stats": {
       "Carrera": 167,
       "Champions": 5,
@@ -481,7 +464,7 @@
       "Ligue1": 9,
       "Eredivisie": 0,
       "Selección": 31,
-      "América": 21,
+      "América": 26,
       "Faltas": 7,
       "Penaltis": 24,
       "Mundiales": 6,
@@ -499,7 +482,6 @@
     "goals": 220,
     "position": "MP",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 202,
       "Champions": 18,
@@ -528,7 +510,6 @@
     "goals": 150,
     "position": "ED",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 157,
       "Champions": 21,
@@ -557,7 +538,6 @@
     "goals": 145,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 136,
       "Champions": 11,
@@ -586,7 +566,6 @@
     "goals": 380,
     "position": "ED",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 411,
       "Champions": 54,
@@ -615,7 +594,6 @@
     "goals": 290,
     "position": "EI",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 312,
       "Champions": 27,
@@ -644,7 +622,6 @@
     "goals": 190,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 215,
       "Champions": 17,
@@ -673,7 +650,6 @@
     "goals": 210,
     "position": "ED",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 215,
       "Champions": 20,
@@ -702,7 +678,6 @@
     "goals": 55,
     "position": "LD",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 61,
       "Champions": 10,
@@ -731,7 +706,6 @@
     "goals": 180,
     "position": "MC / MCO",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 203,
       "Champions": 16,
@@ -760,7 +734,6 @@
     "goals": 359,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 374,
       "Champions": 61,
@@ -789,7 +762,6 @@
     "goals": 100,
     "position": "MC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 91,
       "Champions": 15,
@@ -818,7 +790,6 @@
     "goals": 45,
     "position": "ED",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 70,
       "Champions": 13,
@@ -847,7 +818,6 @@
     "goals": 35,
     "position": "MC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 39,
       "Champions": 1,
@@ -876,7 +846,6 @@
     "goals": 65,
     "position": "MCD",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 39,
       "Champions": 3,
@@ -905,7 +874,6 @@
     "goals": 330,
     "position": "MP / DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 356,
       "Champions": 45,
@@ -934,7 +902,6 @@
     "goals": 190,
     "position": "MCO",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 223,
       "Champions": 8,
@@ -963,7 +930,6 @@
     "goals": 130,
     "position": "MC / ED",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 119,
       "Champions": 19,
@@ -992,7 +958,6 @@
     "goals": 120,
     "position": "ED",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 104,
       "Champions": 14,
@@ -1021,7 +986,6 @@
     "goals": 115,
     "position": "MCO / EI",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 118,
       "Champions": 23,
@@ -1050,7 +1014,6 @@
     "goals": 300,
     "position": "EI / DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 302,
       "Champions": 21,
@@ -1079,7 +1042,6 @@
     "goals": 125,
     "position": "MC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 136,
       "Champions": 11,
@@ -1108,7 +1070,6 @@
     "goals": 110,
     "position": "MC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 80,
       "Champions": 11,
@@ -1137,7 +1098,6 @@
     "goals": 145,
     "position": "DFC",
     "era": "ACTUAL",
-    "americaCompleta": 8,
     "stats": {
       "Carrera": 148,
       "Champions": 17,
@@ -1148,7 +1108,7 @@
       "Ligue1": 4,
       "Eredivisie": 0,
       "Selección": 23,
-      "América": 0,
+      "América": 8,
       "Faltas": 3,
       "Penaltis": 37,
       "Mundiales": 0,
@@ -1166,7 +1126,6 @@
     "goals": 65,
     "position": "DFC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 79,
       "Champions": 7,
@@ -1195,7 +1154,6 @@
     "goals": 35,
     "position": "LD / MC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 27,
       "Champions": 3,
@@ -1224,7 +1182,6 @@
     "goals": 30,
     "position": "LI",
     "era": "ACTUAL",
-    "americaCompleta": 14,
     "stats": {
       "Carrera": 44,
       "Champions": 5,
@@ -1235,7 +1192,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 15,
-      "América": 0,
+      "América": 14,
       "Faltas": 0,
       "Penaltis": 2,
       "Mundiales": 1,
@@ -1253,7 +1210,6 @@
     "goals": 55,
     "position": "MCD / LD",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 60,
       "Champions": 12,
@@ -1282,7 +1238,6 @@
     "goals": 80,
     "position": "MCO",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 77,
       "Champions": 8,
@@ -1311,7 +1266,6 @@
     "goals": 80,
     "position": "MCO",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 81,
       "Champions": 10,
@@ -1340,7 +1294,6 @@
     "goals": 414,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 414,
       "Champions": 16,
@@ -1369,7 +1322,6 @@
     "goals": 757,
     "position": "DC / MP",
     "era": "LEYENDA",
-    "americaCompleta": 680,
     "stats": {
       "Carrera": 757,
       "Champions": 0,
@@ -1380,7 +1332,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 77,
-      "América": 643,
+      "América": 680,
       "Faltas": 44,
       "Penaltis": 85,
       "Mundiales": 12,
@@ -1398,7 +1350,6 @@
     "goals": 346,
     "position": "MCO",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 345,
       "Champions": 2,
@@ -1427,7 +1378,6 @@
     "goals": 746,
     "position": "DC / EI",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 729,
       "Champions": 36,
@@ -1456,7 +1406,6 @@
     "goals": 509,
     "position": "DC / MCO",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 515,
       "Champions": 49,
@@ -1485,7 +1434,6 @@
     "goals": 621,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": 25,
     "stats": {
       "Carrera": 594,
       "Champions": 47,
@@ -1496,7 +1444,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 41,
-      "América": 0,
+      "América": 25,
       "Faltas": 24,
       "Penaltis": 55,
       "Mundiales": 9,
@@ -1514,7 +1462,6 @@
     "goals": 313,
     "position": "MCO / EI",
     "era": "LEYENDA",
-    "americaCompleta": 121,
     "stats": {
       "Carrera": 299,
       "Champions": 18,
@@ -1525,7 +1472,7 @@
       "Ligue1": 17,
       "Eredivisie": 0,
       "Selección": 33,
-      "América": 113,
+      "América": 121,
       "Faltas": 57,
       "Penaltis": 78,
       "Mundiales": 2,
@@ -1543,7 +1490,6 @@
     "goals": 772,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": 515,
     "stats": {
       "Carrera": 744,
       "Champions": 20,
@@ -1554,7 +1500,7 @@
       "Ligue1": 0,
       "Eredivisie": 98,
       "Selección": 55,
-      "América": 496,
+      "América": 515,
       "Faltas": 12,
       "Penaltis": 59,
       "Mundiales": 5,
@@ -1572,7 +1518,6 @@
     "goals": 377,
     "position": "MCO / EI",
     "era": "LEYENDA",
-    "americaCompleta": 129,
     "stats": {
       "Carrera": 435,
       "Champions": 31,
@@ -1601,7 +1546,6 @@
     "goals": 237,
     "position": "MCO",
     "era": "LEYENDA",
-    "americaCompleta": 75,
     "stats": {
       "Carrera": 237,
       "Champions": 30,
@@ -1612,7 +1556,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 29,
-      "América": 50,
+      "América": 75,
       "Faltas": 1,
       "Penaltis": 40,
       "Mundiales": 1,
@@ -1630,7 +1574,6 @@
     "goals": 113,
     "position": "LI",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 127,
       "Champions": 17,
@@ -1659,7 +1602,6 @@
     "goals": 52,
     "position": "LD",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 63,
       "Champions": 2,
@@ -1688,7 +1630,6 @@
     "goals": 525,
     "position": "MCO",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 521,
       "Champions": 0,
@@ -1717,7 +1658,6 @@
     "goals": 232,
     "position": "ED",
     "era": "LEYENDA",
-    "americaCompleta": 104,
     "stats": {
       "Carrera": 116,
       "Champions": 0,
@@ -1746,7 +1686,6 @@
     "goals": 356,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 354,
       "Champions": 7,
@@ -1775,7 +1714,6 @@
     "goals": 185,
     "position": "MCO",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 165,
       "Champions": 4,
@@ -1804,7 +1742,6 @@
     "goals": 323,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 307,
       "Champions": 28,
@@ -1833,7 +1770,6 @@
     "goals": 308,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 321,
       "Champions": 13,
@@ -1862,7 +1798,6 @@
     "goals": 31,
     "position": "LD / MC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 31,
       "Champions": 2,
@@ -1891,7 +1826,6 @@
     "goals": 313,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 310,
       "Champions": 9,
@@ -1920,7 +1854,6 @@
     "goals": 301,
     "position": "MP",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 242,
       "Champions": 0,
@@ -1949,7 +1882,6 @@
     "goals": 348,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": 109,
     "stats": {
       "Carrera": 346,
       "Champions": 7,
@@ -1960,7 +1892,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 34,
-      "América": 72,
+      "América": 109,
       "Faltas": 0,
       "Penaltis": 10,
       "Mundiales": 0,
@@ -1978,7 +1910,6 @@
     "goals": 249,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 248,
       "Champions": 5,
@@ -2007,7 +1938,6 @@
     "goals": 351,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 357,
       "Champions": 14,
@@ -2036,7 +1966,6 @@
     "goals": 42,
     "position": "MCO",
     "era": "LEYENDA",
-    "americaCompleta": 58,
     "stats": {
       "Carrera": 75,
       "Champions": 0,
@@ -2047,7 +1976,7 @@
       "Ligue1": 4,
       "Eredivisie": 0,
       "Selección": 11,
-      "América": 40,
+      "América": 58,
       "Faltas": 1,
       "Penaltis": 11,
       "Mundiales": 1,
@@ -2065,7 +1994,6 @@
     "goals": 516,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": 168,
     "stats": {
       "Carrera": 509,
       "Champions": 17,
@@ -2076,7 +2004,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 27,
-      "América": 0,
+      "América": 168,
       "Faltas": 12,
       "Penaltis": 75,
       "Mundiales": 1,
@@ -2094,7 +2022,6 @@
     "goals": 45,
     "position": "DFC / MCD",
     "era": "LEYENDA",
-    "americaCompleta": 9,
     "stats": {
       "Carrera": 44,
       "Champions": 1,
@@ -2105,7 +2032,7 @@
       "Ligue1": 5,
       "Eredivisie": 0,
       "Selección": 17,
-      "América": 0,
+      "América": 9,
       "Faltas": 1,
       "Penaltis": 1,
       "Mundiales": 3,
@@ -2123,7 +2050,6 @@
     "goals": 223,
     "position": "MP",
     "era": "LEYENDA",
-    "americaCompleta": 184,
     "stats": {
       "Carrera": 273,
       "Champions": 0,
@@ -2134,7 +2060,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 39,
-      "América": 0,
+      "América": 184,
       "Faltas": 9,
       "Penaltis": 42,
       "Mundiales": 3,
@@ -2152,7 +2078,6 @@
     "goals": 260,
     "position": "DC",
     "era": "ACTUAL",
-    "americaCompleta": 66,
     "stats": {
       "Carrera": 251,
       "Champions": 14,
@@ -2163,7 +2088,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 52,
-      "América": 0,
+      "América": 66,
       "Faltas": 1,
       "Penaltis": 16,
       "Mundiales": 4,
@@ -2181,7 +2106,6 @@
     "goals": 156,
     "position": "MCO",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 156,
       "Champions": 14,
@@ -2210,7 +2134,6 @@
     "goals": 411,
     "position": "DC / EI",
     "era": "LEYENDA",
-    "americaCompleta": 52,
     "stats": {
       "Carrera": 411,
       "Champions": 51,
@@ -2221,7 +2144,7 @@
       "Ligue1": 20,
       "Eredivisie": 0,
       "Selección": 51,
-      "América": 0,
+      "América": 52,
       "Faltas": 17,
       "Penaltis": 28,
       "Mundiales": 6,
@@ -2239,7 +2162,6 @@
     "goals": 353,
     "position": "MCO",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 354,
       "Champions": 17,
@@ -2268,7 +2190,6 @@
     "goals": 370,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": 40,
     "stats": {
       "Carrera": 368,
       "Champions": 44,
@@ -2279,7 +2200,7 @@
       "Ligue1": 39,
       "Eredivisie": 0,
       "Selección": 65,
-      "América": 0,
+      "América": 40,
       "Faltas": 32,
       "Penaltis": 32,
       "Mundiales": 2,
@@ -2297,7 +2218,6 @@
     "goals": 427,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 427,
       "Champions": 33,
@@ -2326,7 +2246,6 @@
     "goals": 260,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 285,
       "Champions": 14,
@@ -2355,7 +2274,6 @@
     "goals": 124,
     "position": "MC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 125,
       "Champions": 8,
@@ -2384,7 +2302,6 @@
     "goals": 219,
     "position": "MCO / DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 236,
       "Champions": 5,
@@ -2413,7 +2330,6 @@
     "goals": 301,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 301,
       "Champions": 19,
@@ -2442,7 +2358,6 @@
     "goals": 433,
     "position": "MP",
     "era": "LEYENDA",
-    "americaCompleta": 26,
     "stats": {
       "Carrera": 405,
       "Champions": 19,
@@ -2453,7 +2368,7 @@
       "Ligue1": 0,
       "Eredivisie": 215,
       "Selección": 33,
-      "América": 0,
+      "América": 26,
       "Faltas": 0,
       "Penaltis": 1,
       "Mundiales": 3,
@@ -2471,7 +2386,6 @@
     "goals": 246,
     "position": "ED",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 246,
       "Champions": 32,
@@ -2500,7 +2414,6 @@
     "goals": 301,
     "position": "MP",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 301,
       "Champions": 7,
@@ -2529,7 +2442,6 @@
     "goals": 109,
     "position": "DFC / MCD",
     "era": "LEYENDA",
-    "americaCompleta": 23,
     "stats": {
       "Carrera": 112,
       "Champions": 4,
@@ -2540,7 +2452,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 14,
-      "América": 0,
+      "América": 23,
       "Faltas": 3,
       "Penaltis": 9,
       "Mundiales": 5,
@@ -2558,7 +2470,6 @@
     "goals": 735,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": 40,
     "stats": {
       "Carrera": 730,
       "Champions": 34,
@@ -2569,7 +2480,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 68,
-      "América": 0,
+      "América": 40,
       "Faltas": 0,
       "Penaltis": 71,
       "Mundiales": 14,
@@ -2587,7 +2498,6 @@
     "goals": 306,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 314,
       "Champions": 15,
@@ -2616,7 +2526,6 @@
     "goals": 227,
     "position": "MC",
     "era": "LEYENDA",
-    "americaCompleta": 0,
     "stats": {
       "Carrera": 249,
       "Champions": 6,
@@ -2645,7 +2554,6 @@
     "goals": 107,
     "position": "MC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 101,
       "Champions": 11,
@@ -2674,7 +2582,6 @@
     "goals": 123,
     "position": "MC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 123,
       "Champions": 12,
@@ -2703,7 +2610,6 @@
     "goals": 427,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": 68,
     "stats": {
       "Carrera": 425,
       "Champions": 16,
@@ -2714,7 +2620,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 59,
-      "América": 0,
+      "América": 68,
       "Faltas": 6,
       "Penaltis": 79,
       "Mundiales": 9,
@@ -2732,7 +2638,6 @@
     "goals": 301,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 301,
       "Champions": 20,
@@ -2761,7 +2666,6 @@
     "goals": 26,
     "position": "DFC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 21,
       "Champions": 2,
@@ -2790,7 +2694,6 @@
     "goals": 40,
     "position": "DFC / LI",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 40,
       "Champions": 3,
@@ -2819,7 +2722,6 @@
     "goals": 86,
     "position": "MC",
     "era": "LEYENDA",
-    "americaCompleta": 1,
     "stats": {
       "Carrera": 86,
       "Champions": 8,
@@ -2830,7 +2732,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 13,
-      "América": 0,
+      "América": 1,
       "Faltas": 46,
       "Penaltis": 19,
       "Mundiales": 1,
@@ -2848,7 +2750,6 @@
     "goals": 346,
     "position": "MP / DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 343,
       "Champions": 44,
@@ -2877,7 +2778,6 @@
     "goals": 316,
     "position": "MCO / DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 316,
       "Champions": 17,
@@ -2906,7 +2806,6 @@
     "goals": 318,
     "position": "MP",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 318,
       "Champions": 5,
@@ -2935,7 +2834,6 @@
     "goals": 134,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 154,
       "Champions": 10,
@@ -2964,7 +2862,6 @@
     "goals": 573,
     "position": "DC",
     "era": "LEYENDA",
-    "americaCompleta": 53,
     "stats": {
       "Carrera": 573,
       "Champions": 49,
@@ -2975,7 +2872,7 @@
       "Ligue1": 113,
       "Eredivisie": 35,
       "Selección": 62,
-      "América": 0,
+      "América": 53,
       "Faltas": 22,
       "Penaltis": 87,
       "Mundiales": 0,
@@ -2993,7 +2890,6 @@
     "goals": 114,
     "position": "MCO",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 120,
       "Champions": 11,
@@ -3022,7 +2918,6 @@
     "goals": 366,
     "position": "DC / MCO",
     "era": "LEYENDA",
-    "americaCompleta": 25,
     "stats": {
       "Carrera": 366,
       "Champions": 34,
@@ -3033,7 +2928,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 53,
-      "América": 0,
+      "América": 25,
       "Faltas": 16,
       "Penaltis": 48,
       "Mundiales": 1,
@@ -3051,7 +2946,6 @@
     "goals": 54,
     "position": "DFC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 54,
       "Champions": 3,
@@ -3081,7 +2975,6 @@
     "goals": 55,
     "position": "DFC / LI",
     "era": "LEYENDA",
-    "americaCompleta": 1,
     "stats": {
       "Carrera": 52,
       "Champions": 3,
@@ -3092,7 +2985,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 8,
-      "América": 0,
+      "América": 1,
       "Faltas": 0,
       "Penaltis": 0,
       "Mundiales": 0,
@@ -3111,7 +3004,6 @@
     "goals": 36,
     "position": "MCD / MC",
     "era": "ACTUAL",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 38,
       "Champions": 0,
@@ -3141,7 +3033,6 @@
     "goals": 8,
     "position": "MCD / DFC",
     "era": "LEYENDA",
-    "americaCompleta": 1,
     "stats": {
       "Carrera": 8,
       "Champions": 0,
@@ -3171,7 +3062,6 @@
     "goals": 23,
     "position": "MCD",
     "era": "LEYENDA",
-    "americaCompleta": 1,
     "stats": {
       "Carrera": 21,
       "Champions": 4,
@@ -3182,7 +3072,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 2,
-      "América": 0,
+      "América": 1,
       "Faltas": 0,
       "Penaltis": 0,
       "Mundiales": 0,
@@ -3201,7 +3091,6 @@
     "goals": 75,
     "position": "MCD",
     "era": "ACTUAL",
-    "americaCompleta": 15,
     "stats": {
       "Carrera": 86,
       "Champions": 9,
@@ -3212,7 +3101,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 10,
-      "América": 11,
+      "América": 15,
       "Faltas": 1,
       "Penaltis": 0,
       "Mundiales": 2,
@@ -3231,7 +3120,6 @@
     "goals": 22,
     "position": "MCD",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 25,
       "Champions": 1,
@@ -3261,7 +3149,6 @@
     "goals": 64,
     "position": "MCD / MC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 63,
       "Champions": 3,
@@ -3291,7 +3178,6 @@
     "goals": 18,
     "position": "MCD / MC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 18,
       "Champions": 1,
@@ -3321,7 +3207,6 @@
     "goals": 60,
     "position": "MCD / MC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 59,
       "Champions": 6,
@@ -3351,7 +3236,6 @@
     "goals": 34,
     "position": "DFC",
     "era": "LEYENDA",
-    "americaCompleta": 0,
     "stats": {
       "Carrera": 34,
       "Champions": 0,
@@ -3381,7 +3265,6 @@
     "goals": 13,
     "position": "DFC",
     "era": "LEYENDA",
-    "americaCompleta": 0,
     "stats": {
       "Carrera": 13,
       "Champions": 0,
@@ -3411,7 +3294,6 @@
     "goals": 19,
     "position": "DFC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 18,
       "Champions": 1,
@@ -3441,7 +3323,6 @@
     "goals": 52,
     "position": "DFC",
     "era": "LEYENDA",
-    "americaCompleta": 10,
     "stats": {
       "Carrera": 52,
       "Champions": 4,
@@ -3471,7 +3352,6 @@
     "goals": 53,
     "position": "DFC",
     "era": "LEYENDA",
-    "americaCompleta": 24,
     "stats": {
       "Carrera": 63,
       "Champions": 4,
@@ -3501,7 +3381,6 @@
     "goals": 25,
     "position": "LD / LI / MCD",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 24,
       "Champions": 0,
@@ -3531,7 +3410,6 @@
     "goals": 21,
     "position": "LI",
     "era": "LEYENDA",
-    "americaCompleta": 3,
     "stats": {
       "Carrera": 21,
       "Champions": 1,
@@ -3542,7 +3420,7 @@
       "Ligue1": 0,
       "Eredivisie": 0,
       "Selección": 0,
-      "América": 0,
+      "América": 3,
       "Faltas": 0,
       "Penaltis": 0,
       "Mundiales": 0,
@@ -3561,7 +3439,6 @@
     "goals": 74,
     "position": "LD",
     "era": "LEYENDA",
-    "americaCompleta": 15,
     "stats": {
       "Carrera": 73,
       "Champions": 12,
@@ -3591,7 +3468,6 @@
     "goals": 84,
     "position": "MCD / MC",
     "era": "LEYENDA",
-    "americaCompleta": 1,
     "stats": {
       "Carrera": 85,
       "Champions": 8,
@@ -3621,7 +3497,6 @@
     "goals": 15,
     "position": "DFC",
     "era": "LEYENDA",
-    "americaCompleta": null,
     "stats": {
       "Carrera": 17,
       "Champions": 0,

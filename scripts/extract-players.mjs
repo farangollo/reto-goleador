@@ -35,9 +35,9 @@ const KEYS = ['Carrera','Champions','Premier','LaLiga','SerieA','Bundesliga','Li
 const rows = y.players.map((p) => {
   const base = Object.fromEntries(KEYS.map((k) => [k, 0]));
   Object.assign(base, y.stats[p.name] ?? {}, M[p.name] ?? {});
+  base['América'] = Math.max(base['América'] ?? 0, y.america[p.name] ?? 0);
   return {
     name: p.name, flag: p.flag, region: p.region, goals: p.goals, position: p.position, era: p.era,
-    americaCompleta: y.america[p.name] ?? null,
     stats: base,
   };
 });

@@ -7,7 +7,7 @@ const read = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.m
 const raw = [...read('players.raw.json'), ...read('extra-players.json')];
 const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-const players = raw.map(({ name, flag, region, goals, position, era, stats: s }) => ({
+const players = raw.map(({ name, flag, region, goals, position, era, americaCompleta, stats: s }) => ({
   id: slug(name),
   name,
   flag,
@@ -25,7 +25,7 @@ const players = raw.map(({ name, flag, region, goals, position, era, stats: s })
     ligue1: s.Ligue1,
     eredivisie: s.Eredivisie,
     seleccion: s.Selección,
-    america: s.América,
+    america: Math.max(s.América ?? 0, americaCompleta ?? 0),
     faltas: s.Faltas,
     penaltis: s.Penaltis,
     mundiales: s.Mundiales,
