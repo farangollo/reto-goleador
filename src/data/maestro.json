@@ -6160,34 +6160,6 @@
     }
   },
   {
-    "id": "tim-cahill",
-    "name": "Tim Cahill",
-    "flag": "🇦🇺",
-    "region": "OCEANÍA",
-    "position": "MC / MCO",
-    "era": "LEYENDA",
-    "stats": {
-      "carrera": 268,
-      "champions": 0,
-      "premier": 56,
-      "laliga": 0,
-      "seriea": 0,
-      "bundesliga": 0,
-      "ligue1": 0,
-      "eredivisie": 0,
-      "seleccion": 50,
-      "america": 11,
-      "faltas": 15,
-      "penaltis": 22,
-      "mundiales": 5,
-      "finalChampions": 0,
-      "finalLibertadores": 0,
-      "finalMundial": 0,
-      "cabeza": 10,
-      "tarjetasRojas": 2
-    }
-  },
-  {
     "id": "humberto-suazo",
     "name": "Humberto Suazo",
     "flag": "🇨🇱",
