@@ -10,6 +10,7 @@ import RetoSeleccion from './RetoSeleccion.jsx';
 import RetoMayorMenor from './RetoMayorMenor.jsx';
 import RetoSinPasarse from './RetoSinPasarse.jsx';
 import RetoTrio from './RetoTrio.jsx';
+import RetoMaestro from './RetoMaestro.jsx';
 
 // Raíz: pide el nombre una vez, muestra el menú de retos y monta el reto elegido.
 export default function App() {
@@ -40,5 +41,6 @@ export default function App() {
   if (screen === 'mayor_menor') return <RetoMayorMenor name={name} onName={chooseName} onHome={home} />;
   if (screen === 'sin_pasarse') return <RetoSinPasarse name={name} onName={chooseName} onHome={home} />;
   if (screen === 'trio') return <RetoTrio name={name} onName={chooseName} onHome={home} />;
+  if (screen === 'maestro20k') return <RetoMaestro name={name} onName={chooseName} onHome={home} />;
   return <Home name={name} onPick={setScreen} onRename={() => setRenaming(true)} />;
 }

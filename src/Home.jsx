@@ -4,6 +4,11 @@ import { play } from './sound.js';
 // Pantalla principal: elegir reto.
 const RETOS = [
   {
+    id: 'maestro20k', icon: '👑', title: 'Reto 20.000', target: '20.000',
+    text: 'Reparte 18 jugadores de los 295 de la base maestra en 18 categorías (ligas, faltas, penaltis, cabeza, finales, tarjetas rojas…).',
+    tags: ['18 casillas', '295 jugadores', 'Muy difícil'],
+  },
+  {
     id: 'goleador', icon: '🎯', title: 'Reto Goleador', target: '15.000',
     text: 'Reparte jugadores en 17 casillas con multiplicadores y una ruleta de liga. Los goles se revelan al elegir.',
     tags: ['17 casillas', 'Ruleta', 'Muy difícil'],

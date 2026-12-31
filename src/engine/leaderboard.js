@@ -22,6 +22,13 @@ export const DEMO_RESULTS_GOLES = demoList([
   ['El Cañonero', 22610, null], ['Sofía Goleadora', 21540, null], ['Tiki Taka', 20420, null],
   ['Novato Feliz', 19380, null],
 ], GOLES_TARGET_DEMO);
+// Reto 20.000 (18 casillas, base maestra): récords de ejemplo propios.
+export const DEMO_RESULTS_MAESTRO = demoList([
+  ['Capitán Gol', 20000, null], ['Pichichi99', 18950, null], ['La Pantera', 17640, null],
+  ['Don Remate', 16420, null], ['Nueve de Área', 15380, null], ['Rayo Verde', 14210, null],
+  ['El Cañonero', 13150, null], ['Sofía Goleadora', 12040, null], ['Tiki Taka', 10980, null],
+  ['Novato Feliz', 9850, null],
+], 20000);
 
 // Nombre de jugador: sin espacios sobrantes y con longitud acotada.
 export function cleanName(raw) {

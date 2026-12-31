@@ -10,6 +10,7 @@ export const KEYS = {
   mayor_menor: 'reto-mayor-menor-resultados-v1',
   sin_pasarse: 'reto-sin-pasarse-resultados-v1',
   trio: 'reto-trio-resultados-v1',
+  maestro20k: 'reto-maestro-20k-resultados-v1',
 };
 const NAME_KEY = 'reto-goleador-jugador-v1';
 

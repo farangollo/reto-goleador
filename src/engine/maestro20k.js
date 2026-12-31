@@ -1,0 +1,81 @@
+import { createRng, shuffle } from './rng.js';
+
+export const TARGET_MAESTRO = 20000;
+
+// 18 casillas con todas las estadísticas numéricas de la base maestra excepto olímpicos.
+// Multiplicadores calibrados mediante simulación (10.000 partidas sobre 295 jugadores)
+// para que llegar a 20.000 goles sea muy difícil (~1,7% de victorias) pero alcanzable.
+export const MAESTRO_SLOTS = [
+  { id: 'champions', label: 'Champions', stat: 'champions', multiplier: 20 },
+  { id: 'premier', label: 'Premier', stat: 'premier', multiplier: 6 },
+  { id: 'laliga', label: 'LaLiga', stat: 'laliga', multiplier: 5 },
+  { id: 'seriea', label: 'Serie A', stat: 'seriea', multiplier: 6 },
+  { id: 'bundesliga', label: 'Bundesliga', stat: 'bundesliga', multiplier: 8 },
+  { id: 'ligue1', label: 'Ligue 1', stat: 'ligue1', multiplier: 8 },
+  { id: 'eredivisie', label: 'Eredivisie', stat: 'eredivisie', multiplier: 10 },
+  { id: 'seleccion', label: 'Selección', stat: 'seleccion', multiplier: 20 },
+  { id: 'america', label: 'América', stat: 'america', multiplier: 5 },
+  { id: 'carrera', label: 'Carrera', stat: 'carrera', multiplier: 3 },
+  { id: 'faltas', label: 'Faltas', stat: 'faltas', multiplier: 35 },
+  { id: 'penaltis', label: 'Penaltis', stat: 'penaltis', multiplier: 18 },
+  { id: 'cabeza', label: 'Cabeza', stat: 'cabeza', multiplier: 18 },
+  { id: 'mundiales', label: 'Mundiales', stat: 'mundiales', multiplier: 150 },
+  { id: 'finalChampions', label: 'Final Champions', stat: 'finalChampions', multiplier: 500 },
+  { id: 'finalLibertadores', label: 'Final Libertadores', stat: 'finalLibertadores', multiplier: 800 },
+  { id: 'finalMundial', label: 'Final Mundial', stat: 'finalMundial', multiplier: 1000 },
+  { id: 'tarjetasRojas', label: 'Tarjetas Rojas', stat: 'tarjetasRojas', multiplier: 125 },
+];
+
+export const MAESTRO_SLOT_COUNT = MAESTRO_SLOTS.length;
+
+export function createMaestroGame({ players, seed = Date.now() }) {
+  if (players.length < MAESTRO_SLOT_COUNT) {
+    throw new Error(`Hacen falta al menos ${MAESTRO_SLOT_COUNT} jugadores`);
+  }
+  const rng = createRng(seed);
+  const deck = shuffle(players, rng).slice(0, MAESTRO_SLOT_COUNT);
+  return {
+    target: TARGET_MAESTRO,
+    seed,
+    deck,
+    turn: 0,
+    placements: Array(MAESTRO_SLOT_COUNT).fill(null),
+  };
+}
+
+export function currentCardMaestro(state) {
+  return state.deck[state.turn] ?? null;
+}
+
+export function isFinishedMaestro(state) {
+  return state.turn >= state.deck.length;
+}
+
+export function totalMaestro(state) {
+  return state.placements.reduce((sum, p) => sum + (p ? p.points : 0), 0);
+}
+
+export function isWonMaestro(state) {
+  return isFinishedMaestro(state) && totalMaestro(state) >= state.target;
+}
+
+export function maestroSlotPoints(slot, player) {
+  return Math.round((player.stats[slot.stat] || 0) * slot.multiplier);
+}
+
+export function placeMaestro(state, slotIndex) {
+  if (isFinishedMaestro(state)) throw new Error('La partida ya terminó');
+  if (slotIndex < 0 || slotIndex >= MAESTRO_SLOT_COUNT) throw new Error('Casilla inválida');
+  if (state.placements[slotIndex] !== null) throw new Error('Casilla ocupada');
+
+  const card = currentCardMaestro(state);
+  const points = maestroSlotPoints(MAESTRO_SLOTS[slotIndex], card);
+  const placements = state.placements.slice();
+  placements[slotIndex] = { player: card, points };
+
+  return {
+    ...state,
+    turn: state.turn + 1,
+    placements,
+  };
+}
