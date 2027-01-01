@@ -3,6 +3,7 @@ import players from './data/maestro.json';
 import {
   MAESTRO_SLOTS,
   createMaestroGame,
+  multiplierForMaestro,
   currentCardMaestro,
   placeMaestro,
   totalMaestro,
@@ -14,6 +15,7 @@ import { loadResults, saveResults, clearResults, KEYS } from './storage.js';
 import { submitScore } from './supabase.js';
 import NamePrompt from './NamePrompt.jsx';
 import EndScreen from './EndScreen.jsx';
+import LeagueWheel from './LeagueWheel.jsx';
 import Leaderboard from './Leaderboard.jsx';
 import PlayerPhoto from './PlayerPhoto.jsx';
 import { LeagueFlag } from './Flag.jsx';
@@ -32,6 +34,7 @@ function Points({ value }) {
 export default function RetoMaestro({ name, onName, onHome }) {
   const [game, setGame] = useState(() => createMaestroGame({ players }));
   const [busy, setBusy] = useState(false);
+  const [wheelDone, setWheelDone] = useState(false);
   const [results, setResults] = useState(() => loadResults(KEYS.maestro20k));
   const [lastId, setLastId] = useState(null);
   const [globalLastId, setGlobalLastId] = useState(null);
@@ -70,6 +73,7 @@ export default function RetoMaestro({ name, onName, onHome }) {
   function start() {
     clearTimeout(timer.current);
     setBusy(false);
+    setWheelDone(false);
     setConfirmRestart(false);
     setLastId(null);
     setGlobalLastId(null);
@@ -94,7 +98,7 @@ export default function RetoMaestro({ name, onName, onHome }) {
   }
 
   function choose(i) {
-    if (busy) return;
+    if (busy || !wheelDone) return;
     play('place');
     setGame((g) => placeMaestro(g, i));
     setBusy(true);
@@ -144,7 +148,11 @@ export default function RetoMaestro({ name, onName, onHome }) {
         </div>
       </section>
 
-      {!finished && card && (
+      {!wheelDone && (
+        <LeagueWheel key={game.seed} results={game.leagues} onDone={() => setWheelDone(true)} />
+      )}
+
+      {wheelDone && !finished && card && (
         <section className="card" aria-label="Carta actual" key={game.turn}>
           <p className="hint">Carta {game.turn + 1} de {game.deck.length}</p>
           <PlayerPhoto player={card} size="lg" key={card.id} />
@@ -160,15 +168,16 @@ export default function RetoMaestro({ name, onName, onHome }) {
       <section className="board" aria-label="Tablero">
         {MAESTRO_SLOTS.map((slot, i) => {
           const placed = game.placements[i];
+          const boosted = wheelDone && game.leagues.includes(slot.id);
           return (
             <button
               key={slot.id}
-              className={placed ? 'slot filled' : 'slot'}
-              disabled={finished || !!placed || busy}
+              className={`${placed ? 'slot filled' : 'slot'}${boosted ? ' boosted' : ''}`}
+              disabled={finished || !!placed || busy || !wheelDone}
               onClick={() => choose(i)}
             >
               <span className="slot-name"><LeagueFlag league={slot.id} />{slot.label}</span>
-              <span className="slot-mult">×{slot.multiplier}</span>
+              <span className="slot-mult">×{wheelDone ? multiplierForMaestro(game, i) : slot.multiplier}{boosted ? ' · ruleta' : ''}</span>
               {placed && (
                 <span className="slot-result">
                   <PlayerPhoto player={placed.player} size="sm" />

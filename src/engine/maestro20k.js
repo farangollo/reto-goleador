@@ -1,10 +1,11 @@
 import { createRng, shuffle } from './rng.js';
+import { LEAGUE_IDS, WHEEL_MULTIPLIER } from './slots.js';
 
 export const TARGET_MAESTRO = 20000;
 
 // 18 casillas con todas las estadísticas numéricas de la base maestra excepto olímpicos.
-// Multiplicadores calibrados sobre los 90 especialistas para que llegar a 20.000 goles
-// sea un reto extremo (~0,17% de victorias en simulación).
+// Multiplicadores calibrados sobre los 90 especialistas + ruleta de 2 ligas ×5
+// para que llegar a 20.000 goles sea muy difícil (~1,2% de victorias en simulación).
 export const MAESTRO_SLOTS = [
   { id: 'champions', label: 'Champions', stat: 'champions', multiplier: 10 },
   { id: 'premier', label: 'Premier', stat: 'premier', multiplier: 3 },
@@ -15,7 +16,7 @@ export const MAESTRO_SLOTS = [
   { id: 'eredivisie', label: 'Eredivisie', stat: 'eredivisie', multiplier: 3 },
   { id: 'seleccion', label: 'Selección', stat: 'seleccion', multiplier: 12 },
   { id: 'america', label: 'América', stat: 'america', multiplier: 3 },
-  { id: 'carrera', label: 'Carrera', stat: 'carrera', multiplier: 2 },
+  { id: 'carrera', label: 'Carrera', stat: 'carrera', multiplier: 3 },
   { id: 'faltas', label: 'Faltas', stat: 'faltas', multiplier: 20 },
   { id: 'penaltis', label: 'Penaltis', stat: 'penaltis', multiplier: 12 },
   { id: 'cabeza', label: 'Cabeza', stat: 'cabeza', multiplier: 12 },
@@ -34,13 +35,20 @@ export function createMaestroGame({ players, seed = Date.now() }) {
   }
   const rng = createRng(seed);
   const deck = shuffle(players, rng).slice(0, MAESTRO_SLOT_COUNT);
+  const leagues = shuffle(LEAGUE_IDS, rng).slice(0, 2);
   return {
     target: TARGET_MAESTRO,
     seed,
+    leagues,
     deck,
     turn: 0,
     placements: Array(MAESTRO_SLOT_COUNT).fill(null),
   };
+}
+
+export function multiplierForMaestro(state, slotIndex) {
+  const slot = MAESTRO_SLOTS[slotIndex];
+  return state.leagues?.includes(slot.id) ? WHEEL_MULTIPLIER : slot.multiplier;
 }
 
 export function currentCardMaestro(state) {
@@ -59,8 +67,8 @@ export function isWonMaestro(state) {
   return isFinishedMaestro(state) && totalMaestro(state) >= state.target;
 }
 
-export function maestroSlotPoints(slot, player) {
-  return Math.round((player.stats[slot.stat] || 0) * slot.multiplier);
+export function maestroSlotPoints(slot, player, multiplier = slot.multiplier) {
+  return Math.round((player.stats[slot.stat] || 0) * multiplier);
 }
 
 export function placeMaestro(state, slotIndex) {
@@ -69,7 +77,7 @@ export function placeMaestro(state, slotIndex) {
   if (state.placements[slotIndex] !== null) throw new Error('Casilla ocupada');
 
   const card = currentCardMaestro(state);
-  const points = maestroSlotPoints(MAESTRO_SLOTS[slotIndex], card);
+  const points = maestroSlotPoints(MAESTRO_SLOTS[slotIndex], card, multiplierForMaestro(state, slotIndex));
   const placements = state.placements.slice();
   placements[slotIndex] = { player: card, points };
 

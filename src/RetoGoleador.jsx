@@ -163,7 +163,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
       <section className="board" aria-label="Tablero">
         {SLOTS.map((slot, i) => {
           const placed = game.placements[i];
-          const boosted = slot.id === game.league;
+          const boosted = wheelDone && slot.id === game.league;
           return (
             <button
               key={slot.id}
@@ -172,7 +172,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
               onClick={() => choose(i)}
             >
               <span className="slot-name"><LeagueFlag league={slot.id} />{slot.label}</span>
-              <span className="slot-mult">×{multiplierFor(game, i)}{boosted && wheelDone ? ' · ruleta' : ''}</span>
+              <span className="slot-mult">×{wheelDone ? multiplierFor(game, i) : slot.multiplier}{boosted ? ' · ruleta' : ''}</span>
               {placed && (
                 <span className="slot-result">
                   <PlayerPhoto player={placed.player} size="sm" />
