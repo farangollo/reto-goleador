@@ -183,7 +183,7 @@ export default function RetoMaestro({ name, onName, onHome }) {
                 <span className="slot-result">
                   <PlayerPhoto player={placed.player} size="sm" />
                   <b>{placed.player.name}</b>
-                  <span className="slot-calc">{fmt(placed.player.stats[slot.stat] || 0)} × {mult} =</span>
+                  <span className="slot-calc">{fmt(placed.player.stats[slot.stat] || 0)}×{mult}</span>
                   <Points value={placed.points} />
                 </span>
               )}
