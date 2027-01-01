@@ -164,6 +164,7 @@ export default function RetoGoleador({ name, onName, onHome }) {
         {SLOTS.map((slot, i) => {
           const placed = game.placements[i];
           const boosted = wheelDone && slot.id === game.league;
+          const mult = wheelDone ? multiplierFor(game, i) : slot.multiplier;
           return (
             <button
               key={slot.id}
@@ -172,11 +173,12 @@ export default function RetoGoleador({ name, onName, onHome }) {
               onClick={() => choose(i)}
             >
               <span className="slot-name"><LeagueFlag league={slot.id} />{slot.label}</span>
-              <span className="slot-mult">×{wheelDone ? multiplierFor(game, i) : slot.multiplier}{boosted ? ' · ruleta' : ''}</span>
+              <span className="slot-mult">×{mult}{boosted ? ' · ruleta' : ''}</span>
               {placed && (
                 <span className="slot-result">
                   <PlayerPhoto player={placed.player} size="sm" />
                   <b>{placed.player.name}</b>
+                  <span className="slot-calc">{fmt(placed.player.stats[slot.stat] || 0)} × {mult} =</span>
                   <Points value={placed.points} />
                 </span>
               )}

@@ -172,6 +172,7 @@ export default function RetoSlots({ engine, players, title, storageKey, challeng
               <span className="slot-result">
                 <PlayerPhoto player={p.player} size="sm" />
                 <b>{p.player.name}</b>
+                <span className="slot-calc">{fmt(p.player.goals)} × {multiplier(i)} =</span>
                 <Points value={p.points} />
               </span>
             ) : (

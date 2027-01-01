@@ -81,6 +81,7 @@ h1 { margin:0; font-size:1.5rem; letter-spacing:.02em; }
 .photo.sm .photo-fallback i { display:none; }
 .slot-result { align-items:center; }
 .slot-result b { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.slot-calc { color:var(--muted); font-size:.78rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
 @media (prefers-reduced-motion: reduce) { .photo.lg { animation:none; } }
 
 /* Nombre del jugador y pantallas finales */
