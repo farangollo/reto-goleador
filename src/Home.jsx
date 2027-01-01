@@ -5,8 +5,8 @@ import { play } from './sound.js';
 const RETOS = [
   {
     id: 'maestro20k', icon: '👑', title: 'Reto 20.000', target: '20.000',
-    text: 'Reparte 18 jugadores de los 294 de la base maestra en 18 categorías (ligas, faltas, penaltis, cabeza, finales, tarjetas rojas…).',
-    tags: ['18 casillas', '294 jugadores', 'Muy difícil'],
+    text: 'Reparte 18 jugadores de los 90 mejores especialistas en 18 categorías (ligas, faltas, penaltis, cabeza, finales, tarjetas rojas…).',
+    tags: ['18 casillas', '90 jugadores', 'Muy difícil'],
   },
   {
     id: 'goleador', icon: '🎯', title: 'Reto Goleador', target: '15.000',

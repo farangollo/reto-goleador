@@ -13,8 +13,8 @@ import {
   placeMaestro,
 } from './maestro20k.js';
 
-test('la base maestra tiene 294 jugadores con todas las 18 estadísticas', () => {
-  assert.equal(maestroPlayers.length, 294);
+test('la base del reto tiene 90 jugadores con todas las 18 estadísticas', () => {
+  assert.equal(maestroPlayers.length, 90);
   for (const p of maestroPlayers) {
     for (const s of MAESTRO_SLOTS) {
       assert.equal(typeof p.stats[s.stat], 'number');

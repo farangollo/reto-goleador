@@ -3,27 +3,27 @@ import { createRng, shuffle } from './rng.js';
 export const TARGET_MAESTRO = 20000;
 
 // 18 casillas con todas las estadísticas numéricas de la base maestra excepto olímpicos.
-// Multiplicadores calibrados mediante simulación (10.000 partidas sobre 295 jugadores)
-// para que llegar a 20.000 goles sea muy difícil (~1,7% de victorias) pero alcanzable.
+// Multiplicadores calibrados sobre los 90 especialistas para que llegar a 20.000 goles
+// sea un reto extremo (~0,17% de victorias en simulación).
 export const MAESTRO_SLOTS = [
-  { id: 'champions', label: 'Champions', stat: 'champions', multiplier: 20 },
-  { id: 'premier', label: 'Premier', stat: 'premier', multiplier: 6 },
-  { id: 'laliga', label: 'LaLiga', stat: 'laliga', multiplier: 5 },
-  { id: 'seriea', label: 'Serie A', stat: 'seriea', multiplier: 6 },
-  { id: 'bundesliga', label: 'Bundesliga', stat: 'bundesliga', multiplier: 8 },
-  { id: 'ligue1', label: 'Ligue 1', stat: 'ligue1', multiplier: 8 },
-  { id: 'eredivisie', label: 'Eredivisie', stat: 'eredivisie', multiplier: 10 },
-  { id: 'seleccion', label: 'Selección', stat: 'seleccion', multiplier: 20 },
-  { id: 'america', label: 'América', stat: 'america', multiplier: 5 },
-  { id: 'carrera', label: 'Carrera', stat: 'carrera', multiplier: 3 },
-  { id: 'faltas', label: 'Faltas', stat: 'faltas', multiplier: 35 },
-  { id: 'penaltis', label: 'Penaltis', stat: 'penaltis', multiplier: 18 },
-  { id: 'cabeza', label: 'Cabeza', stat: 'cabeza', multiplier: 18 },
-  { id: 'mundiales', label: 'Mundiales', stat: 'mundiales', multiplier: 150 },
-  { id: 'finalChampions', label: 'Final Champions', stat: 'finalChampions', multiplier: 500 },
-  { id: 'finalLibertadores', label: 'Final Libertadores', stat: 'finalLibertadores', multiplier: 800 },
-  { id: 'finalMundial', label: 'Final Mundial', stat: 'finalMundial', multiplier: 1000 },
-  { id: 'tarjetasRojas', label: 'Tarjetas Rojas', stat: 'tarjetasRojas', multiplier: 125 },
+  { id: 'champions', label: 'Champions', stat: 'champions', multiplier: 10 },
+  { id: 'premier', label: 'Premier', stat: 'premier', multiplier: 3 },
+  { id: 'laliga', label: 'LaLiga', stat: 'laliga', multiplier: 3 },
+  { id: 'seriea', label: 'Serie A', stat: 'seriea', multiplier: 3 },
+  { id: 'bundesliga', label: 'Bundesliga', stat: 'bundesliga', multiplier: 3 },
+  { id: 'ligue1', label: 'Ligue 1', stat: 'ligue1', multiplier: 3 },
+  { id: 'eredivisie', label: 'Eredivisie', stat: 'eredivisie', multiplier: 3 },
+  { id: 'seleccion', label: 'Selección', stat: 'seleccion', multiplier: 12 },
+  { id: 'america', label: 'América', stat: 'america', multiplier: 3 },
+  { id: 'carrera', label: 'Carrera', stat: 'carrera', multiplier: 2 },
+  { id: 'faltas', label: 'Faltas', stat: 'faltas', multiplier: 20 },
+  { id: 'penaltis', label: 'Penaltis', stat: 'penaltis', multiplier: 12 },
+  { id: 'cabeza', label: 'Cabeza', stat: 'cabeza', multiplier: 12 },
+  { id: 'mundiales', label: 'Mundiales', stat: 'mundiales', multiplier: 100 },
+  { id: 'finalChampions', label: 'Final Champions', stat: 'finalChampions', multiplier: 350 },
+  { id: 'finalLibertadores', label: 'Final Libertadores', stat: 'finalLibertadores', multiplier: 500 },
+  { id: 'finalMundial', label: 'Final Mundial', stat: 'finalMundial', multiplier: 700 },
+  { id: 'tarjetasRojas', label: 'Tarjetas Rojas', stat: 'tarjetasRojas', multiplier: 80 },
 ];
 
 export const MAESTRO_SLOT_COUNT = MAESTRO_SLOTS.length;
